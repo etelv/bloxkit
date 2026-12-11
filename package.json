@@ -2,7 +2,7 @@
   "name": "bloxkit",
   "private": true,
   "type": "module",
-  "description": "Roblox games made with Claude: code and maps as files, pushed into Studio and playtested over its MCP server.",
+  "description": "Roblox games made with AI coding agents: code and maps as files, pushed into Studio and playtested over its MCP server.",
   "engines": {
     "node": ">=22"
   },

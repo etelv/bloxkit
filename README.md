@@ -1,13 +1,13 @@
 # bloxkit
 
-Make Roblox games with Claude: each game's code and map live here as Luau files, and small tools push them into Roblox Studio, build the map, and playtest it through Studio's built-in MCP server. No plugins to install.
+Make Roblox games with AI coding agents (Claude Code, Codex, Cursor, Copilot, Gemini CLI…): each game's code and map live here as Luau files, and small tools push them into Roblox Studio, build the map, and playtest it through Studio's built-in MCP server. No plugins to install.
 
 Two games so far. **Blox Miner** (`games/miner`) is a mining simulator: ores, a backpack, a sell pad, upgrades and gated zones. The first game is **Blox Tower** (`games/tower`): a 24-stage obby spiralling up over a lava sea, with three zones, moving platforms, spinners, vanishing glass, trusses and bounce pads, coins, a shop and saved progress. Its props, coins, trophy and Gus the lobby guide (with his wave) were made by Studio's AI generators through `npm run models`, and each zone has its own music.
 
 ## Setup
 
 1. Roblox Studio, with the game's place open.
-2. In Studio: **Assistant → … → Manage MCP Servers → Enable Studio as MCP server**. Claude Code sessions in this folder get Studio's tools from `.mcp.json`.
+2. In Studio: **Assistant → … → Manage MCP Servers → Enable Studio as MCP server**. The tools connect to it themselves; to give your agent Studio's tools directly too, see "Setting up an agent" in `AGENTS.md`.
 3. Node 22+. No npm packages needed. `npm run setup` downloads luau-lsp for the static check.
 4. To save progress while testing in Studio: **Game Settings → Security → Enable Studio Access to API Services**.
 
@@ -30,7 +30,7 @@ npm run research -- charts top-trending --genre obby   # study live games: chart
 npm run research -- benchmark                # store prices, badges and update cadence across the top charts
 ```
 
-Then press Play in Studio. `CLAUDE.md` has the whole workflow and conventions.
+Then press Play in Studio. `AGENTS.md` has the whole workflow and conventions, for any agent (`CLAUDE.md` and `GEMINI.md` point to it).
 
 ## What's here
 
@@ -39,4 +39,4 @@ Then press Play in Studio. `CLAUDE.md` has the whole workflow and conventions.
 - `genres/`: what each kind of game needs.
 - `research/`: studies of live Roblox games (stats, store, badges, screenshots, video sheets, wiki pages) and what we took from them; `tools/research.mjs` makes them, the `game-study` skill is the workflow.
 - `tools/`: the Studio MCP client and the sync, build, playtest and new-game scripts.
-- `.claude/skills/`: Roblox skills for Claude, from [roblox-brain](https://github.com/TabooHarmony/roblox-brain) (MIT), [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) (Apache-2.0) and [claude-roblox-gamedev-kit](https://github.com/0CE4NS/claude-roblox-gamedev-kit) (MIT).
+- `.claude/skills/`: Roblox skills, plain markdown any agent can read (indexed in `AGENTS.md`), from [roblox-brain](https://github.com/TabooHarmony/roblox-brain) (MIT), [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) (Apache-2.0) and [claude-roblox-gamedev-kit](https://github.com/0CE4NS/claude-roblox-gamedev-kit) (MIT).

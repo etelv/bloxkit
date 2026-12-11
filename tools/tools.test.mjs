@@ -118,12 +118,12 @@ test("the research CLI explains itself when called wrong", () => {
   assert.match(res.stderr, /research -- repos/);
 });
 
-// The guidance agents read must point at things that exist: a skill, script or file named in CLAUDE.md, README.md or
+// The guidance agents read must point at things that exist: a skill, script or file named in AGENTS.md, README.md or
 // docs/ that was renamed or removed sends the next agent looking for it (or quietly skipping that step).
 test("the docs only name skills, npm scripts and files that exist", () => {
   const scripts = JSON.parse(readFileSync(join(ROOT, "package.json"), "utf8")).scripts;
   const skills = readdirSync(join(ROOT, ".claude", "skills")).filter((d) => existsSync(join(ROOT, ".claude", "skills", d, "SKILL.md")));
-  const docs = ["CLAUDE.md", "README.md", ...readdirSync(join(ROOT, "docs")).map((f) => join("docs", f))];
+  const docs = ["AGENTS.md", "README.md", ...readdirSync(join(ROOT, "docs")).map((f) => join("docs", f))];
   const problems = [];
   for (const doc of docs) {
     const text = readFileSync(join(ROOT, doc), "utf8");
@@ -146,7 +146,7 @@ test("every skill has a name matching its folder and a description to be found b
   }
 });
 
-// Code two places need goes in lib/ once (CLAUDE.md). A function body (comments and spacing aside, a dozen tokens
+// Code two places need goes in lib/ once (AGENTS.md). A function body (comments and spacing aside, a dozen tokens
 // or more) found in two files is a copy that should be a kit function. MockStore stands in for a DataStore in the
 // specs and stays free of the kit on purpose.
 test("no function body is copied between files", () => {
@@ -194,5 +194,24 @@ test("each game's models are in the library or requested, and its code only uses
         assert.ok(listed.has(id), `${file.replace(ROOT + "/", "")} uses model "${id}", which games/${name}/game.json doesn't list`);
       }
     }
+  }
+});
+
+// Agents other than Claude Code don't discover skills by themselves: AGENTS.md's table is how they find them, and
+// CLAUDE.md and GEMINI.md must keep pointing at AGENTS.md rather than growing a second copy of the guide.
+test("every skill is in AGENTS.md's index, and the other guides point at AGENTS.md", () => {
+  const guide = readFileSync(join(ROOT, "AGENTS.md"), "utf8");
+  const index = guide.split("## Skills")[1]?.split("\n## ")[0] ?? "";
+  for (const dir of readdirSync(join(ROOT, ".claude", "skills"))) {
+    if (existsSync(join(ROOT, ".claude", "skills", dir, "SKILL.md"))) assert.match(index, new RegExp(`\\| \`${dir}\` \\|`), `${dir} missing from AGENTS.md's skill table`);
+  }
+  for (const [file, ref] of [["CLAUDE.md", "@AGENTS.md"], ["GEMINI.md", "@./AGENTS.md"]]) {
+    const text = readFileSync(join(ROOT, file), "utf8");
+    assert.ok(text.includes(ref), `${file} doesn't import AGENTS.md`);
+    assert.ok(text.split("\n").length < 10, `${file} should only point at AGENTS.md`);
+  }
+  // Every agent's MCP config runs the same Studio server.
+  for (const file of [".mcp.json", ".cursor/mcp.json", ".gemini/settings.json", ".vscode/mcp.json"]) {
+    assert.match(readFileSync(join(ROOT, file), "utf8"), /StudioMCP/, `${file} doesn't run StudioMCP`);
   }
 });

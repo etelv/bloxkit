@@ -6,7 +6,7 @@ when_to_use: "When asked how another game does something, to research a genre, c
 
 # Studying live games
 
-Everything here is public: Roblox's web APIs (no login), YouTube, Fandom wikis, GitHub. The tools are `npm run research -- …` (tools/research.mjs, its header lists every command) and nametag's `watch_video` tool. Output goes to `research/<game-slug>/`: snapshots and studies are committed; downloaded media, videos and cloned repos are git-ignored (other people's work, kept for reference).
+Everything here is public: Roblox's web APIs (no login), YouTube, Fandom wikis, GitHub. The tools are `npm run research -- …` (tools/research.mjs, its header lists every command) and, when the agent has one, a video tool such as nametag's `watch_video`. Output goes to `research/<game-slug>/`: snapshots and studies are committed; downloaded media, videos and cloned repos are git-ignored (other people's work, kept for reference).
 
 ## Ground rules
 - **Study patterns, build our own.** Never copy another game's assets, art, sounds, names or closed code into a game here. Take the idea (a layout, a loop, a price ladder), then build it with the kit and our own look.
@@ -22,7 +22,7 @@ Everything here is public: Roblox's web APIs (no login), YouTube, Fandom wikis, 
    - the store: permanent passes vs consumable products, the price ladder (cheapest first purchase, the whale tier), bundles and seasonal items, what was added recently;
    - the badge funnel: badges sorted by awards show where players drop off (Newbie 67.8M → Pro 16.2M says about 1 in 4 who beat a first tower beats a harder one);
    - momentum: `research track <games…>` appends players and visits to `research/tracking.csv`; run it over days.
-3. **Watch it played.** `research videos search "<game> <topic>"` (newest first; `--relevant` for the usual ranking). For a quick look, nametag's `watch_video` gives stills and a transcript. For a real study, `research videos grab <id> --game <slug> --every 10 --at 1:23,4:56`: 4×4 contact sheets (tile k at start + k × every), stills at the moments you name, and a transcript. Read the transcript first, then the sheets, then pull stills of each UI state (HUD, shop open, rewards, menus, death, win). 3–6 videos from different channels.
+3. **Watch it played.** `research videos search "<game> <topic>"` (newest first; `--relevant` for the usual ranking). For a quick look, a video tool if your agent has one (nametag's `watch_video` gives stills and a transcript). For a real study, `research videos grab <id> --game <slug> --every 10 --at 1:23,4:56`: 4×4 contact sheets (tile k at start + k × every), stills at the moments you name, and a transcript. Read the transcript first, then the sheets, then pull stills of each UI state (HUD, shop open, rewards, menus, death, win). 3–6 videos from different channels.
 4. **Read the wiki.** `research wiki <fandom-subdomain> --categories`, then `--game <slug> --category <name>` for mechanics, currencies, items, updates. Fan-edited: check numbers against videos.
 5. **Find open-source implementations** of a mechanic: `research repos "<topic>"`, then `--clone owner/name` to read one (licence first).
 6. **Analyse each area** with `.claude/skills/game-research/references/analysis_checklists.md`:
@@ -43,7 +43,7 @@ Everything here is public: Roblox's web APIs (no login), YouTube, Fandom wikis, 
 | One game's facts, store, badges, media | `research game <name/id/url> [--icons]` |
 | Players over time | `research track <games…>` |
 | Find a game | `research search <name>` |
-| Videos | `research videos search "<q>"`, `research videos grab <id> --game <slug>`, or `watch_video` |
+| Videos | `research videos search "<q>"`, `research videos grab <id> --game <slug>`, or a video tool your agent has |
 | Wiki | `research wiki <sub> --categories`, `--game <slug> --category <c>` |
 | Open-source code | `research repos "<topic>" [--any] [--clone owner/name]` |
 
