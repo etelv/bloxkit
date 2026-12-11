@@ -1,0 +1,42 @@
+# bloxkit
+
+Make Roblox games with Claude: each game's code and map live here as Luau files, and small tools push them into Roblox Studio, build the map, and playtest it through Studio's built-in MCP server. No plugins to install.
+
+Two games so far. **Blox Miner** (`games/miner`) is a mining simulator: ores, a backpack, a sell pad, upgrades and gated zones. The first game is **Blox Tower** (`games/tower`): a 24-stage obby spiralling up over a lava sea, with three zones, moving platforms, spinners, vanishing glass, trusses and bounce pads, coins, a shop and saved progress. Its props, coins, trophy and Gus the lobby guide (with his wave) were made by Studio's AI generators through `npm run models`, and each zone has its own music.
+
+## Setup
+
+1. Roblox Studio, with the game's place open.
+2. In Studio: **Assistant → … → Manage MCP Servers → Enable Studio as MCP server**. Claude Code sessions in this folder get Studio's tools from `.mcp.json`.
+3. Node 22+. No npm packages needed. `npm run setup` downloads luau-lsp for the static check.
+4. To save progress while testing in Studio: **Game Settings → Security → Enable Studio Access to API Services**.
+
+## Use
+
+```sh
+npm run setup                                # once: luau-lsp and Roblox's types, for npm run check
+npm run check                                # static check of the kit and every game (no Studio)
+npm test                                     # the kit's specs and a sync round trip, inside Studio
+npm run test:tools                           # the Node tools' own tests
+npm run models -- games/tower                # generate the game's new models (once; kept in models/library.json for every game)
+npm run build -- games/tower --shot          # push the code into Studio and build the map
+npm run playtest -- --tests games/tower       # every check in games/tower/tests, in a real playtest
+npm run build -- games/tower --save "note"   # save the place (never publishes)
+npm run device -- "Galaxy A16" iPad "Xbox One" # the HUD on simulated devices, checked and screenshotted
+npm run verify -- games/tower                # every layer above in order, with a PASS/FAIL table: the definition of done
+npm run new -- <game> --blank                # start a new game (or --from <game> to copy one)
+npm run studio -- list                       # every Studio MCP tool
+npm run research -- charts top-trending --genre obby   # study live games: charts, game, videos, wiki, repos
+npm run research -- benchmark                # store prices, badges and update cadence across the top charts
+```
+
+Then press Play in Studio. `CLAUDE.md` has the whole workflow and conventions.
+
+## What's here
+
+- `lib/`: the kit (remotes, saves, tag behaviours, UI from code, client-side motion, effects, the obby pieces).
+- `games/`: one folder per game, laid out in Rojo's format, so `rojo serve games/<game>` works too.
+- `genres/`: what each kind of game needs.
+- `research/`: studies of live Roblox games (stats, store, badges, screenshots, video sheets, wiki pages) and what we took from them; `tools/research.mjs` makes them, the `game-study` skill is the workflow.
+- `tools/`: the Studio MCP client and the sync, build, playtest and new-game scripts.
+- `.claude/skills/`: Roblox skills for Claude, from [roblox-brain](https://github.com/TabooHarmony/roblox-brain) (MIT), [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) (Apache-2.0) and [claude-roblox-gamedev-kit](https://github.com/0CE4NS/claude-roblox-gamedev-kit) (MIT).
