@@ -9,7 +9,7 @@ This file is the guide for every agent (Codex, Cursor, Copilot, Gemini CLI, Clau
 - `games/<game>/`: one game. `games/tower` and `games/miner` are **test games**, not real ones: they exist to exercise the kit and tools (their checks are part of `npm run verify`), so change them freely to test something, and never treat their design as a decision. A real game gets its own folder and place. `game.json` (pitch, loop, systems, data; format in `docs/format.md`), `default.project.json` (where each folder goes in Studio, Rojo's format), `src/server/` (ServerScriptService.Game), `src/client/` (StarterPlayerScripts.Game), `src/shared/` (ReplicatedStorage.Game, with `Config.luau`, the game's numbers), `tests/` (playtest checks: Luau that returns `PASS …` or `FAIL …`).
 - `kit/`: the kit every game uses, and `kit/models.json`, every generated model (Roblox mesh and texture asset ids plus the prompt that made it), shared by all games. `kit/shared/` → ReplicatedStorage.Kit (`Net` remotes, `Signal`, `Tags`, `Theme`, `Numbers` big-number formatting, `Curves` upgrade value and price for server and client, `Parts` a thing's parts, `Check` helpers for playtest checks); `kit/server/` → ServerScriptService.KitServer (`Session` a player's join and leave: load, attributes, player list, cleanup; `Data` player saves with a session lock, `Receipts` Robux developer products granted once, `Passes` game passes from a live ownership check (trial vs bought), `Daily` a daily reward with a streak, `Funnel` the onboarding funnel in Roblox's analytics, `Economy` upgrade curves and spending, `Behaviors` tag behaviours and `onTouch`, `Build` geometry helpers and `prompt`s, `Models` generated models, `Leaderstats`, `Obby` the obby pieces and `Obby.reach`, the jump physics); `kit/client/` → ReplicatedStorage.KitClient (`Ui` UI from code: `screen` scaled to the device, `modal`, `button`, `toast`, `isTouch`; `Motion` client-side moving parts; `Guide` a line and marker to the next goal and hints for stuck players; `Juice` the flashy layer: 3D button edges, shines, attention wiggles, rainbow edges, coins flying into counters, reward popups with rays; `RaceMeter` everyone's progress on the screen edge; `Fx` bursts, confetti, sounds). Each module's header says how to use it. `kit/tests/`: the kit's specs (`npm test`). **Before writing a helper in a game, look in `kit/`; when two games (or a game's client and server) need the same code, it goes in `kit/` with a spec, never copied.** `npm run test:tools` fails on a function body copied between files.
 - `research/<game>/`: studies of live games (`npm run research`, the `game-study` skill): API snapshots (`game-<date>.md`), wiki pages, video notes and a written `study.md` with ideas for us; `research/charts/` and `research/tracking.csv`. Downloaded media, videos and cloned repos are git-ignored.
-- `tools/`: `studio.mjs` (talks to Studio's MCP server), `sync.mjs`, `build.mjs`, `models.mjs`, `playtest.mjs`, `device.mjs`, `test.mjs`, `check.mjs`, `new.mjs` (with `templates/blank/`), `setup.sh`; `checks/` (client checks any game can run: `ui`, `scene`, `triangles`); `fixtures/` and `tools.test.mjs` (the tools' own tests); `selene.toml` and `stylua.toml` (the linter's and formatter's settings). `kit/kit.project.json` maps the kit and its specs for `npm test`.
+- `tools/`: `studio.mjs` (talks to Studio's MCP server), `sync.mjs`, `build.mjs`, `models.mjs`, `playtest.mjs`, `device.mjs`, `test.mjs`, `check.mjs`, `new.mjs` (with `templates/blank/`), `setup.sh`, `launch.mjs`, `analytics.mjs` (`npm run stats`), `thumbnails.mjs`, `research.mjs`; `checks/` (client checks any game can run: `ui`, `scene`, `triangles`); `fixtures/` and `tools.test.mjs` (the tools' own tests); `selene.toml` and `stylua.toml` (the linter's and formatter's settings). `kit/kit.project.json` maps the kit and its specs for `npm test`.
 - `docs/`: `genres/<genre>/GENRE.md` (a kind of game, obby, simulator, tycoon…: its loop, what's fun, the kit it uses, what to build next), `format.md` (game.json), `system-agent.md` (the brief for agents building one system), `lessons.md` (rules learned from mistakes: read before a task, add after one).
 - `.claude/skills/`: the skills, one folder each with a `SKILL.md` (plain markdown: any agent can read them) and sometimes `references/` and `scripts/`. "Skills" below lists them all; licences of the copied ones are in `_licenses/`. The folder is named for Claude Code, which loads them automatically.
 
@@ -44,6 +44,7 @@ A step you skipped is reported as skipped, with the reason. It is never left out
 | Effects, particles, trails, glow | `vfx-review`, `roblox-animation-vfx` | `docs/lessons.md` (Effects) | the `vfx-review` loop passed; screenshot shown. A plain guide arrow or beam that only points the way is UI: a screenshot review is enough |
 | Generated models | `roblox-building`, `roblox-studio-mcp` | `kit/models.json` (reuse before generating), Studio section below | Michele said yes to the batch; triangles budgeted; `npm run verify` |
 | Performance | `roblox-performance` | Studio section below (Performance) | the scene and triangle checks before and after, with numbers |
+| Launch, measure, promote, update a live game | `roblox-launch`, `roblox-growth`, `roblox-analytics` | the skill's weekly review | `npm run launch -- games/<game>` passes; `npm run stats` read and the fix chosen by the skill's order; nothing promoted while D1 is under the median |
 | Study another game or a genre | `game-study`, `game-research` | `research/tower-of-hell/study.md` (example) | a dated `research/<game>/study.md` with ideas for us and sources |
 | Bug or failing test | `roblox-debugging`, plus the skills for that area | the failing output | the cause named, a check that would have caught it, `npm run verify` green |
 | Node tools (`tools/`) | none needed | the tool's header | `npm run test:tools` green; a test for new behaviour |
@@ -99,6 +100,17 @@ Before pitching or redesigning, study what's working: load the `game-study` skil
 6. `npm run build -- games/<game> --save "<what changed>"`, tell Michele it's ready to try (Studio's Play button) and what to look at.
 7. Move anything reusable a game wrote inline into `kit/`, and add what went wrong to `docs/lessons.md`.
 
+## Launching and running a game
+
+A game isn't done when it's built: it's released small, measured, fixed and updated, in a loop. Load `roblox-launch` and follow it:
+1. `npm run launch -- games/<game>` until it passes, plus its by-hand list. Michele publishes.
+2. A soft launch: a week of data before any promotion.
+3. `npm run stats -- games/<game>` (and `--funnel`), then fix the first problem in the skill's order.
+4. Promotion once day-1 retention holds: `npm run thumbnails` for store images.
+5. Weekly updates, and the skill's weekly review every week.
+
+Analytics needs Michele's API key in `.env`, which is never committed or shown.
+
 ## Skills
 
 Read the `SKILL.md` of every one that matches the task ("Start here" says which); each says at the top when it applies.
@@ -111,6 +123,7 @@ Read the `SKILL.md` of every one that matches the task ("Start here" says which)
 | `roblox-simulator-economy` | Simulator, tycoon and idle economies: upgrade curves, income, rebirth pacing, big numbers, egg odds (with a Lune calculator). |
 | `roblox-monetization` | Passes, developer products, receipts, subscriptions, free trials, paid random items, purchase policy. |
 | `roblox-analytics` | AnalyticsService: economy, funnel and custom events, Journeys, limits. |
+| `roblox-launch` | Launching and growing a live game: `npm run launch`, `npm run stats` (analytics against benchmarks, the funnel), `npm run thumbnails`, what to fix first, promotion, live ops, the weekly review. |
 | `roblox-growth` | Home recommendations, dashboard stats, Kids & Select, experiments, ads, thumbnails, LiveOps. |
 | `roblox-ui` | HUDs, menus, shops, safe areas, scaling, gamepad focus, phone, tablet, console. |
 | `roblox-input` | Touch, gamepad, keyboard and mouse, action buttons, key binds. |

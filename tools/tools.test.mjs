@@ -1,7 +1,7 @@
 // Tests for the Node tools that don't need Studio: node --test tools/   (npm run test:tools)
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
-import { cpSync, existsSync, mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
+import { cpSync, existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
@@ -9,6 +9,8 @@ import { sourcemap } from "./check.mjs";
 import { ERROR } from "./playtest.mjs";
 import { slug } from "./research.mjs";
 import { gameModels, readLibrary } from "./library.mjs";
+import { apiKey, client, dayStart, format, mean, readBenchmark, verdict } from "./analytics.mjs";
+import { checks, configIds } from "./launch.mjs";
 import { ROOT } from "./studio.mjs";
 import { longString, mappings, scriptKind } from "./sync.mjs";
 
@@ -215,4 +217,133 @@ test("every skill is in AGENTS.md's index, and CLAUDE.md points at AGENTS.md", (
     assert.ok(text.split("\n").length < 10, `${file} should only point at AGENTS.md`);
   }
   assert.match(readFileSync(join(ROOT, ".mcp.json"), "utf8"), /StudioMCP/, ".mcp.json doesn't run StudioMCP");
+});
+
+// The analytics client against the response shapes in Roblox's docs (roblox-launch/references/analytics-api.md),
+// with a stand-in fetch: no API key or network needed.
+test("analytics: request body, polling a long query, errors, benchmarks and verdicts", async () => {
+  const calls = [];
+  const replies = [
+    { status: 202, body: { path: "v1/universes/9/operations/metrics/op1", done: false } },
+    { status: 200, body: { path: "v1/universes/9/operations/metrics/op1", done: false } },
+    {
+      status: 200,
+      body: {
+        done: true,
+        response: {
+          values: [
+            {
+              breakdowns: [{ dimension: "Platform", value: "Phone" }],
+              dataPoints: [
+                { time: "2026-01-01T00:00:00Z", value: 0.1 },
+                { time: "2026-01-02T00:00:00Z", value: 0.2 },
+                { time: "2026-01-03T00:00:00Z", value: 9, status: "NotStatisticallySignificant" },
+              ],
+            },
+          ],
+        },
+      },
+    },
+  ];
+  const fetchImpl = async (url, init) => {
+    calls.push({ url, init });
+    const r = replies.shift();
+    return { status: r.status, text: async () => JSON.stringify(r.body) };
+  };
+  const api = client({ key: "k", universeId: 9, fetchImpl, wait: async () => {} });
+  const series = await api.query({ metric: "ForwardD1Retention", start: "2026-01-01T00:00:00Z", end: "2026-01-04T00:00:00Z", breakdown: ["Platform"] });
+  assert.equal(calls[0].url, "https://apis.roblox.com/analytics-query-api/v1/universes/9/metrics");
+  assert.equal(calls[0].init.headers["x-api-key"], "k");
+  assert.deepEqual(JSON.parse(calls[0].init.body), {
+    metric: "ForwardD1Retention",
+    granularity: "OneDay",
+    startTime: "2026-01-01T00:00:00Z",
+    endTime: "2026-01-04T00:00:00Z",
+    breakdown: ["Platform"],
+  });
+  assert.equal(calls[1].url, "https://apis.roblox.com/analytics-query-api/v1/universes/9/operations/metrics/op1");
+  assert.equal(calls.length, 3);
+  // The untrustworthy point is left out of the mean.
+  assert.ok(Math.abs(mean(series[0].dataPoints) - 0.15) < 1e-9);
+
+  const failing = client({
+    key: "k",
+    universeId: 9,
+    wait: async () => {},
+    fetchImpl: async () => ({ status: 200, text: async () => JSON.stringify({ done: true, error: { code: 2001, message: "bad granularity" } }) }),
+  });
+  await assert.rejects(failing.query({ metric: "X", start: "a", end: "b" }), /2001: bad granularity/);
+  const locked = client({ key: "k", universeId: 9, fetchImpl: async () => ({ status: 403, text: async () => "{}" }) });
+  await assert.rejects(locked.query({ metric: "X", start: "a", end: "b" }), /universe\.analytics:read/);
+  assert.throws(() => client({ key: null, universeId: 9 }), /ROBLOX_API_KEY/);
+
+  const bench = readBenchmark({
+    result: {
+      values: [
+        { breakdownValue: [{ dimension: "Percentile", value: "50" }], dataPoints: [{ value: 0.12, metadata: { benchmarkType: "BENCHMARK_TYPE_GENRE" } }] },
+        { breakdownValue: [{ dimension: "Percentile", value: "90" }], dataPoints: [{ value: 0.19 }] },
+      ],
+    },
+    objective: "BENCHMARK_OBJECTIVE_MAXIMIZE",
+  });
+  assert.deepEqual([bench.p50, bench.p90, bench.type], [0.12, 0.19, "BENCHMARK_TYPE_GENRE"]);
+  assert.equal(verdict(0.2, bench), "top");
+  assert.equal(verdict(0.15, bench), "ok");
+  assert.equal(verdict(0.05, bench), "low");
+  assert.equal(verdict(0.05, { p10: 0.03, p50: 0.1 }, true), "ok"); // lower is better
+  assert.equal(verdict(0.02, { p10: 0.03, p50: 0.1 }, true), "top");
+  assert.equal(verdict(0.3, { p10: 0.03, p50: 0.1 }, true), "low");
+  assert.equal(verdict(0.3, readBenchmark({ result: {} })), null);
+  assert.equal(format(0.1234, "pct"), "12%");
+  assert.equal(format(0.016, "pct"), "1.6%");
+  assert.equal(dayStart(1, Date.parse("2026-12-11T15:00:00Z")), "2026-12-10T00:00:00Z");
+});
+
+test("analytics: the API key comes from the environment or .env, never required to be committed", () => {
+  assert.equal(apiKey({ ROBLOX_API_KEY: "env-key" }, "/nonexistent"), "env-key");
+  const dir = mkdtempSync(join(tmpdir(), "bloxkit-env-"));
+  try {
+    writeFileSync(join(dir, ".env"), 'OTHER=1\nROBLOX_API_KEY="file-key"\n');
+    assert.equal(apiKey({}, dir), "file-key");
+    assert.equal(apiKey({}, "/nonexistent"), null);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+  assert.match(readFileSync(join(ROOT, ".gitignore"), "utf8"), /^\.env$/m);
+});
+
+test("launch: Config's Robux ids, and the checks a game's page and code get", async () => {
+  assert.deepEqual(configIds("return {\n\tpasses = { vip = 123, x2 = 0 }, -- VIP\n\tproducts = { skip = 45 },\n}"), {
+    passes: { vip: 123, x2: 0 },
+    products: { skip: 45 },
+  });
+  assert.deepEqual(configIds("return { coins = 1 }"), { passes: {}, products: {} });
+  const root = mkdtempSync(join(tmpdir(), "bloxkit-launch-"));
+  try {
+    const dir = join(root, "gem");
+    cpSync(join(ROOT, "tools", "templates", "blank"), dir, { recursive: true });
+    const gameFile = join(dir, "game.json");
+    const game = JSON.parse(readFileSync(gameFile, "utf8"));
+    writeFileSync(gameFile, JSON.stringify({ ...game, place: { placeId: 1, universeId: 2 } }));
+    writeFileSync(join(dir, "src", "shared", "Config.luau"), "return { passes = { vip = 7 }, products = { skip = 0 } }");
+    const roblox = {
+      games: async () => [{ name: "Gem Hunt", description: "Dig for gems with friends, sell them, open new caves.", genreL1: "Simulation", copyable: true }],
+      media: async () => ({ icon: "x", screenshots: [] }),
+      gamePasses: async () => [{ id: 7, name: "VIP", price: 249, forSale: true }],
+      developerProducts: async () => [],
+    };
+    const rows = await checks(dir, { roblox, key: null });
+    const result = (what) => rows.find((r) => r[1] === what)?.[0];
+    assert.equal(result("copying off"), "FAIL");
+    assert.equal(result("thumbnails"), "FAIL");
+    assert.equal(result("icon"), "PASS");
+    assert.equal(result("passes.vip"), "PASS");
+    assert.equal(result("products.skip"), "WARN");
+    assert.equal(result("analytics API key"), "WARN");
+    assert.equal(result("onboarding funnel"), "WARN");
+    // The test games say so, and launch refuses them.
+    assert.equal((await checks(join(ROOT, "games", "miner"), { roblox, key: "k" }))[0][1], "a test game");
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
 });

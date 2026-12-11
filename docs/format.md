@@ -5,6 +5,7 @@ One per game, in `games/<game>/game.json`. It's the brief everyone works from: t
 ```jsonc
 {
   "name": "Blox Tower",                // shown to players
+  "test": true,                        // a test game for the kit and tools, never released (leave out for a real one)
   "genre": "obby",                     // a folder in docs/genres/
   "pitch": "…",                        // two or three sentences: the hook and what you do
   "place": { "placeId": 0, "universeId": 0 },   // the Studio place it's built into

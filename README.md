@@ -33,6 +33,9 @@ npm run new -- <game> --blank                # start a new game (or --from <game
 npm run studio -- list                       # every Studio MCP tool
 npm run research -- charts top-trending --genre obby   # study live games: charts, game, videos, wiki, repos
 npm run research -- benchmark                # store prices, badges and update cadence across the top charts
+npm run launch -- games/<game>               # is it ready to publish? (page, store, thumbnails, funnel, key)
+npm run thumbnails -- games/<game>           # candidate 16:9 thumbnails and an icon from the built map
+npm run stats -- games/<game> [--funnel]     # a live game's analytics against similar games, and what to fix first
 ```
 
 Then press Play in Studio. `AGENTS.md` has the whole workflow and conventions, for any agent (`CLAUDE.md` points to it).

@@ -20,6 +20,9 @@
     "device": "node tools/device.mjs",
     "verify": "node tools/verify.mjs",
     "new": "node tools/new.mjs",
-    "research": "NODE_USE_ENV_PROXY=1 node tools/research.mjs"
+    "research": "NODE_USE_ENV_PROXY=1 node tools/research.mjs",
+    "launch": "NODE_USE_ENV_PROXY=1 node tools/launch.mjs",
+    "stats": "NODE_USE_ENV_PROXY=1 node tools/analytics.mjs",
+    "thumbnails": "node tools/thumbnails.mjs"
   }
 }

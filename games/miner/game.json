@@ -1,5 +1,6 @@
 {
   "name": "Blox Miner",
+  "test": true,
   "genre": "simulator",
   "pitch": "Mine glowing ores in three walled zones, fill your backpack, sell at the pad, and spend the coins on a stronger pickaxe, a bigger backpack and the gates to deeper zones.",
   "place": {

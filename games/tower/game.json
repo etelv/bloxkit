@@ -1,5 +1,6 @@
 {
   "name": "Blox Tower",
+  "test": true,
   "genre": "obby",
   "pitch": "Climb a spiral tower of 24 stages over a lava sea: jumps, kill stripes, spinners, movers, vanishing glass, trusses and bounce pads. Coins along the way buy a trail, faster shoes and higher jumps, or skip a stage.",
   "place": {
