@@ -1,0 +1,429 @@
+{
+  "takenAt": "2026-12-11T12:47:02.022Z",
+  "game": {
+    "universeId": 10776692342,
+    "placeId": 134649509355224,
+    "name": "Snipe For Animals",
+    "description": "🦁 Welcome to Snipe for Animals!\n\nHow to Play:\n🎯 Snipe an animal from as far as you can\n💰 Keep them in your pen to earn money\n🔫 Buy better guns to catch rarer animals\n💪 Train on dummy stands to boost your Range\n🌍 Reach new areas with stronger and rarer animals",
+    "creator": "Marde Studios",
+    "creatorType": "Group",
+    "genre": "All",
+    "genreL1": "Simulation",
+    "genreL2": "Tycoon",
+    "playing": 219492,
+    "visits": 103159168,
+    "favorites": 2019489,
+    "maxPlayers": 6,
+    "created": "2026-11-14T19:03:12.724Z",
+    "updated": "2026-12-09T19:31:28.371Z",
+    "price": null,
+    "copyable": false,
+    "upVotes": 125467,
+    "downVotes": 4954,
+    "likeRatio": 0.9620153196187731
+  },
+  "passes": [
+    {
+      "id": 2092929956,
+      "name": "x2 Range",
+      "description": "",
+      "price": 149,
+      "forSale": true,
+      "icon": 99852258479655,
+      "created": "2026-11-19T11:27:13.938Z",
+      "updated": "2026-12-07T11:23:42.069Z"
+    },
+    {
+      "id": 2094273964,
+      "name": "x2 Money",
+      "description": "",
+      "price": 149,
+      "forSale": true,
+      "icon": 93518285225341,
+      "created": "2026-11-19T11:27:12.005Z",
+      "updated": "2026-12-07T11:23:42.069Z"
+    }
+  ],
+  "products": [
+    {
+      "id": 3733476771,
+      "name": "Scaled Egg",
+      "description": "",
+      "price": 79,
+      "forSale": true,
+      "icon": 100216395160491,
+      "created": "2026-11-19T11:26:07.657Z",
+      "updated": "2026-12-07T11:25:06.646Z"
+    },
+    {
+      "id": 3733476787,
+      "name": "3 Scaled Eggs",
+      "description": "",
+      "price": 199,
+      "forSale": true,
+      "icon": 87509586789149,
+      "created": "2026-11-19T11:26:11.101Z",
+      "updated": "2026-12-07T11:25:06.646Z"
+    },
+    {
+      "id": 3733476796,
+      "name": "10 Scaled Eggs",
+      "description": "",
+      "price": 599,
+      "forSale": true,
+      "icon": 133312402887566,
+      "created": "2026-11-19T11:26:14.562Z",
+      "updated": "2026-12-07T11:25:06.646Z"
+    },
+    {
+      "id": 3733476808,
+      "name": "Rainbow Egg",
+      "description": "",
+      "price": 99,
+      "forSale": true,
+      "icon": 135047708028880,
+      "created": "2026-11-19T11:26:17.802Z",
+      "updated": "2026-12-07T11:25:06.646Z"
+    },
+    {
+      "id": 3733476819,
+      "name": "3 Rainbow Eggs",
+      "description": "",
+      "price": 249,
+      "forSale": true,
+      "icon": 95336384126371,
+      "created": "2026-11-19T11:26:21.016Z",
+      "updated": "2026-12-07T11:25:06.646Z"
+    },
+    {
+      "id": 3733476831,
+      "name": "Money Pack 1",
+      "description": "",
+      "price": 24,
+      "forSale": true,
+      "icon": 91983257914462,
+      "created": "2026-11-19T11:26:24.173Z",
+      "updated": "2026-12-07T14:26:38.068Z"
+    },
+    {
+      "id": 3733476845,
+      "name": "Money Pack 2",
+      "description": "",
+      "price": 59,
+      "forSale": true,
+      "icon": 92976597842012,
+      "created": "2026-11-19T11:26:27.372Z",
+      "updated": "2026-12-07T14:26:43.808Z"
+    },
+    {
+      "id": 3733476862,
+      "name": "Money Pack 3",
+      "description": "",
+      "price": 79,
+      "forSale": true,
+      "icon": 113360870980470,
+      "created": "2026-11-19T11:26:30.794Z",
+      "updated": "2026-12-07T14:26:49.89Z"
+    },
+    {
+      "id": 3733476876,
+      "name": "Money Pack 4",
+      "description": "",
+      "price": 199,
+      "forSale": true,
+      "icon": 77204740401248,
+      "created": "2026-11-19T11:26:34.033Z",
+      "updated": "2026-12-07T14:26:55.332Z"
+    },
+    {
+      "id": 3733476886,
+      "name": "Range Pack 1",
+      "description": "",
+      "price": 39,
+      "forSale": true,
+      "icon": 139137518096669,
+      "created": "2026-11-19T11:26:37.311Z",
+      "updated": "2026-12-07T14:25:51.733Z"
+    },
+    {
+      "id": 3733476899,
+      "name": "Range Pack 2",
+      "description": "",
+      "price": 99,
+      "forSale": true,
+      "icon": 109746823534331,
+      "created": "2026-11-19T11:26:40.545Z",
+      "updated": "2026-12-07T14:26:14.697Z"
+    },
+    {
+      "id": 3733476909,
+      "name": "Range Pack 3",
+      "description": "",
+      "price": 179,
+      "forSale": true,
+      "icon": 123014116643947,
+      "created": "2026-11-19T11:26:43.724Z",
+      "updated": "2026-12-07T14:26:04.687Z"
+    },
+    {
+      "id": 3733476917,
+      "name": "Gold Dice",
+      "description": "",
+      "price": null,
+      "forSale": false,
+      "icon": 87720707509641,
+      "created": "2026-11-19T11:26:46.956Z",
+      "updated": "2026-12-05T21:29:19.944Z"
+    },
+    {
+      "id": 3733476929,
+      "name": "Rainbow Dice",
+      "description": "",
+      "price": 69,
+      "forSale": true,
+      "icon": 118837930770146,
+      "created": "2026-11-19T11:26:50.255Z",
+      "updated": "2026-12-07T11:25:06.646Z"
+    },
+    {
+      "id": 3733476943,
+      "name": "Void Dice",
+      "description": "",
+      "price": 299,
+      "forSale": true,
+      "icon": 118298427558781,
+      "created": "2026-11-19T11:26:53.92Z",
+      "updated": "2026-12-07T11:25:06.646Z"
+    },
+    {
+      "id": 3733476955,
+      "name": "Glitch Dice",
+      "description": "",
+      "price": 499,
+      "forSale": true,
+      "icon": 126729634235741,
+      "created": "2026-11-19T11:26:57.165Z",
+      "updated": "2026-12-07T11:25:06.646Z"
+    },
+    {
+      "id": 3733476969,
+      "name": "Super Lucky Snipe",
+      "description": "",
+      "price": 14,
+      "forSale": true,
+      "icon": 120641985421516,
+      "created": "2026-11-19T11:27:00.544Z",
+      "updated": "2026-12-07T11:25:06.646Z"
+    },
+    {
+      "id": 3733476980,
+      "name": "3 Super Lucky Snipes",
+      "description": "",
+      "price": 39,
+      "forSale": true,
+      "icon": 90288764237222,
+      "created": "2026-11-19T11:27:03.771Z",
+      "updated": "2026-12-07T11:25:06.646Z"
+    },
+    {
+      "id": 3733476995,
+      "name": "10 Super Lucky Snipes",
+      "description": "",
+      "price": 119,
+      "forSale": true,
+      "icon": 105802379873414,
+      "created": "2026-11-19T11:27:07.001Z",
+      "updated": "2026-12-07T11:25:06.646Z"
+    },
+    {
+      "id": 3733477007,
+      "name": "x2 Offline Earnings",
+      "description": "",
+      "price": 39,
+      "forSale": true,
+      "icon": 71652488377848,
+      "created": "2026-11-19T11:27:10.084Z",
+      "updated": "2026-12-07T11:25:06.646Z"
+    },
+    {
+      "id": 3736555832,
+      "name": "Bounty Reroll",
+      "description": "",
+      "price": null,
+      "forSale": false,
+      "icon": 82413535051823,
+      "created": "2026-11-26T14:01:53.238Z",
+      "updated": "2026-12-07T14:28:05.402Z"
+    },
+    {
+      "id": 3736555856,
+      "name": "New Bounties",
+      "description": "",
+      "price": 29,
+      "forSale": true,
+      "icon": 78961278834930,
+      "created": "2026-11-26T14:01:56.45Z",
+      "updated": "2026-12-07T14:27:51.581Z"
+    },
+    {
+      "id": 3739019810,
+      "name": "2x Frost Chance",
+      "description": "",
+      "price": 49,
+      "forSale": true,
+      "icon": 140668022345464,
+      "created": "2026-12-03T11:09:40.721Z",
+      "updated": "2026-12-07T14:28:10.881Z"
+    },
+    {
+      "id": 3739639604,
+      "name": "Gift x2 Range",
+      "description": "",
+      "price": 149,
+      "forSale": true,
+      "icon": 74315742833954,
+      "created": "2026-12-04T17:39:18.127Z",
+      "updated": "2026-12-07T11:25:06.646Z"
+    },
+    {
+      "id": 3739639964,
+      "name": "Gift x2 Money",
+      "description": "",
+      "price": 149,
+      "forSale": true,
+      "icon": 88846103612679,
+      "created": "2026-12-04T17:40:05.54Z",
+      "updated": "2026-12-07T11:25:06.646Z"
+    },
+    {
+      "id": 3740376110,
+      "name": "25 Super Lucky Snipes",
+      "description": "",
+      "price": 269,
+      "forSale": true,
+      "icon": 134333621216186,
+      "created": "2026-12-05T21:44:22.646Z",
+      "updated": "2026-12-07T11:25:06.646Z"
+    },
+    {
+      "id": 3740820638,
+      "name": "New Player Deal",
+      "description": "",
+      "price": 49,
+      "forSale": true,
+      "icon": 105527038870341,
+      "created": "2026-12-06T20:48:13.035Z",
+      "updated": "2026-12-07T11:25:06.646Z"
+    },
+    {
+      "id": 3740826858,
+      "name": "New Player Deal!",
+      "description": "",
+      "price": 49,
+      "forSale": true,
+      "icon": 131446049317988,
+      "created": "2026-12-06T21:01:58.873Z",
+      "updated": "2026-12-07T11:25:06.646Z"
+    }
+  ],
+  "badges": [
+    {
+      "id": 425837391874052,
+      "name": "Rookie Hunter",
+      "description": "Catch your first animal",
+      "enabled": true,
+      "created": "2026-12-01T14:02:56.135+00:00",
+      "updated": "2026-12-01T14:02:56.135+00:00",
+      "awarded": 18241080,
+      "winRate": 0.834,
+      "icon": 127360229579291
+    },
+    {
+      "id": 2499257498155134,
+      "name": "Chasing Rainbows",
+      "description": "Catch a Rainbow animal",
+      "enabled": true,
+      "created": "2026-12-01T14:04:01.778+00:00",
+      "updated": "2026-12-01T14:04:01.778+00:00",
+      "awarded": 10079075,
+      "winRate": 0.408,
+      "icon": 77601055447241
+    },
+    {
+      "id": 2484816420984930,
+      "name": "Collector",
+      "description": "Complete a stage of the Animal Index",
+      "enabled": true,
+      "created": "2026-12-01T14:05:00.609+00:00",
+      "updated": "2026-12-01T14:05:00.609+00:00",
+      "awarded": 3837992,
+      "winRate": 0.138,
+      "icon": 116759501165555
+    },
+    {
+      "id": 4458845893516181,
+      "name": "Lucky Shot",
+      "description": "Make a catch rarer than 1 in 25,000",
+      "enabled": true,
+      "created": "2026-12-01T14:09:15.1+00:00",
+      "updated": "2026-12-01T14:09:15.1+00:00",
+      "awarded": 7672227,
+      "winRate": 0.291,
+      "icon": 134361833510017
+    },
+    {
+      "id": 4111552837446335,
+      "name": "Big Game Hunter",
+      "description": "Catch a Colossal or larger animal",
+      "enabled": true,
+      "created": "2026-12-01T14:10:22.94+00:00",
+      "updated": "2026-12-05T22:03:06.889+00:00",
+      "awarded": 2821845,
+      "winRate": 0.106,
+      "icon": 84864672382157
+    },
+    {
+      "id": 1668005515947114,
+      "name": "Mystery Solved",
+      "description": "Catch a Mystery animal",
+      "enabled": true,
+      "created": "2026-12-01T14:08:56.462+00:00",
+      "updated": "2026-12-01T14:08:56.462+00:00",
+      "awarded": 5127446,
+      "winRate": 0.232,
+      "icon": 130454998059917
+    },
+    {
+      "id": 2243048835895296,
+      "name": "One in a Million",
+      "description": "Make a catch rarer than 1 in 1,000,000",
+      "enabled": true,
+      "created": "2026-12-01T14:09:35.658+00:00",
+      "updated": "2026-12-01T14:09:35.658+00:00",
+      "awarded": 1406655,
+      "winRate": 0.054,
+      "icon": 95269486270114
+    },
+    {
+      "id": 4460329615835675,
+      "name": "Master Hunter",
+      "description": "Complete every stage of the Animal Index",
+      "enabled": true,
+      "created": "2026-12-01T14:09:54.697+00:00",
+      "updated": "2026-12-01T14:09:54.697+00:00",
+      "awarded": 43104,
+      "winRate": 0.002,
+      "icon": 78533857280023
+    }
+  ],
+  "media": {
+    "screenshots": [
+      "https://tr.rbxcdn.com/180DAY-5aef48540ad485c8193476bed98d1570/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-c9926599a70b0e7e3a8ea6e7bc5d3e93/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-753924ed8eea38db791a131dcf98c0ce/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-091b5a8c192f161a7559980f8a418b09/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-f3c7c91f6e6dcda84fc53ace514ac7b6/768/432/Image/Png/noFilter"
+    ],
+    "icon": "https://tr.rbxcdn.com/180DAY-caff863df90c35293773b276f7f734cf/512/512/Image/Png/noFilter"
+  }
+}

@@ -1,0 +1,5255 @@
+{
+  "takenAt": "2026-12-11T12:47:11.125Z",
+  "game": {
+    "universeId": 10775691788,
+    "placeId": 128516664027669,
+    "name": "Throw An Egg Into Space",
+    "description": "Welcome to Throw An Egg Into Space!\n\nHow to Play:\n🥚 Throw your egg as high as you can\n🎯 Tap the meter at the top for a PERFECT throw\n🐣 Every egg lands and hatches a pet\n💰 Put pets in your pen to earn cash\n💪 Lift curl bars to gain Strength\n🚀 Reach new arenas: the Moon, the Sun, the Universe and beyond\n\n🎁 ACTIVE CODES\n・BLIZZARD\n・20KLIKES\n・SKYFORGE\n\nLIKE THE GAME FOR THE MORE CODES\nJOIN OUR COMMUNITY SERVER FOR +10% LUCK CODE",
+    "creator": "Port Studioz",
+    "creatorType": "Group",
+    "genre": "All",
+    "genreL1": "Simulation",
+    "genreL2": "Tycoon",
+    "playing": 81573,
+    "visits": 42285131,
+    "favorites": 1298318,
+    "maxPlayers": 5,
+    "created": "2026-11-10T15:36:54.705Z",
+    "updated": "2026-12-11T12:33:51.745Z",
+    "price": null,
+    "copyable": false,
+    "upVotes": 29491,
+    "downVotes": 1579,
+    "likeRatio": 0.9491792726102349
+  },
+  "passes": [
+    {
+      "id": 2089133772,
+      "name": "Triple Toss",
+      "description": "Throw 3 eggs at once: every toss gives you 3 pets. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 79518231503524,
+      "created": "2026-11-16T22:06:56.999Z",
+      "updated": "2026-12-10T14:01:25.533Z"
+    },
+    {
+      "id": 2107186701,
+      "name": "Mega Lucky X20",
+      "description": "x20 LUCK on every free toss, forever! Way fewer common pets, way more Gold, Diamond, Rainbow and Dark Matter. Own Lucky X5 too for x100",
+      "price": 499,
+      "forSale": true,
+      "icon": 99632159838692,
+      "created": "2026-12-01T20:34:56.629Z",
+      "updated": "2026-12-10T14:01:26.676Z"
+    },
+    {
+      "id": 2107252715,
+      "name": "Lucky X5",
+      "description": "x5 LUCK on every free toss, forever. Fewer common pets, more Gold, Diamond, Rainbow and Dark Matter. Own Mega Lucky too for x100",
+      "price": 199,
+      "forSale": true,
+      "icon": 118743276953789,
+      "created": "2026-12-01T20:34:52.108Z",
+      "updated": "2026-12-10T14:01:25.86Z"
+    },
+    {
+      "id": 2082278462,
+      "name": "2x Cash",
+      "description": "Every pet earns double. Forever.",
+      "price": 149,
+      "forSale": true,
+      "icon": 79309942548163,
+      "created": "2026-11-12T10:03:31.275Z",
+      "updated": "2026-12-10T14:01:26.827Z"
+    },
+    {
+      "id": 2109084899,
+      "name": "Auto Toss",
+      "description": "Tosses for you, even while you're AFK. Forever. Also gives a 500-pet backpack.",
+      "price": 199,
+      "forSale": true,
+      "icon": 127215270171572,
+      "created": "2026-12-05T03:31:38.773Z",
+      "updated": "2026-12-10T14:01:25.533Z"
+    },
+    {
+      "id": 2088233665,
+      "name": "Fat King Rabbit",
+      "description": "The Fat King Rabbit moves into your pen for good and earns what your BEST PET earns +100%, and never less than $10K a second, even with no pets.",
+      "price": null,
+      "forSale": false,
+      "icon": 78841736900757,
+      "created": "2026-11-16T22:06:59.169Z",
+      "updated": "2026-11-20T22:06:22.589Z"
+    },
+    {
+      "id": 2087957620,
+      "name": "2x Growth",
+      "description": "Eggs in your pen grow 2x faster. Forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 109357288176468,
+      "created": "2026-11-16T22:06:52.445Z",
+      "updated": "2026-11-17T10:25:27.638Z"
+    }
+  ],
+  "products": [
+    {
+      "id": 3730607844,
+      "name": "Cash Pack: Handful",
+      "description": "Cash right now: 10 minutes of what your pets earn (at least $2.5K).",
+      "price": 49,
+      "forSale": true,
+      "icon": 121865323825904,
+      "created": "2026-11-12T10:03:07.163Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3730607850,
+      "name": "Cash Pack: Stack",
+      "description": "Cash right now: 30 minutes of what your pets earn (at least $10K).",
+      "price": 99,
+      "forSale": true,
+      "icon": 134007013981451,
+      "created": "2026-11-12T10:03:09.848Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3730607854,
+      "name": "Cash Pack: Bag",
+      "description": "Cash right now: 2 hours of what your pets earn (at least $50K).",
+      "price": 249,
+      "forSale": true,
+      "icon": 71366749524269,
+      "created": "2026-11-12T10:03:12.357Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3730607873,
+      "name": "Cash Pack: Crate",
+      "description": "Cash right now: 6 hours of what your pets earn (at least $250K).",
+      "price": 499,
+      "forSale": true,
+      "icon": 117832558937964,
+      "created": "2026-11-12T10:03:18.44Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3730607878,
+      "name": "Cash Pack: Vault",
+      "description": "Cash right now: a whole day of what your pets earn (at least $1.5M).",
+      "price": 799,
+      "forSale": true,
+      "icon": 139353725627575,
+      "created": "2026-11-12T10:03:21.032Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3730607886,
+      "name": "Cash Pack: Mountain",
+      "description": "Cash right now: 3 days of what your pets earn (at least $6M).",
+      "price": null,
+      "forSale": false,
+      "icon": 113743264134358,
+      "created": "2026-11-12T10:03:23.579Z",
+      "updated": "2026-11-16T23:23:17.856Z"
+    },
+    {
+      "id": 3730731819,
+      "name": "Donut Bar",
+      "description": "Upgrade to the Donut Bar: more Strength with every lift.",
+      "price": 29,
+      "forSale": true,
+      "icon": 117215695877285,
+      "created": "2026-11-12T22:23:07.766Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3730733489,
+      "name": "Diamond Bar",
+      "description": "Upgrade to the Diamond Bar: more Strength with every lift.",
+      "price": 59,
+      "forSale": true,
+      "icon": 101419780497295,
+      "created": "2026-11-12T22:31:25.363Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3730733523,
+      "name": "Earth Bar",
+      "description": "Upgrade to the Earth Bar: more Strength with every lift.",
+      "price": 99,
+      "forSale": true,
+      "icon": 81729860649478,
+      "created": "2026-11-12T22:31:34.532Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3730733538,
+      "name": "Bar Upgrade (retired)",
+      "description": "No longer sold in the game.",
+      "price": 1560,
+      "forSale": true,
+      "icon": 108948135049903,
+      "created": "2026-11-12T22:31:40.8Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3730733550,
+      "name": "Black Hole Bar",
+      "description": "Upgrade to the Black Hole Bar: more Strength with every lift.",
+      "price": 249,
+      "forSale": true,
+      "icon": 137938497188277,
+      "created": "2026-11-12T22:31:44.008Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3730733567,
+      "name": "Divine Bar",
+      "description": "Upgrade to the Divine Bar: more Strength with every lift.",
+      "price": 399,
+      "forSale": true,
+      "icon": 122491640810044,
+      "created": "2026-11-12T22:31:47.27Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3731867485,
+      "name": "24h Pen Lock (retired)",
+      "description": "Retired: there is no stealing any more.",
+      "price": null,
+      "forSale": false,
+      "icon": 126684039683914,
+      "created": "2026-11-15T16:31:52.385Z",
+      "updated": "2026-11-16T23:22:30.689Z"
+    },
+    {
+      "id": 3733959021,
+      "name": "Flash Deal: 2x Cash",
+      "description": "Every pet earns double. Forever. Half price for 10 minutes!",
+      "price": 74,
+      "forSale": true,
+      "icon": 87774866382666,
+      "created": "2026-11-20T17:06:26.244Z",
+      "updated": "2026-12-10T14:01:26.03Z"
+    },
+    {
+      "id": 3733959048,
+      "name": "Flash Deal: 3 Rainbow Eggs",
+      "description": "Three Rainbow Eggs at half price: each hatches a random Rainbow TITANIC pet from your best eggs. Odds are shown in the shop.",
+      "price": 79,
+      "forSale": true,
+      "icon": 123958723773148,
+      "created": "2026-11-20T17:06:34.478Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3733959062,
+      "name": "Flash Deal: 3 Mecha Eggs",
+      "description": "Three Mecha Eggs at half price: each hatches one of the Mecha pets. Odds are shown in the shop.",
+      "price": 99,
+      "forSale": true,
+      "icon": 104762397499655,
+      "created": "2026-11-20T17:06:40.856Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3734246164,
+      "name": "Gift: 2x Cash",
+      "description": "A gift for a friend: every pet they own earns double. Forever.",
+      "price": 149,
+      "forSale": true,
+      "icon": 83916023147934,
+      "created": "2026-11-21T18:56:28.706Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3734300609,
+      "name": "Arcforge Bar",
+      "description": "Upgrade to the Arcforge Bar: more Strength with every lift.",
+      "price": 599,
+      "forSale": true,
+      "icon": 91752908026277,
+      "created": "2026-11-21T21:20:11.646Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3734300787,
+      "name": "Dragonfire Bar",
+      "description": "Upgrade to the Dragonfire Bar: more Strength with every lift.",
+      "price": 999,
+      "forSale": true,
+      "icon": 126299007957620,
+      "created": "2026-11-21T21:20:37.037Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3734300804,
+      "name": "Chaosbringer Bar",
+      "description": "Upgrade to the Chaosbringer Bar, the strongest bar there is: more Strength with every lift.",
+      "price": 1099,
+      "forSale": true,
+      "icon": 128909387175574,
+      "created": "2026-11-21T21:20:39.789Z",
+      "updated": "2026-12-10T14:01:27.015Z"
+    },
+    {
+      "id": 3734300908,
+      "name": "Chroma Bar",
+      "description": "Upgrade to the Chroma Bar: more Strength with every lift.",
+      "price": 849,
+      "forSale": true,
+      "icon": 84942696756598,
+      "created": "2026-11-21T21:20:53.911Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3736978526,
+      "name": "2x Lift Speed (25 sec)",
+      "description": "Reward for watching a short video on the lifting pad: 2x lift speed for 25 seconds.",
+      "price": 5,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-27T12:24:34.445Z",
+      "updated": "2026-11-27T22:05:34.237Z"
+    },
+    {
+      "id": 3737407656,
+      "name": "Frost Egg x1",
+      "description": "A Frost Egg: one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 79,
+      "forSale": true,
+      "icon": 79799340548843,
+      "created": "2026-11-28T22:28:43.515Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3737407683,
+      "name": "Frost Egg x3",
+      "description": "Three Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 199,
+      "forSale": true,
+      "icon": 107601057820984,
+      "created": "2026-11-28T22:28:49.759Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3737407687,
+      "name": "Frost Egg x10",
+      "description": "Ten Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 499,
+      "forSale": true,
+      "icon": 115921926821068,
+      "created": "2026-11-28T22:28:51.408Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3737416455,
+      "name": "Crystal Bar",
+      "description": "Upgrade to the Crystal Bar: more Strength with every lift.",
+      "price": 49,
+      "forSale": true,
+      "icon": 135326853811990,
+      "created": "2026-11-28T23:10:05.107Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3737595116,
+      "name": "Forever Pack (1)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 49,
+      "forSale": true,
+      "icon": 140429457881768,
+      "created": "2026-11-29T17:02:40.581Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3737595143,
+      "name": "Forever Pack (2)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 99,
+      "forSale": true,
+      "icon": 120216901173733,
+      "created": "2026-11-29T17:02:47.419Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3737595152,
+      "name": "Forever Pack (3)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 249,
+      "forSale": true,
+      "icon": 100335362469289,
+      "created": "2026-11-29T17:02:49.219Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3737595158,
+      "name": "Forever Pack (4)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 499,
+      "forSale": true,
+      "icon": 87762554433761,
+      "created": "2026-11-29T17:02:52.699Z",
+      "updated": "2026-12-10T14:01:26.199Z"
+    },
+    {
+      "id": 3737595169,
+      "name": "Forever Pack (5)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 799,
+      "forSale": true,
+      "icon": 132714594036398,
+      "created": "2026-11-29T17:02:55.319Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3737595176,
+      "name": "Arena Bundle",
+      "description": "One time only: the arena's first egg in Rainbow, 2 hours of cash, XP and 3 Super Lucky Tosses.",
+      "price": 29,
+      "forSale": true,
+      "icon": 117389256194560,
+      "created": "2026-11-29T17:02:57.822Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3737658698,
+      "name": "Frost Egg x1 (2)",
+      "description": "One Frost Egg: one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 99,
+      "forSale": true,
+      "icon": 120156854165806,
+      "created": "2026-11-29T21:49:55.316Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3737658711,
+      "name": "Frost Egg x3 (2)",
+      "description": "Three Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 249,
+      "forSale": true,
+      "icon": 84483370712783,
+      "created": "2026-11-29T21:49:58.061Z",
+      "updated": "2026-12-10T14:01:25.552Z"
+    },
+    {
+      "id": 3737658723,
+      "name": "Frost Egg x10 (2)",
+      "description": "Ten Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 799,
+      "forSale": true,
+      "icon": 121299451244748,
+      "created": "2026-11-29T21:50:00.595Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3738119986,
+      "name": "Frost Egg x25",
+      "description": "Twenty-five Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 1199,
+      "forSale": true,
+      "icon": 109174057167055,
+      "created": "2026-12-01T16:20:49.937Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3738119994,
+      "name": "Frost Egg x25 (2)",
+      "description": "Twenty-five Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 1899,
+      "forSale": true,
+      "icon": 70504178492217,
+      "created": "2026-12-01T16:20:51.754Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3738180236,
+      "name": "Golden Advent",
+      "description": "The Advent Calendar's gold row: every door you opened pays its gold reward now, and every door after it pays one too. 5 Frost Eggs, 30 Super Lucky Tosses and cash over December.",
+      "price": 99,
+      "forSale": true,
+      "icon": 140542224602274,
+      "created": "2026-12-01T19:03:46.497Z",
+      "updated": "2026-12-10T14:01:37.838Z"
+    },
+    {
+      "id": 3738798299,
+      "name": "Gift: Triple Toss",
+      "description": "A gift for a friend: they throw 3 eggs at once, 3 pets every toss. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 89684213929439,
+      "created": "2026-12-03T01:01:31.361Z",
+      "updated": "2026-12-10T14:01:26.03Z"
+    },
+    {
+      "id": 3738798339,
+      "name": "Gift: Lucky",
+      "description": "A gift for a friend: x5 luck on every free toss. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 135810247254455,
+      "created": "2026-12-03T01:01:36.827Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3738798356,
+      "name": "Gift: Mega Lucky",
+      "description": "A gift for a friend: x20 luck on every free toss. Forever.",
+      "price": 499,
+      "forSale": true,
+      "icon": 90055173062710,
+      "created": "2026-12-03T01:01:39.335Z",
+      "updated": "2026-12-10T14:01:26.199Z"
+    },
+    {
+      "id": 3739599042,
+      "name": "+1 Pen Slot",
+      "description": "Room for one more pet in your pen, past the max. Yours forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 139019816745730,
+      "created": "2026-12-04T16:14:32.024Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3739659598,
+      "name": "Arena Pack",
+      "description": "Limited, once per new arena: the Strength to reach your next area, 1 Rainbow Egg and 3 Super Lucky Tosses. Rainbow Egg odds are shown before you buy.",
+      "price": 79,
+      "forSale": true,
+      "icon": 73298280053044,
+      "created": "2026-12-04T18:20:11.886Z",
+      "updated": "2026-12-10T14:01:27.015Z"
+    },
+    {
+      "id": 3739659621,
+      "name": "Big Arena Pack",
+      "description": "Limited, for a new arena: Strength Pack V's strength, 10 Rainbow Eggs and 10 Super Lucky Tosses. Rainbow Egg odds are shown before you buy.",
+      "price": null,
+      "forSale": false,
+      "icon": 117439195595894,
+      "created": "2026-12-04T18:20:15.335Z",
+      "updated": "2026-12-04T18:44:57.357Z"
+    },
+    {
+      "id": 3739750011,
+      "name": "Frost Egg x50",
+      "description": "50 Frost Eggs, hatched straight into your pen.",
+      "price": 2199,
+      "forSale": true,
+      "icon": 85536191905172,
+      "created": "2026-12-04T21:33:37.546Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3739910677,
+      "name": "Gift: Auto Toss",
+      "description": "Gift a friend Auto Toss: tosses for them, even while they're AFK. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 138078403746154,
+      "created": "2026-12-05T03:32:06.294Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3739910694,
+      "name": "Auto + Triple Toss",
+      "description": "Auto Toss and Triple Toss together, for good.",
+      "price": 349,
+      "forSale": true,
+      "icon": 71088793473270,
+      "created": "2026-12-05T03:32:09.111Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3740428625,
+      "name": "Gold Pass",
+      "description": "The Present Shop's GOLD PASS for this Christmas season: every present you catch counts x2 in your Present Shop wallet, 8 free Mystery Boxes every week, and the Winter Egg once.",
+      "price": 199,
+      "forSale": true,
+      "icon": 109757795289090,
+      "created": "2026-12-05T23:18:58.089Z",
+      "updated": "2026-12-11T04:53:43.928Z"
+    },
+    {
+      "id": 3741205393,
+      "name": "Free Cash (Ad)",
+      "description": "Reward for watching a short video at the Free Cash chest in the hub: a minute of your income.",
+      "price": 5,
+      "forSale": true,
+      "icon": 104807270019496,
+      "created": "2026-12-07T15:50:09.346Z",
+      "updated": "2026-12-07T15:50:09.395Z"
+    },
+    {
+      "id": 3742147721,
+      "name": "Bag of Presents",
+      "description": "Presents to spend in the Present Shop. Shop money only: your prize track does not move.",
+      "price": 79,
+      "forSale": true,
+      "icon": 103161698705731,
+      "created": "2026-12-09T20:53:43.312Z",
+      "updated": "2026-12-10T16:13:21.651Z"
+    },
+    {
+      "id": 3730607844,
+      "name": "Cash Pack: Handful",
+      "description": "Cash right now: 10 minutes of what your pets earn (at least $2.5K).",
+      "price": 49,
+      "forSale": true,
+      "icon": 121865323825904,
+      "created": "2026-11-12T10:03:07.163Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3730607850,
+      "name": "Cash Pack: Stack",
+      "description": "Cash right now: 30 minutes of what your pets earn (at least $10K).",
+      "price": 99,
+      "forSale": true,
+      "icon": 134007013981451,
+      "created": "2026-11-12T10:03:09.848Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3730607854,
+      "name": "Cash Pack: Bag",
+      "description": "Cash right now: 2 hours of what your pets earn (at least $50K).",
+      "price": 249,
+      "forSale": true,
+      "icon": 71366749524269,
+      "created": "2026-11-12T10:03:12.357Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3730607873,
+      "name": "Cash Pack: Crate",
+      "description": "Cash right now: 6 hours of what your pets earn (at least $250K).",
+      "price": 499,
+      "forSale": true,
+      "icon": 117832558937964,
+      "created": "2026-11-12T10:03:18.44Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3730607878,
+      "name": "Cash Pack: Vault",
+      "description": "Cash right now: a whole day of what your pets earn (at least $1.5M).",
+      "price": 799,
+      "forSale": true,
+      "icon": 139353725627575,
+      "created": "2026-11-12T10:03:21.032Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3730607886,
+      "name": "Cash Pack: Mountain",
+      "description": "Cash right now: 3 days of what your pets earn (at least $6M).",
+      "price": null,
+      "forSale": false,
+      "icon": 113743264134358,
+      "created": "2026-11-12T10:03:23.579Z",
+      "updated": "2026-11-16T23:23:17.856Z"
+    },
+    {
+      "id": 3730731819,
+      "name": "Donut Bar",
+      "description": "Upgrade to the Donut Bar: more Strength with every lift.",
+      "price": 29,
+      "forSale": true,
+      "icon": 117215695877285,
+      "created": "2026-11-12T22:23:07.766Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3730733489,
+      "name": "Diamond Bar",
+      "description": "Upgrade to the Diamond Bar: more Strength with every lift.",
+      "price": 59,
+      "forSale": true,
+      "icon": 101419780497295,
+      "created": "2026-11-12T22:31:25.363Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3730733523,
+      "name": "Earth Bar",
+      "description": "Upgrade to the Earth Bar: more Strength with every lift.",
+      "price": 99,
+      "forSale": true,
+      "icon": 81729860649478,
+      "created": "2026-11-12T22:31:34.532Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3730733538,
+      "name": "Bar Upgrade (retired)",
+      "description": "No longer sold in the game.",
+      "price": 1560,
+      "forSale": true,
+      "icon": 108948135049903,
+      "created": "2026-11-12T22:31:40.8Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3730733550,
+      "name": "Black Hole Bar",
+      "description": "Upgrade to the Black Hole Bar: more Strength with every lift.",
+      "price": 249,
+      "forSale": true,
+      "icon": 137938497188277,
+      "created": "2026-11-12T22:31:44.008Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3730733567,
+      "name": "Divine Bar",
+      "description": "Upgrade to the Divine Bar: more Strength with every lift.",
+      "price": 399,
+      "forSale": true,
+      "icon": 122491640810044,
+      "created": "2026-11-12T22:31:47.27Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3731867485,
+      "name": "24h Pen Lock (retired)",
+      "description": "Retired: there is no stealing any more.",
+      "price": null,
+      "forSale": false,
+      "icon": 126684039683914,
+      "created": "2026-11-15T16:31:52.385Z",
+      "updated": "2026-11-16T23:22:30.689Z"
+    },
+    {
+      "id": 3733959021,
+      "name": "Flash Deal: 2x Cash",
+      "description": "Every pet earns double. Forever. Half price for 10 minutes!",
+      "price": 74,
+      "forSale": true,
+      "icon": 87774866382666,
+      "created": "2026-11-20T17:06:26.244Z",
+      "updated": "2026-12-10T14:01:26.03Z"
+    },
+    {
+      "id": 3733959048,
+      "name": "Flash Deal: 3 Rainbow Eggs",
+      "description": "Three Rainbow Eggs at half price: each hatches a random Rainbow TITANIC pet from your best eggs. Odds are shown in the shop.",
+      "price": 79,
+      "forSale": true,
+      "icon": 123958723773148,
+      "created": "2026-11-20T17:06:34.478Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3733959062,
+      "name": "Flash Deal: 3 Mecha Eggs",
+      "description": "Three Mecha Eggs at half price: each hatches one of the Mecha pets. Odds are shown in the shop.",
+      "price": 99,
+      "forSale": true,
+      "icon": 104762397499655,
+      "created": "2026-11-20T17:06:40.856Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3734246164,
+      "name": "Gift: 2x Cash",
+      "description": "A gift for a friend: every pet they own earns double. Forever.",
+      "price": 149,
+      "forSale": true,
+      "icon": 83916023147934,
+      "created": "2026-11-21T18:56:28.706Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3734300609,
+      "name": "Arcforge Bar",
+      "description": "Upgrade to the Arcforge Bar: more Strength with every lift.",
+      "price": 599,
+      "forSale": true,
+      "icon": 91752908026277,
+      "created": "2026-11-21T21:20:11.646Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3734300787,
+      "name": "Dragonfire Bar",
+      "description": "Upgrade to the Dragonfire Bar: more Strength with every lift.",
+      "price": 999,
+      "forSale": true,
+      "icon": 126299007957620,
+      "created": "2026-11-21T21:20:37.037Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3734300804,
+      "name": "Chaosbringer Bar",
+      "description": "Upgrade to the Chaosbringer Bar, the strongest bar there is: more Strength with every lift.",
+      "price": 1099,
+      "forSale": true,
+      "icon": 128909387175574,
+      "created": "2026-11-21T21:20:39.789Z",
+      "updated": "2026-12-10T14:01:27.015Z"
+    },
+    {
+      "id": 3734300908,
+      "name": "Chroma Bar",
+      "description": "Upgrade to the Chroma Bar: more Strength with every lift.",
+      "price": 849,
+      "forSale": true,
+      "icon": 84942696756598,
+      "created": "2026-11-21T21:20:53.911Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3736978526,
+      "name": "2x Lift Speed (25 sec)",
+      "description": "Reward for watching a short video on the lifting pad: 2x lift speed for 25 seconds.",
+      "price": 5,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-27T12:24:34.445Z",
+      "updated": "2026-11-27T22:05:34.237Z"
+    },
+    {
+      "id": 3737407656,
+      "name": "Frost Egg x1",
+      "description": "A Frost Egg: one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 79,
+      "forSale": true,
+      "icon": 79799340548843,
+      "created": "2026-11-28T22:28:43.515Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3737407683,
+      "name": "Frost Egg x3",
+      "description": "Three Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 199,
+      "forSale": true,
+      "icon": 107601057820984,
+      "created": "2026-11-28T22:28:49.759Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3737407687,
+      "name": "Frost Egg x10",
+      "description": "Ten Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 499,
+      "forSale": true,
+      "icon": 115921926821068,
+      "created": "2026-11-28T22:28:51.408Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3737416455,
+      "name": "Crystal Bar",
+      "description": "Upgrade to the Crystal Bar: more Strength with every lift.",
+      "price": 49,
+      "forSale": true,
+      "icon": 135326853811990,
+      "created": "2026-11-28T23:10:05.107Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3737595116,
+      "name": "Forever Pack (1)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 49,
+      "forSale": true,
+      "icon": 140429457881768,
+      "created": "2026-11-29T17:02:40.581Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3737595143,
+      "name": "Forever Pack (2)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 99,
+      "forSale": true,
+      "icon": 120216901173733,
+      "created": "2026-11-29T17:02:47.419Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3737595152,
+      "name": "Forever Pack (3)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 249,
+      "forSale": true,
+      "icon": 100335362469289,
+      "created": "2026-11-29T17:02:49.219Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3737595158,
+      "name": "Forever Pack (4)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 499,
+      "forSale": true,
+      "icon": 87762554433761,
+      "created": "2026-11-29T17:02:52.699Z",
+      "updated": "2026-12-10T14:01:26.199Z"
+    },
+    {
+      "id": 3737595169,
+      "name": "Forever Pack (5)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 799,
+      "forSale": true,
+      "icon": 132714594036398,
+      "created": "2026-11-29T17:02:55.319Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3737595176,
+      "name": "Arena Bundle",
+      "description": "One time only: the arena's first egg in Rainbow, 2 hours of cash, XP and 3 Super Lucky Tosses.",
+      "price": 29,
+      "forSale": true,
+      "icon": 117389256194560,
+      "created": "2026-11-29T17:02:57.822Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3737658698,
+      "name": "Frost Egg x1 (2)",
+      "description": "One Frost Egg: one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 99,
+      "forSale": true,
+      "icon": 120156854165806,
+      "created": "2026-11-29T21:49:55.316Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3737658711,
+      "name": "Frost Egg x3 (2)",
+      "description": "Three Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 249,
+      "forSale": true,
+      "icon": 84483370712783,
+      "created": "2026-11-29T21:49:58.061Z",
+      "updated": "2026-12-10T14:01:25.552Z"
+    },
+    {
+      "id": 3737658723,
+      "name": "Frost Egg x10 (2)",
+      "description": "Ten Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 799,
+      "forSale": true,
+      "icon": 121299451244748,
+      "created": "2026-11-29T21:50:00.595Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3738119986,
+      "name": "Frost Egg x25",
+      "description": "Twenty-five Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 1199,
+      "forSale": true,
+      "icon": 109174057167055,
+      "created": "2026-12-01T16:20:49.937Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3738119994,
+      "name": "Frost Egg x25 (2)",
+      "description": "Twenty-five Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 1899,
+      "forSale": true,
+      "icon": 70504178492217,
+      "created": "2026-12-01T16:20:51.754Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3738180236,
+      "name": "Golden Advent",
+      "description": "The Advent Calendar's gold row: every door you opened pays its gold reward now, and every door after it pays one too. 5 Frost Eggs, 30 Super Lucky Tosses and cash over December.",
+      "price": 99,
+      "forSale": true,
+      "icon": 140542224602274,
+      "created": "2026-12-01T19:03:46.497Z",
+      "updated": "2026-12-10T14:01:37.838Z"
+    },
+    {
+      "id": 3738798299,
+      "name": "Gift: Triple Toss",
+      "description": "A gift for a friend: they throw 3 eggs at once, 3 pets every toss. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 89684213929439,
+      "created": "2026-12-03T01:01:31.361Z",
+      "updated": "2026-12-10T14:01:26.03Z"
+    },
+    {
+      "id": 3738798339,
+      "name": "Gift: Lucky",
+      "description": "A gift for a friend: x5 luck on every free toss. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 135810247254455,
+      "created": "2026-12-03T01:01:36.827Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3738798356,
+      "name": "Gift: Mega Lucky",
+      "description": "A gift for a friend: x20 luck on every free toss. Forever.",
+      "price": 499,
+      "forSale": true,
+      "icon": 90055173062710,
+      "created": "2026-12-03T01:01:39.335Z",
+      "updated": "2026-12-10T14:01:26.199Z"
+    },
+    {
+      "id": 3739599042,
+      "name": "+1 Pen Slot",
+      "description": "Room for one more pet in your pen, past the max. Yours forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 139019816745730,
+      "created": "2026-12-04T16:14:32.024Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3739659598,
+      "name": "Arena Pack",
+      "description": "Limited, once per new arena: the Strength to reach your next area, 1 Rainbow Egg and 3 Super Lucky Tosses. Rainbow Egg odds are shown before you buy.",
+      "price": 79,
+      "forSale": true,
+      "icon": 73298280053044,
+      "created": "2026-12-04T18:20:11.886Z",
+      "updated": "2026-12-10T14:01:27.015Z"
+    },
+    {
+      "id": 3739659621,
+      "name": "Big Arena Pack",
+      "description": "Limited, for a new arena: Strength Pack V's strength, 10 Rainbow Eggs and 10 Super Lucky Tosses. Rainbow Egg odds are shown before you buy.",
+      "price": null,
+      "forSale": false,
+      "icon": 117439195595894,
+      "created": "2026-12-04T18:20:15.335Z",
+      "updated": "2026-12-04T18:44:57.357Z"
+    },
+    {
+      "id": 3739750011,
+      "name": "Frost Egg x50",
+      "description": "50 Frost Eggs, hatched straight into your pen.",
+      "price": 2199,
+      "forSale": true,
+      "icon": 85536191905172,
+      "created": "2026-12-04T21:33:37.546Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3739910677,
+      "name": "Gift: Auto Toss",
+      "description": "Gift a friend Auto Toss: tosses for them, even while they're AFK. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 138078403746154,
+      "created": "2026-12-05T03:32:06.294Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3739910694,
+      "name": "Auto + Triple Toss",
+      "description": "Auto Toss and Triple Toss together, for good.",
+      "price": 349,
+      "forSale": true,
+      "icon": 71088793473270,
+      "created": "2026-12-05T03:32:09.111Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3740428625,
+      "name": "Gold Pass",
+      "description": "The Present Shop's GOLD PASS for this Christmas season: every present you catch counts x2 in your Present Shop wallet, 8 free Mystery Boxes every week, and the Winter Egg once.",
+      "price": 199,
+      "forSale": true,
+      "icon": 109757795289090,
+      "created": "2026-12-05T23:18:58.089Z",
+      "updated": "2026-12-11T04:53:43.928Z"
+    },
+    {
+      "id": 3741205393,
+      "name": "Free Cash (Ad)",
+      "description": "Reward for watching a short video at the Free Cash chest in the hub: a minute of your income.",
+      "price": 5,
+      "forSale": true,
+      "icon": 104807270019496,
+      "created": "2026-12-07T15:50:09.346Z",
+      "updated": "2026-12-07T15:50:09.395Z"
+    },
+    {
+      "id": 3742147721,
+      "name": "Bag of Presents",
+      "description": "Presents to spend in the Present Shop. Shop money only: your prize track does not move.",
+      "price": 79,
+      "forSale": true,
+      "icon": 103161698705731,
+      "created": "2026-12-09T20:53:43.312Z",
+      "updated": "2026-12-10T16:13:21.651Z"
+    },
+    {
+      "id": 3730607844,
+      "name": "Cash Pack: Handful",
+      "description": "Cash right now: 10 minutes of what your pets earn (at least $2.5K).",
+      "price": 49,
+      "forSale": true,
+      "icon": 121865323825904,
+      "created": "2026-11-12T10:03:07.163Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3730607850,
+      "name": "Cash Pack: Stack",
+      "description": "Cash right now: 30 minutes of what your pets earn (at least $10K).",
+      "price": 99,
+      "forSale": true,
+      "icon": 134007013981451,
+      "created": "2026-11-12T10:03:09.848Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3730607854,
+      "name": "Cash Pack: Bag",
+      "description": "Cash right now: 2 hours of what your pets earn (at least $50K).",
+      "price": 249,
+      "forSale": true,
+      "icon": 71366749524269,
+      "created": "2026-11-12T10:03:12.357Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3730607873,
+      "name": "Cash Pack: Crate",
+      "description": "Cash right now: 6 hours of what your pets earn (at least $250K).",
+      "price": 499,
+      "forSale": true,
+      "icon": 117832558937964,
+      "created": "2026-11-12T10:03:18.44Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3730607878,
+      "name": "Cash Pack: Vault",
+      "description": "Cash right now: a whole day of what your pets earn (at least $1.5M).",
+      "price": 799,
+      "forSale": true,
+      "icon": 139353725627575,
+      "created": "2026-11-12T10:03:21.032Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3730607886,
+      "name": "Cash Pack: Mountain",
+      "description": "Cash right now: 3 days of what your pets earn (at least $6M).",
+      "price": null,
+      "forSale": false,
+      "icon": 113743264134358,
+      "created": "2026-11-12T10:03:23.579Z",
+      "updated": "2026-11-16T23:23:17.856Z"
+    },
+    {
+      "id": 3730731819,
+      "name": "Donut Bar",
+      "description": "Upgrade to the Donut Bar: more Strength with every lift.",
+      "price": 29,
+      "forSale": true,
+      "icon": 117215695877285,
+      "created": "2026-11-12T22:23:07.766Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3730733489,
+      "name": "Diamond Bar",
+      "description": "Upgrade to the Diamond Bar: more Strength with every lift.",
+      "price": 59,
+      "forSale": true,
+      "icon": 101419780497295,
+      "created": "2026-11-12T22:31:25.363Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3730733523,
+      "name": "Earth Bar",
+      "description": "Upgrade to the Earth Bar: more Strength with every lift.",
+      "price": 99,
+      "forSale": true,
+      "icon": 81729860649478,
+      "created": "2026-11-12T22:31:34.532Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3730733538,
+      "name": "Bar Upgrade (retired)",
+      "description": "No longer sold in the game.",
+      "price": 1560,
+      "forSale": true,
+      "icon": 108948135049903,
+      "created": "2026-11-12T22:31:40.8Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3730733550,
+      "name": "Black Hole Bar",
+      "description": "Upgrade to the Black Hole Bar: more Strength with every lift.",
+      "price": 249,
+      "forSale": true,
+      "icon": 137938497188277,
+      "created": "2026-11-12T22:31:44.008Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3730733567,
+      "name": "Divine Bar",
+      "description": "Upgrade to the Divine Bar: more Strength with every lift.",
+      "price": 399,
+      "forSale": true,
+      "icon": 122491640810044,
+      "created": "2026-11-12T22:31:47.27Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3731867485,
+      "name": "24h Pen Lock (retired)",
+      "description": "Retired: there is no stealing any more.",
+      "price": null,
+      "forSale": false,
+      "icon": 126684039683914,
+      "created": "2026-11-15T16:31:52.385Z",
+      "updated": "2026-11-16T23:22:30.689Z"
+    },
+    {
+      "id": 3733959021,
+      "name": "Flash Deal: 2x Cash",
+      "description": "Every pet earns double. Forever. Half price for 10 minutes!",
+      "price": 74,
+      "forSale": true,
+      "icon": 87774866382666,
+      "created": "2026-11-20T17:06:26.244Z",
+      "updated": "2026-12-10T14:01:26.03Z"
+    },
+    {
+      "id": 3733959048,
+      "name": "Flash Deal: 3 Rainbow Eggs",
+      "description": "Three Rainbow Eggs at half price: each hatches a random Rainbow TITANIC pet from your best eggs. Odds are shown in the shop.",
+      "price": 79,
+      "forSale": true,
+      "icon": 123958723773148,
+      "created": "2026-11-20T17:06:34.478Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3733959062,
+      "name": "Flash Deal: 3 Mecha Eggs",
+      "description": "Three Mecha Eggs at half price: each hatches one of the Mecha pets. Odds are shown in the shop.",
+      "price": 99,
+      "forSale": true,
+      "icon": 104762397499655,
+      "created": "2026-11-20T17:06:40.856Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3734246164,
+      "name": "Gift: 2x Cash",
+      "description": "A gift for a friend: every pet they own earns double. Forever.",
+      "price": 149,
+      "forSale": true,
+      "icon": 83916023147934,
+      "created": "2026-11-21T18:56:28.706Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3734300609,
+      "name": "Arcforge Bar",
+      "description": "Upgrade to the Arcforge Bar: more Strength with every lift.",
+      "price": 599,
+      "forSale": true,
+      "icon": 91752908026277,
+      "created": "2026-11-21T21:20:11.646Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3734300787,
+      "name": "Dragonfire Bar",
+      "description": "Upgrade to the Dragonfire Bar: more Strength with every lift.",
+      "price": 999,
+      "forSale": true,
+      "icon": 126299007957620,
+      "created": "2026-11-21T21:20:37.037Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3734300804,
+      "name": "Chaosbringer Bar",
+      "description": "Upgrade to the Chaosbringer Bar, the strongest bar there is: more Strength with every lift.",
+      "price": 1099,
+      "forSale": true,
+      "icon": 128909387175574,
+      "created": "2026-11-21T21:20:39.789Z",
+      "updated": "2026-12-10T14:01:27.015Z"
+    },
+    {
+      "id": 3734300908,
+      "name": "Chroma Bar",
+      "description": "Upgrade to the Chroma Bar: more Strength with every lift.",
+      "price": 849,
+      "forSale": true,
+      "icon": 84942696756598,
+      "created": "2026-11-21T21:20:53.911Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3736978526,
+      "name": "2x Lift Speed (25 sec)",
+      "description": "Reward for watching a short video on the lifting pad: 2x lift speed for 25 seconds.",
+      "price": 5,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-27T12:24:34.445Z",
+      "updated": "2026-11-27T22:05:34.237Z"
+    },
+    {
+      "id": 3737407656,
+      "name": "Frost Egg x1",
+      "description": "A Frost Egg: one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 79,
+      "forSale": true,
+      "icon": 79799340548843,
+      "created": "2026-11-28T22:28:43.515Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3737407683,
+      "name": "Frost Egg x3",
+      "description": "Three Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 199,
+      "forSale": true,
+      "icon": 107601057820984,
+      "created": "2026-11-28T22:28:49.759Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3737407687,
+      "name": "Frost Egg x10",
+      "description": "Ten Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 499,
+      "forSale": true,
+      "icon": 115921926821068,
+      "created": "2026-11-28T22:28:51.408Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3737416455,
+      "name": "Crystal Bar",
+      "description": "Upgrade to the Crystal Bar: more Strength with every lift.",
+      "price": 49,
+      "forSale": true,
+      "icon": 135326853811990,
+      "created": "2026-11-28T23:10:05.107Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3737595116,
+      "name": "Forever Pack (1)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 49,
+      "forSale": true,
+      "icon": 140429457881768,
+      "created": "2026-11-29T17:02:40.581Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3737595143,
+      "name": "Forever Pack (2)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 99,
+      "forSale": true,
+      "icon": 120216901173733,
+      "created": "2026-11-29T17:02:47.419Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3737595152,
+      "name": "Forever Pack (3)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 249,
+      "forSale": true,
+      "icon": 100335362469289,
+      "created": "2026-11-29T17:02:49.219Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3737595158,
+      "name": "Forever Pack (4)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 499,
+      "forSale": true,
+      "icon": 87762554433761,
+      "created": "2026-11-29T17:02:52.699Z",
+      "updated": "2026-12-10T14:01:26.199Z"
+    },
+    {
+      "id": 3737595169,
+      "name": "Forever Pack (5)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 799,
+      "forSale": true,
+      "icon": 132714594036398,
+      "created": "2026-11-29T17:02:55.319Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3737595176,
+      "name": "Arena Bundle",
+      "description": "One time only: the arena's first egg in Rainbow, 2 hours of cash, XP and 3 Super Lucky Tosses.",
+      "price": 29,
+      "forSale": true,
+      "icon": 117389256194560,
+      "created": "2026-11-29T17:02:57.822Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3737658698,
+      "name": "Frost Egg x1 (2)",
+      "description": "One Frost Egg: one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 99,
+      "forSale": true,
+      "icon": 120156854165806,
+      "created": "2026-11-29T21:49:55.316Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3737658711,
+      "name": "Frost Egg x3 (2)",
+      "description": "Three Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 249,
+      "forSale": true,
+      "icon": 84483370712783,
+      "created": "2026-11-29T21:49:58.061Z",
+      "updated": "2026-12-10T14:01:25.552Z"
+    },
+    {
+      "id": 3737658723,
+      "name": "Frost Egg x10 (2)",
+      "description": "Ten Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 799,
+      "forSale": true,
+      "icon": 121299451244748,
+      "created": "2026-11-29T21:50:00.595Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3738119986,
+      "name": "Frost Egg x25",
+      "description": "Twenty-five Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 1199,
+      "forSale": true,
+      "icon": 109174057167055,
+      "created": "2026-12-01T16:20:49.937Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3738119994,
+      "name": "Frost Egg x25 (2)",
+      "description": "Twenty-five Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 1899,
+      "forSale": true,
+      "icon": 70504178492217,
+      "created": "2026-12-01T16:20:51.754Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3738180236,
+      "name": "Golden Advent",
+      "description": "The Advent Calendar's gold row: every door you opened pays its gold reward now, and every door after it pays one too. 5 Frost Eggs, 30 Super Lucky Tosses and cash over December.",
+      "price": 99,
+      "forSale": true,
+      "icon": 140542224602274,
+      "created": "2026-12-01T19:03:46.497Z",
+      "updated": "2026-12-10T14:01:37.838Z"
+    },
+    {
+      "id": 3738798299,
+      "name": "Gift: Triple Toss",
+      "description": "A gift for a friend: they throw 3 eggs at once, 3 pets every toss. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 89684213929439,
+      "created": "2026-12-03T01:01:31.361Z",
+      "updated": "2026-12-10T14:01:26.03Z"
+    },
+    {
+      "id": 3738798339,
+      "name": "Gift: Lucky",
+      "description": "A gift for a friend: x5 luck on every free toss. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 135810247254455,
+      "created": "2026-12-03T01:01:36.827Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3738798356,
+      "name": "Gift: Mega Lucky",
+      "description": "A gift for a friend: x20 luck on every free toss. Forever.",
+      "price": 499,
+      "forSale": true,
+      "icon": 90055173062710,
+      "created": "2026-12-03T01:01:39.335Z",
+      "updated": "2026-12-10T14:01:26.199Z"
+    },
+    {
+      "id": 3739599042,
+      "name": "+1 Pen Slot",
+      "description": "Room for one more pet in your pen, past the max. Yours forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 139019816745730,
+      "created": "2026-12-04T16:14:32.024Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3739659598,
+      "name": "Arena Pack",
+      "description": "Limited, once per new arena: the Strength to reach your next area, 1 Rainbow Egg and 3 Super Lucky Tosses. Rainbow Egg odds are shown before you buy.",
+      "price": 79,
+      "forSale": true,
+      "icon": 73298280053044,
+      "created": "2026-12-04T18:20:11.886Z",
+      "updated": "2026-12-10T14:01:27.015Z"
+    },
+    {
+      "id": 3739659621,
+      "name": "Big Arena Pack",
+      "description": "Limited, for a new arena: Strength Pack V's strength, 10 Rainbow Eggs and 10 Super Lucky Tosses. Rainbow Egg odds are shown before you buy.",
+      "price": null,
+      "forSale": false,
+      "icon": 117439195595894,
+      "created": "2026-12-04T18:20:15.335Z",
+      "updated": "2026-12-04T18:44:57.357Z"
+    },
+    {
+      "id": 3739750011,
+      "name": "Frost Egg x50",
+      "description": "50 Frost Eggs, hatched straight into your pen.",
+      "price": 2199,
+      "forSale": true,
+      "icon": 85536191905172,
+      "created": "2026-12-04T21:33:37.546Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3739910677,
+      "name": "Gift: Auto Toss",
+      "description": "Gift a friend Auto Toss: tosses for them, even while they're AFK. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 138078403746154,
+      "created": "2026-12-05T03:32:06.294Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3739910694,
+      "name": "Auto + Triple Toss",
+      "description": "Auto Toss and Triple Toss together, for good.",
+      "price": 349,
+      "forSale": true,
+      "icon": 71088793473270,
+      "created": "2026-12-05T03:32:09.111Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3740428625,
+      "name": "Gold Pass",
+      "description": "The Present Shop's GOLD PASS for this Christmas season: every present you catch counts x2 in your Present Shop wallet, 8 free Mystery Boxes every week, and the Winter Egg once.",
+      "price": 199,
+      "forSale": true,
+      "icon": 109757795289090,
+      "created": "2026-12-05T23:18:58.089Z",
+      "updated": "2026-12-11T04:53:43.928Z"
+    },
+    {
+      "id": 3741205393,
+      "name": "Free Cash (Ad)",
+      "description": "Reward for watching a short video at the Free Cash chest in the hub: a minute of your income.",
+      "price": 5,
+      "forSale": true,
+      "icon": 104807270019496,
+      "created": "2026-12-07T15:50:09.346Z",
+      "updated": "2026-12-07T15:50:09.395Z"
+    },
+    {
+      "id": 3742147721,
+      "name": "Bag of Presents",
+      "description": "Presents to spend in the Present Shop. Shop money only: your prize track does not move.",
+      "price": 79,
+      "forSale": true,
+      "icon": 103161698705731,
+      "created": "2026-12-09T20:53:43.312Z",
+      "updated": "2026-12-10T16:13:21.651Z"
+    },
+    {
+      "id": 3730607844,
+      "name": "Cash Pack: Handful",
+      "description": "Cash right now: 10 minutes of what your pets earn (at least $2.5K).",
+      "price": 49,
+      "forSale": true,
+      "icon": 121865323825904,
+      "created": "2026-11-12T10:03:07.163Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3730607850,
+      "name": "Cash Pack: Stack",
+      "description": "Cash right now: 30 minutes of what your pets earn (at least $10K).",
+      "price": 99,
+      "forSale": true,
+      "icon": 134007013981451,
+      "created": "2026-11-12T10:03:09.848Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3730607854,
+      "name": "Cash Pack: Bag",
+      "description": "Cash right now: 2 hours of what your pets earn (at least $50K).",
+      "price": 249,
+      "forSale": true,
+      "icon": 71366749524269,
+      "created": "2026-11-12T10:03:12.357Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3730607873,
+      "name": "Cash Pack: Crate",
+      "description": "Cash right now: 6 hours of what your pets earn (at least $250K).",
+      "price": 499,
+      "forSale": true,
+      "icon": 117832558937964,
+      "created": "2026-11-12T10:03:18.44Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3730607878,
+      "name": "Cash Pack: Vault",
+      "description": "Cash right now: a whole day of what your pets earn (at least $1.5M).",
+      "price": 799,
+      "forSale": true,
+      "icon": 139353725627575,
+      "created": "2026-11-12T10:03:21.032Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3730607886,
+      "name": "Cash Pack: Mountain",
+      "description": "Cash right now: 3 days of what your pets earn (at least $6M).",
+      "price": null,
+      "forSale": false,
+      "icon": 113743264134358,
+      "created": "2026-11-12T10:03:23.579Z",
+      "updated": "2026-11-16T23:23:17.856Z"
+    },
+    {
+      "id": 3730731819,
+      "name": "Donut Bar",
+      "description": "Upgrade to the Donut Bar: more Strength with every lift.",
+      "price": 29,
+      "forSale": true,
+      "icon": 117215695877285,
+      "created": "2026-11-12T22:23:07.766Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3730733489,
+      "name": "Diamond Bar",
+      "description": "Upgrade to the Diamond Bar: more Strength with every lift.",
+      "price": 59,
+      "forSale": true,
+      "icon": 101419780497295,
+      "created": "2026-11-12T22:31:25.363Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3730733523,
+      "name": "Earth Bar",
+      "description": "Upgrade to the Earth Bar: more Strength with every lift.",
+      "price": 99,
+      "forSale": true,
+      "icon": 81729860649478,
+      "created": "2026-11-12T22:31:34.532Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3730733538,
+      "name": "Bar Upgrade (retired)",
+      "description": "No longer sold in the game.",
+      "price": 1560,
+      "forSale": true,
+      "icon": 108948135049903,
+      "created": "2026-11-12T22:31:40.8Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3730733550,
+      "name": "Black Hole Bar",
+      "description": "Upgrade to the Black Hole Bar: more Strength with every lift.",
+      "price": 249,
+      "forSale": true,
+      "icon": 137938497188277,
+      "created": "2026-11-12T22:31:44.008Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3730733567,
+      "name": "Divine Bar",
+      "description": "Upgrade to the Divine Bar: more Strength with every lift.",
+      "price": 399,
+      "forSale": true,
+      "icon": 122491640810044,
+      "created": "2026-11-12T22:31:47.27Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3731867485,
+      "name": "24h Pen Lock (retired)",
+      "description": "Retired: there is no stealing any more.",
+      "price": null,
+      "forSale": false,
+      "icon": 126684039683914,
+      "created": "2026-11-15T16:31:52.385Z",
+      "updated": "2026-11-16T23:22:30.689Z"
+    },
+    {
+      "id": 3733959021,
+      "name": "Flash Deal: 2x Cash",
+      "description": "Every pet earns double. Forever. Half price for 10 minutes!",
+      "price": 74,
+      "forSale": true,
+      "icon": 87774866382666,
+      "created": "2026-11-20T17:06:26.244Z",
+      "updated": "2026-12-10T14:01:26.03Z"
+    },
+    {
+      "id": 3733959048,
+      "name": "Flash Deal: 3 Rainbow Eggs",
+      "description": "Three Rainbow Eggs at half price: each hatches a random Rainbow TITANIC pet from your best eggs. Odds are shown in the shop.",
+      "price": 79,
+      "forSale": true,
+      "icon": 123958723773148,
+      "created": "2026-11-20T17:06:34.478Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3733959062,
+      "name": "Flash Deal: 3 Mecha Eggs",
+      "description": "Three Mecha Eggs at half price: each hatches one of the Mecha pets. Odds are shown in the shop.",
+      "price": 99,
+      "forSale": true,
+      "icon": 104762397499655,
+      "created": "2026-11-20T17:06:40.856Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3734246164,
+      "name": "Gift: 2x Cash",
+      "description": "A gift for a friend: every pet they own earns double. Forever.",
+      "price": 149,
+      "forSale": true,
+      "icon": 83916023147934,
+      "created": "2026-11-21T18:56:28.706Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3734300609,
+      "name": "Arcforge Bar",
+      "description": "Upgrade to the Arcforge Bar: more Strength with every lift.",
+      "price": 599,
+      "forSale": true,
+      "icon": 91752908026277,
+      "created": "2026-11-21T21:20:11.646Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3734300787,
+      "name": "Dragonfire Bar",
+      "description": "Upgrade to the Dragonfire Bar: more Strength with every lift.",
+      "price": 999,
+      "forSale": true,
+      "icon": 126299007957620,
+      "created": "2026-11-21T21:20:37.037Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3734300804,
+      "name": "Chaosbringer Bar",
+      "description": "Upgrade to the Chaosbringer Bar, the strongest bar there is: more Strength with every lift.",
+      "price": 1099,
+      "forSale": true,
+      "icon": 128909387175574,
+      "created": "2026-11-21T21:20:39.789Z",
+      "updated": "2026-12-10T14:01:27.015Z"
+    },
+    {
+      "id": 3734300908,
+      "name": "Chroma Bar",
+      "description": "Upgrade to the Chroma Bar: more Strength with every lift.",
+      "price": 849,
+      "forSale": true,
+      "icon": 84942696756598,
+      "created": "2026-11-21T21:20:53.911Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3736978526,
+      "name": "2x Lift Speed (25 sec)",
+      "description": "Reward for watching a short video on the lifting pad: 2x lift speed for 25 seconds.",
+      "price": 5,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-27T12:24:34.445Z",
+      "updated": "2026-11-27T22:05:34.237Z"
+    },
+    {
+      "id": 3737407656,
+      "name": "Frost Egg x1",
+      "description": "A Frost Egg: one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 79,
+      "forSale": true,
+      "icon": 79799340548843,
+      "created": "2026-11-28T22:28:43.515Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3737407683,
+      "name": "Frost Egg x3",
+      "description": "Three Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 199,
+      "forSale": true,
+      "icon": 107601057820984,
+      "created": "2026-11-28T22:28:49.759Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3737407687,
+      "name": "Frost Egg x10",
+      "description": "Ten Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 499,
+      "forSale": true,
+      "icon": 115921926821068,
+      "created": "2026-11-28T22:28:51.408Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3737416455,
+      "name": "Crystal Bar",
+      "description": "Upgrade to the Crystal Bar: more Strength with every lift.",
+      "price": 49,
+      "forSale": true,
+      "icon": 135326853811990,
+      "created": "2026-11-28T23:10:05.107Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3737595116,
+      "name": "Forever Pack (1)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 49,
+      "forSale": true,
+      "icon": 140429457881768,
+      "created": "2026-11-29T17:02:40.581Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3737595143,
+      "name": "Forever Pack (2)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 99,
+      "forSale": true,
+      "icon": 120216901173733,
+      "created": "2026-11-29T17:02:47.419Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3737595152,
+      "name": "Forever Pack (3)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 249,
+      "forSale": true,
+      "icon": 100335362469289,
+      "created": "2026-11-29T17:02:49.219Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3737595158,
+      "name": "Forever Pack (4)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 499,
+      "forSale": true,
+      "icon": 87762554433761,
+      "created": "2026-11-29T17:02:52.699Z",
+      "updated": "2026-12-10T14:01:26.199Z"
+    },
+    {
+      "id": 3737595169,
+      "name": "Forever Pack (5)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 799,
+      "forSale": true,
+      "icon": 132714594036398,
+      "created": "2026-11-29T17:02:55.319Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3737595176,
+      "name": "Arena Bundle",
+      "description": "One time only: the arena's first egg in Rainbow, 2 hours of cash, XP and 3 Super Lucky Tosses.",
+      "price": 29,
+      "forSale": true,
+      "icon": 117389256194560,
+      "created": "2026-11-29T17:02:57.822Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3737658698,
+      "name": "Frost Egg x1 (2)",
+      "description": "One Frost Egg: one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 99,
+      "forSale": true,
+      "icon": 120156854165806,
+      "created": "2026-11-29T21:49:55.316Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3737658711,
+      "name": "Frost Egg x3 (2)",
+      "description": "Three Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 249,
+      "forSale": true,
+      "icon": 84483370712783,
+      "created": "2026-11-29T21:49:58.061Z",
+      "updated": "2026-12-10T14:01:25.552Z"
+    },
+    {
+      "id": 3737658723,
+      "name": "Frost Egg x10 (2)",
+      "description": "Ten Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 799,
+      "forSale": true,
+      "icon": 121299451244748,
+      "created": "2026-11-29T21:50:00.595Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3738119986,
+      "name": "Frost Egg x25",
+      "description": "Twenty-five Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 1199,
+      "forSale": true,
+      "icon": 109174057167055,
+      "created": "2026-12-01T16:20:49.937Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3738119994,
+      "name": "Frost Egg x25 (2)",
+      "description": "Twenty-five Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 1899,
+      "forSale": true,
+      "icon": 70504178492217,
+      "created": "2026-12-01T16:20:51.754Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3738180236,
+      "name": "Golden Advent",
+      "description": "The Advent Calendar's gold row: every door you opened pays its gold reward now, and every door after it pays one too. 5 Frost Eggs, 30 Super Lucky Tosses and cash over December.",
+      "price": 99,
+      "forSale": true,
+      "icon": 140542224602274,
+      "created": "2026-12-01T19:03:46.497Z",
+      "updated": "2026-12-10T14:01:37.838Z"
+    },
+    {
+      "id": 3738798299,
+      "name": "Gift: Triple Toss",
+      "description": "A gift for a friend: they throw 3 eggs at once, 3 pets every toss. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 89684213929439,
+      "created": "2026-12-03T01:01:31.361Z",
+      "updated": "2026-12-10T14:01:26.03Z"
+    },
+    {
+      "id": 3738798339,
+      "name": "Gift: Lucky",
+      "description": "A gift for a friend: x5 luck on every free toss. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 135810247254455,
+      "created": "2026-12-03T01:01:36.827Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3738798356,
+      "name": "Gift: Mega Lucky",
+      "description": "A gift for a friend: x20 luck on every free toss. Forever.",
+      "price": 499,
+      "forSale": true,
+      "icon": 90055173062710,
+      "created": "2026-12-03T01:01:39.335Z",
+      "updated": "2026-12-10T14:01:26.199Z"
+    },
+    {
+      "id": 3739599042,
+      "name": "+1 Pen Slot",
+      "description": "Room for one more pet in your pen, past the max. Yours forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 139019816745730,
+      "created": "2026-12-04T16:14:32.024Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3739659598,
+      "name": "Arena Pack",
+      "description": "Limited, once per new arena: the Strength to reach your next area, 1 Rainbow Egg and 3 Super Lucky Tosses. Rainbow Egg odds are shown before you buy.",
+      "price": 79,
+      "forSale": true,
+      "icon": 73298280053044,
+      "created": "2026-12-04T18:20:11.886Z",
+      "updated": "2026-12-10T14:01:27.015Z"
+    },
+    {
+      "id": 3739659621,
+      "name": "Big Arena Pack",
+      "description": "Limited, for a new arena: Strength Pack V's strength, 10 Rainbow Eggs and 10 Super Lucky Tosses. Rainbow Egg odds are shown before you buy.",
+      "price": null,
+      "forSale": false,
+      "icon": 117439195595894,
+      "created": "2026-12-04T18:20:15.335Z",
+      "updated": "2026-12-04T18:44:57.357Z"
+    },
+    {
+      "id": 3739750011,
+      "name": "Frost Egg x50",
+      "description": "50 Frost Eggs, hatched straight into your pen.",
+      "price": 2199,
+      "forSale": true,
+      "icon": 85536191905172,
+      "created": "2026-12-04T21:33:37.546Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3739910677,
+      "name": "Gift: Auto Toss",
+      "description": "Gift a friend Auto Toss: tosses for them, even while they're AFK. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 138078403746154,
+      "created": "2026-12-05T03:32:06.294Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3739910694,
+      "name": "Auto + Triple Toss",
+      "description": "Auto Toss and Triple Toss together, for good.",
+      "price": 349,
+      "forSale": true,
+      "icon": 71088793473270,
+      "created": "2026-12-05T03:32:09.111Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3740428625,
+      "name": "Gold Pass",
+      "description": "The Present Shop's GOLD PASS for this Christmas season: every present you catch counts x2 in your Present Shop wallet, 8 free Mystery Boxes every week, and the Winter Egg once.",
+      "price": 199,
+      "forSale": true,
+      "icon": 109757795289090,
+      "created": "2026-12-05T23:18:58.089Z",
+      "updated": "2026-12-11T04:53:43.928Z"
+    },
+    {
+      "id": 3741205393,
+      "name": "Free Cash (Ad)",
+      "description": "Reward for watching a short video at the Free Cash chest in the hub: a minute of your income.",
+      "price": 5,
+      "forSale": true,
+      "icon": 104807270019496,
+      "created": "2026-12-07T15:50:09.346Z",
+      "updated": "2026-12-07T15:50:09.395Z"
+    },
+    {
+      "id": 3742147721,
+      "name": "Bag of Presents",
+      "description": "Presents to spend in the Present Shop. Shop money only: your prize track does not move.",
+      "price": 79,
+      "forSale": true,
+      "icon": 103161698705731,
+      "created": "2026-12-09T20:53:43.312Z",
+      "updated": "2026-12-10T16:13:21.651Z"
+    },
+    {
+      "id": 3730607844,
+      "name": "Cash Pack: Handful",
+      "description": "Cash right now: 10 minutes of what your pets earn (at least $2.5K).",
+      "price": 49,
+      "forSale": true,
+      "icon": 121865323825904,
+      "created": "2026-11-12T10:03:07.163Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3730607850,
+      "name": "Cash Pack: Stack",
+      "description": "Cash right now: 30 minutes of what your pets earn (at least $10K).",
+      "price": 99,
+      "forSale": true,
+      "icon": 134007013981451,
+      "created": "2026-11-12T10:03:09.848Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3730607854,
+      "name": "Cash Pack: Bag",
+      "description": "Cash right now: 2 hours of what your pets earn (at least $50K).",
+      "price": 249,
+      "forSale": true,
+      "icon": 71366749524269,
+      "created": "2026-11-12T10:03:12.357Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3730607873,
+      "name": "Cash Pack: Crate",
+      "description": "Cash right now: 6 hours of what your pets earn (at least $250K).",
+      "price": 499,
+      "forSale": true,
+      "icon": 117832558937964,
+      "created": "2026-11-12T10:03:18.44Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3730607878,
+      "name": "Cash Pack: Vault",
+      "description": "Cash right now: a whole day of what your pets earn (at least $1.5M).",
+      "price": 799,
+      "forSale": true,
+      "icon": 139353725627575,
+      "created": "2026-11-12T10:03:21.032Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3730607886,
+      "name": "Cash Pack: Mountain",
+      "description": "Cash right now: 3 days of what your pets earn (at least $6M).",
+      "price": null,
+      "forSale": false,
+      "icon": 113743264134358,
+      "created": "2026-11-12T10:03:23.579Z",
+      "updated": "2026-11-16T23:23:17.856Z"
+    },
+    {
+      "id": 3730731819,
+      "name": "Donut Bar",
+      "description": "Upgrade to the Donut Bar: more Strength with every lift.",
+      "price": 29,
+      "forSale": true,
+      "icon": 117215695877285,
+      "created": "2026-11-12T22:23:07.766Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3730733489,
+      "name": "Diamond Bar",
+      "description": "Upgrade to the Diamond Bar: more Strength with every lift.",
+      "price": 59,
+      "forSale": true,
+      "icon": 101419780497295,
+      "created": "2026-11-12T22:31:25.363Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3730733523,
+      "name": "Earth Bar",
+      "description": "Upgrade to the Earth Bar: more Strength with every lift.",
+      "price": 99,
+      "forSale": true,
+      "icon": 81729860649478,
+      "created": "2026-11-12T22:31:34.532Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3730733538,
+      "name": "Bar Upgrade (retired)",
+      "description": "No longer sold in the game.",
+      "price": 1560,
+      "forSale": true,
+      "icon": 108948135049903,
+      "created": "2026-11-12T22:31:40.8Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3730733550,
+      "name": "Black Hole Bar",
+      "description": "Upgrade to the Black Hole Bar: more Strength with every lift.",
+      "price": 249,
+      "forSale": true,
+      "icon": 137938497188277,
+      "created": "2026-11-12T22:31:44.008Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3730733567,
+      "name": "Divine Bar",
+      "description": "Upgrade to the Divine Bar: more Strength with every lift.",
+      "price": 399,
+      "forSale": true,
+      "icon": 122491640810044,
+      "created": "2026-11-12T22:31:47.27Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3731867485,
+      "name": "24h Pen Lock (retired)",
+      "description": "Retired: there is no stealing any more.",
+      "price": null,
+      "forSale": false,
+      "icon": 126684039683914,
+      "created": "2026-11-15T16:31:52.385Z",
+      "updated": "2026-11-16T23:22:30.689Z"
+    },
+    {
+      "id": 3733959021,
+      "name": "Flash Deal: 2x Cash",
+      "description": "Every pet earns double. Forever. Half price for 10 minutes!",
+      "price": 74,
+      "forSale": true,
+      "icon": 87774866382666,
+      "created": "2026-11-20T17:06:26.244Z",
+      "updated": "2026-12-10T14:01:26.03Z"
+    },
+    {
+      "id": 3733959048,
+      "name": "Flash Deal: 3 Rainbow Eggs",
+      "description": "Three Rainbow Eggs at half price: each hatches a random Rainbow TITANIC pet from your best eggs. Odds are shown in the shop.",
+      "price": 79,
+      "forSale": true,
+      "icon": 123958723773148,
+      "created": "2026-11-20T17:06:34.478Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3733959062,
+      "name": "Flash Deal: 3 Mecha Eggs",
+      "description": "Three Mecha Eggs at half price: each hatches one of the Mecha pets. Odds are shown in the shop.",
+      "price": 99,
+      "forSale": true,
+      "icon": 104762397499655,
+      "created": "2026-11-20T17:06:40.856Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3734246164,
+      "name": "Gift: 2x Cash",
+      "description": "A gift for a friend: every pet they own earns double. Forever.",
+      "price": 149,
+      "forSale": true,
+      "icon": 83916023147934,
+      "created": "2026-11-21T18:56:28.706Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3734300609,
+      "name": "Arcforge Bar",
+      "description": "Upgrade to the Arcforge Bar: more Strength with every lift.",
+      "price": 599,
+      "forSale": true,
+      "icon": 91752908026277,
+      "created": "2026-11-21T21:20:11.646Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3734300787,
+      "name": "Dragonfire Bar",
+      "description": "Upgrade to the Dragonfire Bar: more Strength with every lift.",
+      "price": 999,
+      "forSale": true,
+      "icon": 126299007957620,
+      "created": "2026-11-21T21:20:37.037Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3734300804,
+      "name": "Chaosbringer Bar",
+      "description": "Upgrade to the Chaosbringer Bar, the strongest bar there is: more Strength with every lift.",
+      "price": 1099,
+      "forSale": true,
+      "icon": 128909387175574,
+      "created": "2026-11-21T21:20:39.789Z",
+      "updated": "2026-12-10T14:01:27.015Z"
+    },
+    {
+      "id": 3734300908,
+      "name": "Chroma Bar",
+      "description": "Upgrade to the Chroma Bar: more Strength with every lift.",
+      "price": 849,
+      "forSale": true,
+      "icon": 84942696756598,
+      "created": "2026-11-21T21:20:53.911Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3736978526,
+      "name": "2x Lift Speed (25 sec)",
+      "description": "Reward for watching a short video on the lifting pad: 2x lift speed for 25 seconds.",
+      "price": 5,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-27T12:24:34.445Z",
+      "updated": "2026-11-27T22:05:34.237Z"
+    },
+    {
+      "id": 3737407656,
+      "name": "Frost Egg x1",
+      "description": "A Frost Egg: one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 79,
+      "forSale": true,
+      "icon": 79799340548843,
+      "created": "2026-11-28T22:28:43.515Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3737407683,
+      "name": "Frost Egg x3",
+      "description": "Three Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 199,
+      "forSale": true,
+      "icon": 107601057820984,
+      "created": "2026-11-28T22:28:49.759Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3737407687,
+      "name": "Frost Egg x10",
+      "description": "Ten Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 499,
+      "forSale": true,
+      "icon": 115921926821068,
+      "created": "2026-11-28T22:28:51.408Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3737416455,
+      "name": "Crystal Bar",
+      "description": "Upgrade to the Crystal Bar: more Strength with every lift.",
+      "price": 49,
+      "forSale": true,
+      "icon": 135326853811990,
+      "created": "2026-11-28T23:10:05.107Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3737595116,
+      "name": "Forever Pack (1)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 49,
+      "forSale": true,
+      "icon": 140429457881768,
+      "created": "2026-11-29T17:02:40.581Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3737595143,
+      "name": "Forever Pack (2)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 99,
+      "forSale": true,
+      "icon": 120216901173733,
+      "created": "2026-11-29T17:02:47.419Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3737595152,
+      "name": "Forever Pack (3)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 249,
+      "forSale": true,
+      "icon": 100335362469289,
+      "created": "2026-11-29T17:02:49.219Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3737595158,
+      "name": "Forever Pack (4)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 499,
+      "forSale": true,
+      "icon": 87762554433761,
+      "created": "2026-11-29T17:02:52.699Z",
+      "updated": "2026-12-10T14:01:26.199Z"
+    },
+    {
+      "id": 3737595169,
+      "name": "Forever Pack (5)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 799,
+      "forSale": true,
+      "icon": 132714594036398,
+      "created": "2026-11-29T17:02:55.319Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3737595176,
+      "name": "Arena Bundle",
+      "description": "One time only: the arena's first egg in Rainbow, 2 hours of cash, XP and 3 Super Lucky Tosses.",
+      "price": 29,
+      "forSale": true,
+      "icon": 117389256194560,
+      "created": "2026-11-29T17:02:57.822Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3737658698,
+      "name": "Frost Egg x1 (2)",
+      "description": "One Frost Egg: one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 99,
+      "forSale": true,
+      "icon": 120156854165806,
+      "created": "2026-11-29T21:49:55.316Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3737658711,
+      "name": "Frost Egg x3 (2)",
+      "description": "Three Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 249,
+      "forSale": true,
+      "icon": 84483370712783,
+      "created": "2026-11-29T21:49:58.061Z",
+      "updated": "2026-12-10T14:01:25.552Z"
+    },
+    {
+      "id": 3737658723,
+      "name": "Frost Egg x10 (2)",
+      "description": "Ten Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 799,
+      "forSale": true,
+      "icon": 121299451244748,
+      "created": "2026-11-29T21:50:00.595Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3738119986,
+      "name": "Frost Egg x25",
+      "description": "Twenty-five Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 1199,
+      "forSale": true,
+      "icon": 109174057167055,
+      "created": "2026-12-01T16:20:49.937Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3738119994,
+      "name": "Frost Egg x25 (2)",
+      "description": "Twenty-five Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 1899,
+      "forSale": true,
+      "icon": 70504178492217,
+      "created": "2026-12-01T16:20:51.754Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3738180236,
+      "name": "Golden Advent",
+      "description": "The Advent Calendar's gold row: every door you opened pays its gold reward now, and every door after it pays one too. 5 Frost Eggs, 30 Super Lucky Tosses and cash over December.",
+      "price": 99,
+      "forSale": true,
+      "icon": 140542224602274,
+      "created": "2026-12-01T19:03:46.497Z",
+      "updated": "2026-12-10T14:01:37.838Z"
+    },
+    {
+      "id": 3738798299,
+      "name": "Gift: Triple Toss",
+      "description": "A gift for a friend: they throw 3 eggs at once, 3 pets every toss. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 89684213929439,
+      "created": "2026-12-03T01:01:31.361Z",
+      "updated": "2026-12-10T14:01:26.03Z"
+    },
+    {
+      "id": 3738798339,
+      "name": "Gift: Lucky",
+      "description": "A gift for a friend: x5 luck on every free toss. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 135810247254455,
+      "created": "2026-12-03T01:01:36.827Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3738798356,
+      "name": "Gift: Mega Lucky",
+      "description": "A gift for a friend: x20 luck on every free toss. Forever.",
+      "price": 499,
+      "forSale": true,
+      "icon": 90055173062710,
+      "created": "2026-12-03T01:01:39.335Z",
+      "updated": "2026-12-10T14:01:26.199Z"
+    },
+    {
+      "id": 3739599042,
+      "name": "+1 Pen Slot",
+      "description": "Room for one more pet in your pen, past the max. Yours forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 139019816745730,
+      "created": "2026-12-04T16:14:32.024Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3739659598,
+      "name": "Arena Pack",
+      "description": "Limited, once per new arena: the Strength to reach your next area, 1 Rainbow Egg and 3 Super Lucky Tosses. Rainbow Egg odds are shown before you buy.",
+      "price": 79,
+      "forSale": true,
+      "icon": 73298280053044,
+      "created": "2026-12-04T18:20:11.886Z",
+      "updated": "2026-12-10T14:01:27.015Z"
+    },
+    {
+      "id": 3739659621,
+      "name": "Big Arena Pack",
+      "description": "Limited, for a new arena: Strength Pack V's strength, 10 Rainbow Eggs and 10 Super Lucky Tosses. Rainbow Egg odds are shown before you buy.",
+      "price": null,
+      "forSale": false,
+      "icon": 117439195595894,
+      "created": "2026-12-04T18:20:15.335Z",
+      "updated": "2026-12-04T18:44:57.357Z"
+    },
+    {
+      "id": 3739750011,
+      "name": "Frost Egg x50",
+      "description": "50 Frost Eggs, hatched straight into your pen.",
+      "price": 2199,
+      "forSale": true,
+      "icon": 85536191905172,
+      "created": "2026-12-04T21:33:37.546Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3739910677,
+      "name": "Gift: Auto Toss",
+      "description": "Gift a friend Auto Toss: tosses for them, even while they're AFK. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 138078403746154,
+      "created": "2026-12-05T03:32:06.294Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3739910694,
+      "name": "Auto + Triple Toss",
+      "description": "Auto Toss and Triple Toss together, for good.",
+      "price": 349,
+      "forSale": true,
+      "icon": 71088793473270,
+      "created": "2026-12-05T03:32:09.111Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3740428625,
+      "name": "Gold Pass",
+      "description": "The Present Shop's GOLD PASS for this Christmas season: every present you catch counts x2 in your Present Shop wallet, 8 free Mystery Boxes every week, and the Winter Egg once.",
+      "price": 199,
+      "forSale": true,
+      "icon": 109757795289090,
+      "created": "2026-12-05T23:18:58.089Z",
+      "updated": "2026-12-11T04:53:43.928Z"
+    },
+    {
+      "id": 3741205393,
+      "name": "Free Cash (Ad)",
+      "description": "Reward for watching a short video at the Free Cash chest in the hub: a minute of your income.",
+      "price": 5,
+      "forSale": true,
+      "icon": 104807270019496,
+      "created": "2026-12-07T15:50:09.346Z",
+      "updated": "2026-12-07T15:50:09.395Z"
+    },
+    {
+      "id": 3742147721,
+      "name": "Bag of Presents",
+      "description": "Presents to spend in the Present Shop. Shop money only: your prize track does not move.",
+      "price": 79,
+      "forSale": true,
+      "icon": 103161698705731,
+      "created": "2026-12-09T20:53:43.312Z",
+      "updated": "2026-12-10T16:13:21.651Z"
+    },
+    {
+      "id": 3730607844,
+      "name": "Cash Pack: Handful",
+      "description": "Cash right now: 10 minutes of what your pets earn (at least $2.5K).",
+      "price": 49,
+      "forSale": true,
+      "icon": 121865323825904,
+      "created": "2026-11-12T10:03:07.163Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3730607850,
+      "name": "Cash Pack: Stack",
+      "description": "Cash right now: 30 minutes of what your pets earn (at least $10K).",
+      "price": 99,
+      "forSale": true,
+      "icon": 134007013981451,
+      "created": "2026-11-12T10:03:09.848Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3730607854,
+      "name": "Cash Pack: Bag",
+      "description": "Cash right now: 2 hours of what your pets earn (at least $50K).",
+      "price": 249,
+      "forSale": true,
+      "icon": 71366749524269,
+      "created": "2026-11-12T10:03:12.357Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3730607873,
+      "name": "Cash Pack: Crate",
+      "description": "Cash right now: 6 hours of what your pets earn (at least $250K).",
+      "price": 499,
+      "forSale": true,
+      "icon": 117832558937964,
+      "created": "2026-11-12T10:03:18.44Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3730607878,
+      "name": "Cash Pack: Vault",
+      "description": "Cash right now: a whole day of what your pets earn (at least $1.5M).",
+      "price": 799,
+      "forSale": true,
+      "icon": 139353725627575,
+      "created": "2026-11-12T10:03:21.032Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3730607886,
+      "name": "Cash Pack: Mountain",
+      "description": "Cash right now: 3 days of what your pets earn (at least $6M).",
+      "price": null,
+      "forSale": false,
+      "icon": 113743264134358,
+      "created": "2026-11-12T10:03:23.579Z",
+      "updated": "2026-11-16T23:23:17.856Z"
+    },
+    {
+      "id": 3730731819,
+      "name": "Donut Bar",
+      "description": "Upgrade to the Donut Bar: more Strength with every lift.",
+      "price": 29,
+      "forSale": true,
+      "icon": 117215695877285,
+      "created": "2026-11-12T22:23:07.766Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3730733489,
+      "name": "Diamond Bar",
+      "description": "Upgrade to the Diamond Bar: more Strength with every lift.",
+      "price": 59,
+      "forSale": true,
+      "icon": 101419780497295,
+      "created": "2026-11-12T22:31:25.363Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3730733523,
+      "name": "Earth Bar",
+      "description": "Upgrade to the Earth Bar: more Strength with every lift.",
+      "price": 99,
+      "forSale": true,
+      "icon": 81729860649478,
+      "created": "2026-11-12T22:31:34.532Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3730733538,
+      "name": "Bar Upgrade (retired)",
+      "description": "No longer sold in the game.",
+      "price": 1560,
+      "forSale": true,
+      "icon": 108948135049903,
+      "created": "2026-11-12T22:31:40.8Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3730733550,
+      "name": "Black Hole Bar",
+      "description": "Upgrade to the Black Hole Bar: more Strength with every lift.",
+      "price": 249,
+      "forSale": true,
+      "icon": 137938497188277,
+      "created": "2026-11-12T22:31:44.008Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3730733567,
+      "name": "Divine Bar",
+      "description": "Upgrade to the Divine Bar: more Strength with every lift.",
+      "price": 399,
+      "forSale": true,
+      "icon": 122491640810044,
+      "created": "2026-11-12T22:31:47.27Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3731867485,
+      "name": "24h Pen Lock (retired)",
+      "description": "Retired: there is no stealing any more.",
+      "price": null,
+      "forSale": false,
+      "icon": 126684039683914,
+      "created": "2026-11-15T16:31:52.385Z",
+      "updated": "2026-11-16T23:22:30.689Z"
+    },
+    {
+      "id": 3733959021,
+      "name": "Flash Deal: 2x Cash",
+      "description": "Every pet earns double. Forever. Half price for 10 minutes!",
+      "price": 74,
+      "forSale": true,
+      "icon": 87774866382666,
+      "created": "2026-11-20T17:06:26.244Z",
+      "updated": "2026-12-10T14:01:26.03Z"
+    },
+    {
+      "id": 3733959048,
+      "name": "Flash Deal: 3 Rainbow Eggs",
+      "description": "Three Rainbow Eggs at half price: each hatches a random Rainbow TITANIC pet from your best eggs. Odds are shown in the shop.",
+      "price": 79,
+      "forSale": true,
+      "icon": 123958723773148,
+      "created": "2026-11-20T17:06:34.478Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3733959062,
+      "name": "Flash Deal: 3 Mecha Eggs",
+      "description": "Three Mecha Eggs at half price: each hatches one of the Mecha pets. Odds are shown in the shop.",
+      "price": 99,
+      "forSale": true,
+      "icon": 104762397499655,
+      "created": "2026-11-20T17:06:40.856Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3734246164,
+      "name": "Gift: 2x Cash",
+      "description": "A gift for a friend: every pet they own earns double. Forever.",
+      "price": 149,
+      "forSale": true,
+      "icon": 83916023147934,
+      "created": "2026-11-21T18:56:28.706Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3734300609,
+      "name": "Arcforge Bar",
+      "description": "Upgrade to the Arcforge Bar: more Strength with every lift.",
+      "price": 599,
+      "forSale": true,
+      "icon": 91752908026277,
+      "created": "2026-11-21T21:20:11.646Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3734300787,
+      "name": "Dragonfire Bar",
+      "description": "Upgrade to the Dragonfire Bar: more Strength with every lift.",
+      "price": 999,
+      "forSale": true,
+      "icon": 126299007957620,
+      "created": "2026-11-21T21:20:37.037Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3734300804,
+      "name": "Chaosbringer Bar",
+      "description": "Upgrade to the Chaosbringer Bar, the strongest bar there is: more Strength with every lift.",
+      "price": 1099,
+      "forSale": true,
+      "icon": 128909387175574,
+      "created": "2026-11-21T21:20:39.789Z",
+      "updated": "2026-12-10T14:01:27.015Z"
+    },
+    {
+      "id": 3734300908,
+      "name": "Chroma Bar",
+      "description": "Upgrade to the Chroma Bar: more Strength with every lift.",
+      "price": 849,
+      "forSale": true,
+      "icon": 84942696756598,
+      "created": "2026-11-21T21:20:53.911Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3736978526,
+      "name": "2x Lift Speed (25 sec)",
+      "description": "Reward for watching a short video on the lifting pad: 2x lift speed for 25 seconds.",
+      "price": 5,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-27T12:24:34.445Z",
+      "updated": "2026-11-27T22:05:34.237Z"
+    },
+    {
+      "id": 3737407656,
+      "name": "Frost Egg x1",
+      "description": "A Frost Egg: one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 79,
+      "forSale": true,
+      "icon": 79799340548843,
+      "created": "2026-11-28T22:28:43.515Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3737407683,
+      "name": "Frost Egg x3",
+      "description": "Three Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 199,
+      "forSale": true,
+      "icon": 107601057820984,
+      "created": "2026-11-28T22:28:49.759Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3737407687,
+      "name": "Frost Egg x10",
+      "description": "Ten Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 499,
+      "forSale": true,
+      "icon": 115921926821068,
+      "created": "2026-11-28T22:28:51.408Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3737416455,
+      "name": "Crystal Bar",
+      "description": "Upgrade to the Crystal Bar: more Strength with every lift.",
+      "price": 49,
+      "forSale": true,
+      "icon": 135326853811990,
+      "created": "2026-11-28T23:10:05.107Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3737595116,
+      "name": "Forever Pack (1)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 49,
+      "forSale": true,
+      "icon": 140429457881768,
+      "created": "2026-11-29T17:02:40.581Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3737595143,
+      "name": "Forever Pack (2)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 99,
+      "forSale": true,
+      "icon": 120216901173733,
+      "created": "2026-11-29T17:02:47.419Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3737595152,
+      "name": "Forever Pack (3)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 249,
+      "forSale": true,
+      "icon": 100335362469289,
+      "created": "2026-11-29T17:02:49.219Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3737595158,
+      "name": "Forever Pack (4)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 499,
+      "forSale": true,
+      "icon": 87762554433761,
+      "created": "2026-11-29T17:02:52.699Z",
+      "updated": "2026-12-10T14:01:26.199Z"
+    },
+    {
+      "id": 3737595169,
+      "name": "Forever Pack (5)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 799,
+      "forSale": true,
+      "icon": 132714594036398,
+      "created": "2026-11-29T17:02:55.319Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3737595176,
+      "name": "Arena Bundle",
+      "description": "One time only: the arena's first egg in Rainbow, 2 hours of cash, XP and 3 Super Lucky Tosses.",
+      "price": 29,
+      "forSale": true,
+      "icon": 117389256194560,
+      "created": "2026-11-29T17:02:57.822Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3737658698,
+      "name": "Frost Egg x1 (2)",
+      "description": "One Frost Egg: one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 99,
+      "forSale": true,
+      "icon": 120156854165806,
+      "created": "2026-11-29T21:49:55.316Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3737658711,
+      "name": "Frost Egg x3 (2)",
+      "description": "Three Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 249,
+      "forSale": true,
+      "icon": 84483370712783,
+      "created": "2026-11-29T21:49:58.061Z",
+      "updated": "2026-12-10T14:01:25.552Z"
+    },
+    {
+      "id": 3737658723,
+      "name": "Frost Egg x10 (2)",
+      "description": "Ten Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 799,
+      "forSale": true,
+      "icon": 121299451244748,
+      "created": "2026-11-29T21:50:00.595Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3738119986,
+      "name": "Frost Egg x25",
+      "description": "Twenty-five Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 1199,
+      "forSale": true,
+      "icon": 109174057167055,
+      "created": "2026-12-01T16:20:49.937Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3738119994,
+      "name": "Frost Egg x25 (2)",
+      "description": "Twenty-five Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 1899,
+      "forSale": true,
+      "icon": 70504178492217,
+      "created": "2026-12-01T16:20:51.754Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3738180236,
+      "name": "Golden Advent",
+      "description": "The Advent Calendar's gold row: every door you opened pays its gold reward now, and every door after it pays one too. 5 Frost Eggs, 30 Super Lucky Tosses and cash over December.",
+      "price": 99,
+      "forSale": true,
+      "icon": 140542224602274,
+      "created": "2026-12-01T19:03:46.497Z",
+      "updated": "2026-12-10T14:01:37.838Z"
+    },
+    {
+      "id": 3738798299,
+      "name": "Gift: Triple Toss",
+      "description": "A gift for a friend: they throw 3 eggs at once, 3 pets every toss. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 89684213929439,
+      "created": "2026-12-03T01:01:31.361Z",
+      "updated": "2026-12-10T14:01:26.03Z"
+    },
+    {
+      "id": 3738798339,
+      "name": "Gift: Lucky",
+      "description": "A gift for a friend: x5 luck on every free toss. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 135810247254455,
+      "created": "2026-12-03T01:01:36.827Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3738798356,
+      "name": "Gift: Mega Lucky",
+      "description": "A gift for a friend: x20 luck on every free toss. Forever.",
+      "price": 499,
+      "forSale": true,
+      "icon": 90055173062710,
+      "created": "2026-12-03T01:01:39.335Z",
+      "updated": "2026-12-10T14:01:26.199Z"
+    },
+    {
+      "id": 3739599042,
+      "name": "+1 Pen Slot",
+      "description": "Room for one more pet in your pen, past the max. Yours forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 139019816745730,
+      "created": "2026-12-04T16:14:32.024Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3739659598,
+      "name": "Arena Pack",
+      "description": "Limited, once per new arena: the Strength to reach your next area, 1 Rainbow Egg and 3 Super Lucky Tosses. Rainbow Egg odds are shown before you buy.",
+      "price": 79,
+      "forSale": true,
+      "icon": 73298280053044,
+      "created": "2026-12-04T18:20:11.886Z",
+      "updated": "2026-12-10T14:01:27.015Z"
+    },
+    {
+      "id": 3739659621,
+      "name": "Big Arena Pack",
+      "description": "Limited, for a new arena: Strength Pack V's strength, 10 Rainbow Eggs and 10 Super Lucky Tosses. Rainbow Egg odds are shown before you buy.",
+      "price": null,
+      "forSale": false,
+      "icon": 117439195595894,
+      "created": "2026-12-04T18:20:15.335Z",
+      "updated": "2026-12-04T18:44:57.357Z"
+    },
+    {
+      "id": 3739750011,
+      "name": "Frost Egg x50",
+      "description": "50 Frost Eggs, hatched straight into your pen.",
+      "price": 2199,
+      "forSale": true,
+      "icon": 85536191905172,
+      "created": "2026-12-04T21:33:37.546Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3739910677,
+      "name": "Gift: Auto Toss",
+      "description": "Gift a friend Auto Toss: tosses for them, even while they're AFK. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 138078403746154,
+      "created": "2026-12-05T03:32:06.294Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3739910694,
+      "name": "Auto + Triple Toss",
+      "description": "Auto Toss and Triple Toss together, for good.",
+      "price": 349,
+      "forSale": true,
+      "icon": 71088793473270,
+      "created": "2026-12-05T03:32:09.111Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3740428625,
+      "name": "Gold Pass",
+      "description": "The Present Shop's GOLD PASS for this Christmas season: every present you catch counts x2 in your Present Shop wallet, 8 free Mystery Boxes every week, and the Winter Egg once.",
+      "price": 199,
+      "forSale": true,
+      "icon": 109757795289090,
+      "created": "2026-12-05T23:18:58.089Z",
+      "updated": "2026-12-11T04:53:43.928Z"
+    },
+    {
+      "id": 3741205393,
+      "name": "Free Cash (Ad)",
+      "description": "Reward for watching a short video at the Free Cash chest in the hub: a minute of your income.",
+      "price": 5,
+      "forSale": true,
+      "icon": 104807270019496,
+      "created": "2026-12-07T15:50:09.346Z",
+      "updated": "2026-12-07T15:50:09.395Z"
+    },
+    {
+      "id": 3742147721,
+      "name": "Bag of Presents",
+      "description": "Presents to spend in the Present Shop. Shop money only: your prize track does not move.",
+      "price": 79,
+      "forSale": true,
+      "icon": 103161698705731,
+      "created": "2026-12-09T20:53:43.312Z",
+      "updated": "2026-12-10T16:13:21.651Z"
+    },
+    {
+      "id": 3730607844,
+      "name": "Cash Pack: Handful",
+      "description": "Cash right now: 10 minutes of what your pets earn (at least $2.5K).",
+      "price": 49,
+      "forSale": true,
+      "icon": 121865323825904,
+      "created": "2026-11-12T10:03:07.163Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3730607850,
+      "name": "Cash Pack: Stack",
+      "description": "Cash right now: 30 minutes of what your pets earn (at least $10K).",
+      "price": 99,
+      "forSale": true,
+      "icon": 134007013981451,
+      "created": "2026-11-12T10:03:09.848Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3730607854,
+      "name": "Cash Pack: Bag",
+      "description": "Cash right now: 2 hours of what your pets earn (at least $50K).",
+      "price": 249,
+      "forSale": true,
+      "icon": 71366749524269,
+      "created": "2026-11-12T10:03:12.357Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3730607873,
+      "name": "Cash Pack: Crate",
+      "description": "Cash right now: 6 hours of what your pets earn (at least $250K).",
+      "price": 499,
+      "forSale": true,
+      "icon": 117832558937964,
+      "created": "2026-11-12T10:03:18.44Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3730607878,
+      "name": "Cash Pack: Vault",
+      "description": "Cash right now: a whole day of what your pets earn (at least $1.5M).",
+      "price": 799,
+      "forSale": true,
+      "icon": 139353725627575,
+      "created": "2026-11-12T10:03:21.032Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3730607886,
+      "name": "Cash Pack: Mountain",
+      "description": "Cash right now: 3 days of what your pets earn (at least $6M).",
+      "price": null,
+      "forSale": false,
+      "icon": 113743264134358,
+      "created": "2026-11-12T10:03:23.579Z",
+      "updated": "2026-11-16T23:23:17.856Z"
+    },
+    {
+      "id": 3730731819,
+      "name": "Donut Bar",
+      "description": "Upgrade to the Donut Bar: more Strength with every lift.",
+      "price": 29,
+      "forSale": true,
+      "icon": 117215695877285,
+      "created": "2026-11-12T22:23:07.766Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3730733489,
+      "name": "Diamond Bar",
+      "description": "Upgrade to the Diamond Bar: more Strength with every lift.",
+      "price": 59,
+      "forSale": true,
+      "icon": 101419780497295,
+      "created": "2026-11-12T22:31:25.363Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3730733523,
+      "name": "Earth Bar",
+      "description": "Upgrade to the Earth Bar: more Strength with every lift.",
+      "price": 99,
+      "forSale": true,
+      "icon": 81729860649478,
+      "created": "2026-11-12T22:31:34.532Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3730733538,
+      "name": "Bar Upgrade (retired)",
+      "description": "No longer sold in the game.",
+      "price": 1560,
+      "forSale": true,
+      "icon": 108948135049903,
+      "created": "2026-11-12T22:31:40.8Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3730733550,
+      "name": "Black Hole Bar",
+      "description": "Upgrade to the Black Hole Bar: more Strength with every lift.",
+      "price": 249,
+      "forSale": true,
+      "icon": 137938497188277,
+      "created": "2026-11-12T22:31:44.008Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3730733567,
+      "name": "Divine Bar",
+      "description": "Upgrade to the Divine Bar: more Strength with every lift.",
+      "price": 399,
+      "forSale": true,
+      "icon": 122491640810044,
+      "created": "2026-11-12T22:31:47.27Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3731867485,
+      "name": "24h Pen Lock (retired)",
+      "description": "Retired: there is no stealing any more.",
+      "price": null,
+      "forSale": false,
+      "icon": 126684039683914,
+      "created": "2026-11-15T16:31:52.385Z",
+      "updated": "2026-11-16T23:22:30.689Z"
+    },
+    {
+      "id": 3733959021,
+      "name": "Flash Deal: 2x Cash",
+      "description": "Every pet earns double. Forever. Half price for 10 minutes!",
+      "price": 74,
+      "forSale": true,
+      "icon": 87774866382666,
+      "created": "2026-11-20T17:06:26.244Z",
+      "updated": "2026-12-10T14:01:26.03Z"
+    },
+    {
+      "id": 3733959048,
+      "name": "Flash Deal: 3 Rainbow Eggs",
+      "description": "Three Rainbow Eggs at half price: each hatches a random Rainbow TITANIC pet from your best eggs. Odds are shown in the shop.",
+      "price": 79,
+      "forSale": true,
+      "icon": 123958723773148,
+      "created": "2026-11-20T17:06:34.478Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3733959062,
+      "name": "Flash Deal: 3 Mecha Eggs",
+      "description": "Three Mecha Eggs at half price: each hatches one of the Mecha pets. Odds are shown in the shop.",
+      "price": 99,
+      "forSale": true,
+      "icon": 104762397499655,
+      "created": "2026-11-20T17:06:40.856Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3734246164,
+      "name": "Gift: 2x Cash",
+      "description": "A gift for a friend: every pet they own earns double. Forever.",
+      "price": 149,
+      "forSale": true,
+      "icon": 83916023147934,
+      "created": "2026-11-21T18:56:28.706Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3734300609,
+      "name": "Arcforge Bar",
+      "description": "Upgrade to the Arcforge Bar: more Strength with every lift.",
+      "price": 599,
+      "forSale": true,
+      "icon": 91752908026277,
+      "created": "2026-11-21T21:20:11.646Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3734300787,
+      "name": "Dragonfire Bar",
+      "description": "Upgrade to the Dragonfire Bar: more Strength with every lift.",
+      "price": 999,
+      "forSale": true,
+      "icon": 126299007957620,
+      "created": "2026-11-21T21:20:37.037Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3734300804,
+      "name": "Chaosbringer Bar",
+      "description": "Upgrade to the Chaosbringer Bar, the strongest bar there is: more Strength with every lift.",
+      "price": 1099,
+      "forSale": true,
+      "icon": 128909387175574,
+      "created": "2026-11-21T21:20:39.789Z",
+      "updated": "2026-12-10T14:01:27.015Z"
+    },
+    {
+      "id": 3734300908,
+      "name": "Chroma Bar",
+      "description": "Upgrade to the Chroma Bar: more Strength with every lift.",
+      "price": 849,
+      "forSale": true,
+      "icon": 84942696756598,
+      "created": "2026-11-21T21:20:53.911Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3736978526,
+      "name": "2x Lift Speed (25 sec)",
+      "description": "Reward for watching a short video on the lifting pad: 2x lift speed for 25 seconds.",
+      "price": 5,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-27T12:24:34.445Z",
+      "updated": "2026-11-27T22:05:34.237Z"
+    },
+    {
+      "id": 3737407656,
+      "name": "Frost Egg x1",
+      "description": "A Frost Egg: one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 79,
+      "forSale": true,
+      "icon": 79799340548843,
+      "created": "2026-11-28T22:28:43.515Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3737407683,
+      "name": "Frost Egg x3",
+      "description": "Three Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 199,
+      "forSale": true,
+      "icon": 107601057820984,
+      "created": "2026-11-28T22:28:49.759Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3737407687,
+      "name": "Frost Egg x10",
+      "description": "Ten Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 499,
+      "forSale": true,
+      "icon": 115921926821068,
+      "created": "2026-11-28T22:28:51.408Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3737416455,
+      "name": "Crystal Bar",
+      "description": "Upgrade to the Crystal Bar: more Strength with every lift.",
+      "price": 49,
+      "forSale": true,
+      "icon": 135326853811990,
+      "created": "2026-11-28T23:10:05.107Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3737595116,
+      "name": "Forever Pack (1)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 49,
+      "forSale": true,
+      "icon": 140429457881768,
+      "created": "2026-11-29T17:02:40.581Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3737595143,
+      "name": "Forever Pack (2)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 99,
+      "forSale": true,
+      "icon": 120216901173733,
+      "created": "2026-11-29T17:02:47.419Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3737595152,
+      "name": "Forever Pack (3)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 249,
+      "forSale": true,
+      "icon": 100335362469289,
+      "created": "2026-11-29T17:02:49.219Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3737595158,
+      "name": "Forever Pack (4)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 499,
+      "forSale": true,
+      "icon": 87762554433761,
+      "created": "2026-11-29T17:02:52.699Z",
+      "updated": "2026-12-10T14:01:26.199Z"
+    },
+    {
+      "id": 3737595169,
+      "name": "Forever Pack (5)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 799,
+      "forSale": true,
+      "icon": 132714594036398,
+      "created": "2026-11-29T17:02:55.319Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3737595176,
+      "name": "Arena Bundle",
+      "description": "One time only: the arena's first egg in Rainbow, 2 hours of cash, XP and 3 Super Lucky Tosses.",
+      "price": 29,
+      "forSale": true,
+      "icon": 117389256194560,
+      "created": "2026-11-29T17:02:57.822Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3737658698,
+      "name": "Frost Egg x1 (2)",
+      "description": "One Frost Egg: one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 99,
+      "forSale": true,
+      "icon": 120156854165806,
+      "created": "2026-11-29T21:49:55.316Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3737658711,
+      "name": "Frost Egg x3 (2)",
+      "description": "Three Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 249,
+      "forSale": true,
+      "icon": 84483370712783,
+      "created": "2026-11-29T21:49:58.061Z",
+      "updated": "2026-12-10T14:01:25.552Z"
+    },
+    {
+      "id": 3737658723,
+      "name": "Frost Egg x10 (2)",
+      "description": "Ten Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 799,
+      "forSale": true,
+      "icon": 121299451244748,
+      "created": "2026-11-29T21:50:00.595Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3738119986,
+      "name": "Frost Egg x25",
+      "description": "Twenty-five Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 1199,
+      "forSale": true,
+      "icon": 109174057167055,
+      "created": "2026-12-01T16:20:49.937Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3738119994,
+      "name": "Frost Egg x25 (2)",
+      "description": "Twenty-five Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 1899,
+      "forSale": true,
+      "icon": 70504178492217,
+      "created": "2026-12-01T16:20:51.754Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3738180236,
+      "name": "Golden Advent",
+      "description": "The Advent Calendar's gold row: every door you opened pays its gold reward now, and every door after it pays one too. 5 Frost Eggs, 30 Super Lucky Tosses and cash over December.",
+      "price": 99,
+      "forSale": true,
+      "icon": 140542224602274,
+      "created": "2026-12-01T19:03:46.497Z",
+      "updated": "2026-12-10T14:01:37.838Z"
+    },
+    {
+      "id": 3738798299,
+      "name": "Gift: Triple Toss",
+      "description": "A gift for a friend: they throw 3 eggs at once, 3 pets every toss. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 89684213929439,
+      "created": "2026-12-03T01:01:31.361Z",
+      "updated": "2026-12-10T14:01:26.03Z"
+    },
+    {
+      "id": 3738798339,
+      "name": "Gift: Lucky",
+      "description": "A gift for a friend: x5 luck on every free toss. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 135810247254455,
+      "created": "2026-12-03T01:01:36.827Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3738798356,
+      "name": "Gift: Mega Lucky",
+      "description": "A gift for a friend: x20 luck on every free toss. Forever.",
+      "price": 499,
+      "forSale": true,
+      "icon": 90055173062710,
+      "created": "2026-12-03T01:01:39.335Z",
+      "updated": "2026-12-10T14:01:26.199Z"
+    },
+    {
+      "id": 3739599042,
+      "name": "+1 Pen Slot",
+      "description": "Room for one more pet in your pen, past the max. Yours forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 139019816745730,
+      "created": "2026-12-04T16:14:32.024Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3739659598,
+      "name": "Arena Pack",
+      "description": "Limited, once per new arena: the Strength to reach your next area, 1 Rainbow Egg and 3 Super Lucky Tosses. Rainbow Egg odds are shown before you buy.",
+      "price": 79,
+      "forSale": true,
+      "icon": 73298280053044,
+      "created": "2026-12-04T18:20:11.886Z",
+      "updated": "2026-12-10T14:01:27.015Z"
+    },
+    {
+      "id": 3739659621,
+      "name": "Big Arena Pack",
+      "description": "Limited, for a new arena: Strength Pack V's strength, 10 Rainbow Eggs and 10 Super Lucky Tosses. Rainbow Egg odds are shown before you buy.",
+      "price": null,
+      "forSale": false,
+      "icon": 117439195595894,
+      "created": "2026-12-04T18:20:15.335Z",
+      "updated": "2026-12-04T18:44:57.357Z"
+    },
+    {
+      "id": 3739750011,
+      "name": "Frost Egg x50",
+      "description": "50 Frost Eggs, hatched straight into your pen.",
+      "price": 2199,
+      "forSale": true,
+      "icon": 85536191905172,
+      "created": "2026-12-04T21:33:37.546Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3739910677,
+      "name": "Gift: Auto Toss",
+      "description": "Gift a friend Auto Toss: tosses for them, even while they're AFK. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 138078403746154,
+      "created": "2026-12-05T03:32:06.294Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3739910694,
+      "name": "Auto + Triple Toss",
+      "description": "Auto Toss and Triple Toss together, for good.",
+      "price": 349,
+      "forSale": true,
+      "icon": 71088793473270,
+      "created": "2026-12-05T03:32:09.111Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3740428625,
+      "name": "Gold Pass",
+      "description": "The Present Shop's GOLD PASS for this Christmas season: every present you catch counts x2 in your Present Shop wallet, 8 free Mystery Boxes every week, and the Winter Egg once.",
+      "price": 199,
+      "forSale": true,
+      "icon": 109757795289090,
+      "created": "2026-12-05T23:18:58.089Z",
+      "updated": "2026-12-11T04:53:43.928Z"
+    },
+    {
+      "id": 3741205393,
+      "name": "Free Cash (Ad)",
+      "description": "Reward for watching a short video at the Free Cash chest in the hub: a minute of your income.",
+      "price": 5,
+      "forSale": true,
+      "icon": 104807270019496,
+      "created": "2026-12-07T15:50:09.346Z",
+      "updated": "2026-12-07T15:50:09.395Z"
+    },
+    {
+      "id": 3742147721,
+      "name": "Bag of Presents",
+      "description": "Presents to spend in the Present Shop. Shop money only: your prize track does not move.",
+      "price": 79,
+      "forSale": true,
+      "icon": 103161698705731,
+      "created": "2026-12-09T20:53:43.312Z",
+      "updated": "2026-12-10T16:13:21.651Z"
+    },
+    {
+      "id": 3730607844,
+      "name": "Cash Pack: Handful",
+      "description": "Cash right now: 10 minutes of what your pets earn (at least $2.5K).",
+      "price": 49,
+      "forSale": true,
+      "icon": 121865323825904,
+      "created": "2026-11-12T10:03:07.163Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3730607850,
+      "name": "Cash Pack: Stack",
+      "description": "Cash right now: 30 minutes of what your pets earn (at least $10K).",
+      "price": 99,
+      "forSale": true,
+      "icon": 134007013981451,
+      "created": "2026-11-12T10:03:09.848Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3730607854,
+      "name": "Cash Pack: Bag",
+      "description": "Cash right now: 2 hours of what your pets earn (at least $50K).",
+      "price": 249,
+      "forSale": true,
+      "icon": 71366749524269,
+      "created": "2026-11-12T10:03:12.357Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3730607873,
+      "name": "Cash Pack: Crate",
+      "description": "Cash right now: 6 hours of what your pets earn (at least $250K).",
+      "price": 499,
+      "forSale": true,
+      "icon": 117832558937964,
+      "created": "2026-11-12T10:03:18.44Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3730607878,
+      "name": "Cash Pack: Vault",
+      "description": "Cash right now: a whole day of what your pets earn (at least $1.5M).",
+      "price": 799,
+      "forSale": true,
+      "icon": 139353725627575,
+      "created": "2026-11-12T10:03:21.032Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3730607886,
+      "name": "Cash Pack: Mountain",
+      "description": "Cash right now: 3 days of what your pets earn (at least $6M).",
+      "price": null,
+      "forSale": false,
+      "icon": 113743264134358,
+      "created": "2026-11-12T10:03:23.579Z",
+      "updated": "2026-11-16T23:23:17.856Z"
+    },
+    {
+      "id": 3730731819,
+      "name": "Donut Bar",
+      "description": "Upgrade to the Donut Bar: more Strength with every lift.",
+      "price": 29,
+      "forSale": true,
+      "icon": 117215695877285,
+      "created": "2026-11-12T22:23:07.766Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3730733489,
+      "name": "Diamond Bar",
+      "description": "Upgrade to the Diamond Bar: more Strength with every lift.",
+      "price": 59,
+      "forSale": true,
+      "icon": 101419780497295,
+      "created": "2026-11-12T22:31:25.363Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3730733523,
+      "name": "Earth Bar",
+      "description": "Upgrade to the Earth Bar: more Strength with every lift.",
+      "price": 99,
+      "forSale": true,
+      "icon": 81729860649478,
+      "created": "2026-11-12T22:31:34.532Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3730733538,
+      "name": "Bar Upgrade (retired)",
+      "description": "No longer sold in the game.",
+      "price": 1560,
+      "forSale": true,
+      "icon": 108948135049903,
+      "created": "2026-11-12T22:31:40.8Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3730733550,
+      "name": "Black Hole Bar",
+      "description": "Upgrade to the Black Hole Bar: more Strength with every lift.",
+      "price": 249,
+      "forSale": true,
+      "icon": 137938497188277,
+      "created": "2026-11-12T22:31:44.008Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3730733567,
+      "name": "Divine Bar",
+      "description": "Upgrade to the Divine Bar: more Strength with every lift.",
+      "price": 399,
+      "forSale": true,
+      "icon": 122491640810044,
+      "created": "2026-11-12T22:31:47.27Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3731867485,
+      "name": "24h Pen Lock (retired)",
+      "description": "Retired: there is no stealing any more.",
+      "price": null,
+      "forSale": false,
+      "icon": 126684039683914,
+      "created": "2026-11-15T16:31:52.385Z",
+      "updated": "2026-11-16T23:22:30.689Z"
+    },
+    {
+      "id": 3733959021,
+      "name": "Flash Deal: 2x Cash",
+      "description": "Every pet earns double. Forever. Half price for 10 minutes!",
+      "price": 74,
+      "forSale": true,
+      "icon": 87774866382666,
+      "created": "2026-11-20T17:06:26.244Z",
+      "updated": "2026-12-10T14:01:26.03Z"
+    },
+    {
+      "id": 3733959048,
+      "name": "Flash Deal: 3 Rainbow Eggs",
+      "description": "Three Rainbow Eggs at half price: each hatches a random Rainbow TITANIC pet from your best eggs. Odds are shown in the shop.",
+      "price": 79,
+      "forSale": true,
+      "icon": 123958723773148,
+      "created": "2026-11-20T17:06:34.478Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3733959062,
+      "name": "Flash Deal: 3 Mecha Eggs",
+      "description": "Three Mecha Eggs at half price: each hatches one of the Mecha pets. Odds are shown in the shop.",
+      "price": 99,
+      "forSale": true,
+      "icon": 104762397499655,
+      "created": "2026-11-20T17:06:40.856Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3734246164,
+      "name": "Gift: 2x Cash",
+      "description": "A gift for a friend: every pet they own earns double. Forever.",
+      "price": 149,
+      "forSale": true,
+      "icon": 83916023147934,
+      "created": "2026-11-21T18:56:28.706Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3734300609,
+      "name": "Arcforge Bar",
+      "description": "Upgrade to the Arcforge Bar: more Strength with every lift.",
+      "price": 599,
+      "forSale": true,
+      "icon": 91752908026277,
+      "created": "2026-11-21T21:20:11.646Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3734300787,
+      "name": "Dragonfire Bar",
+      "description": "Upgrade to the Dragonfire Bar: more Strength with every lift.",
+      "price": 999,
+      "forSale": true,
+      "icon": 126299007957620,
+      "created": "2026-11-21T21:20:37.037Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3734300804,
+      "name": "Chaosbringer Bar",
+      "description": "Upgrade to the Chaosbringer Bar, the strongest bar there is: more Strength with every lift.",
+      "price": 1099,
+      "forSale": true,
+      "icon": 128909387175574,
+      "created": "2026-11-21T21:20:39.789Z",
+      "updated": "2026-12-10T14:01:27.015Z"
+    },
+    {
+      "id": 3734300908,
+      "name": "Chroma Bar",
+      "description": "Upgrade to the Chroma Bar: more Strength with every lift.",
+      "price": 849,
+      "forSale": true,
+      "icon": 84942696756598,
+      "created": "2026-11-21T21:20:53.911Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3736978526,
+      "name": "2x Lift Speed (25 sec)",
+      "description": "Reward for watching a short video on the lifting pad: 2x lift speed for 25 seconds.",
+      "price": 5,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-27T12:24:34.445Z",
+      "updated": "2026-11-27T22:05:34.237Z"
+    },
+    {
+      "id": 3737407656,
+      "name": "Frost Egg x1",
+      "description": "A Frost Egg: one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 79,
+      "forSale": true,
+      "icon": 79799340548843,
+      "created": "2026-11-28T22:28:43.515Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3737407683,
+      "name": "Frost Egg x3",
+      "description": "Three Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 199,
+      "forSale": true,
+      "icon": 107601057820984,
+      "created": "2026-11-28T22:28:49.759Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3737407687,
+      "name": "Frost Egg x10",
+      "description": "Ten Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 499,
+      "forSale": true,
+      "icon": 115921926821068,
+      "created": "2026-11-28T22:28:51.408Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3737416455,
+      "name": "Crystal Bar",
+      "description": "Upgrade to the Crystal Bar: more Strength with every lift.",
+      "price": 49,
+      "forSale": true,
+      "icon": 135326853811990,
+      "created": "2026-11-28T23:10:05.107Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3737595116,
+      "name": "Forever Pack (1)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 49,
+      "forSale": true,
+      "icon": 140429457881768,
+      "created": "2026-11-29T17:02:40.581Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3737595143,
+      "name": "Forever Pack (2)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 99,
+      "forSale": true,
+      "icon": 120216901173733,
+      "created": "2026-11-29T17:02:47.419Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3737595152,
+      "name": "Forever Pack (3)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 249,
+      "forSale": true,
+      "icon": 100335362469289,
+      "created": "2026-11-29T17:02:49.219Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3737595158,
+      "name": "Forever Pack (4)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 499,
+      "forSale": true,
+      "icon": 87762554433761,
+      "created": "2026-11-29T17:02:52.699Z",
+      "updated": "2026-12-10T14:01:26.199Z"
+    },
+    {
+      "id": 3737595169,
+      "name": "Forever Pack (5)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 799,
+      "forSale": true,
+      "icon": 132714594036398,
+      "created": "2026-11-29T17:02:55.319Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3737595176,
+      "name": "Arena Bundle",
+      "description": "One time only: the arena's first egg in Rainbow, 2 hours of cash, XP and 3 Super Lucky Tosses.",
+      "price": 29,
+      "forSale": true,
+      "icon": 117389256194560,
+      "created": "2026-11-29T17:02:57.822Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3737658698,
+      "name": "Frost Egg x1 (2)",
+      "description": "One Frost Egg: one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 99,
+      "forSale": true,
+      "icon": 120156854165806,
+      "created": "2026-11-29T21:49:55.316Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3737658711,
+      "name": "Frost Egg x3 (2)",
+      "description": "Three Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 249,
+      "forSale": true,
+      "icon": 84483370712783,
+      "created": "2026-11-29T21:49:58.061Z",
+      "updated": "2026-12-10T14:01:25.552Z"
+    },
+    {
+      "id": 3737658723,
+      "name": "Frost Egg x10 (2)",
+      "description": "Ten Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 799,
+      "forSale": true,
+      "icon": 121299451244748,
+      "created": "2026-11-29T21:50:00.595Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3738119986,
+      "name": "Frost Egg x25",
+      "description": "Twenty-five Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 1199,
+      "forSale": true,
+      "icon": 109174057167055,
+      "created": "2026-12-01T16:20:49.937Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3738119994,
+      "name": "Frost Egg x25 (2)",
+      "description": "Twenty-five Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 1899,
+      "forSale": true,
+      "icon": 70504178492217,
+      "created": "2026-12-01T16:20:51.754Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3738180236,
+      "name": "Golden Advent",
+      "description": "The Advent Calendar's gold row: every door you opened pays its gold reward now, and every door after it pays one too. 5 Frost Eggs, 30 Super Lucky Tosses and cash over December.",
+      "price": 99,
+      "forSale": true,
+      "icon": 140542224602274,
+      "created": "2026-12-01T19:03:46.497Z",
+      "updated": "2026-12-10T14:01:37.838Z"
+    },
+    {
+      "id": 3738798299,
+      "name": "Gift: Triple Toss",
+      "description": "A gift for a friend: they throw 3 eggs at once, 3 pets every toss. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 89684213929439,
+      "created": "2026-12-03T01:01:31.361Z",
+      "updated": "2026-12-10T14:01:26.03Z"
+    },
+    {
+      "id": 3738798339,
+      "name": "Gift: Lucky",
+      "description": "A gift for a friend: x5 luck on every free toss. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 135810247254455,
+      "created": "2026-12-03T01:01:36.827Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3738798356,
+      "name": "Gift: Mega Lucky",
+      "description": "A gift for a friend: x20 luck on every free toss. Forever.",
+      "price": 499,
+      "forSale": true,
+      "icon": 90055173062710,
+      "created": "2026-12-03T01:01:39.335Z",
+      "updated": "2026-12-10T14:01:26.199Z"
+    },
+    {
+      "id": 3739599042,
+      "name": "+1 Pen Slot",
+      "description": "Room for one more pet in your pen, past the max. Yours forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 139019816745730,
+      "created": "2026-12-04T16:14:32.024Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3739659598,
+      "name": "Arena Pack",
+      "description": "Limited, once per new arena: the Strength to reach your next area, 1 Rainbow Egg and 3 Super Lucky Tosses. Rainbow Egg odds are shown before you buy.",
+      "price": 79,
+      "forSale": true,
+      "icon": 73298280053044,
+      "created": "2026-12-04T18:20:11.886Z",
+      "updated": "2026-12-10T14:01:27.015Z"
+    },
+    {
+      "id": 3739659621,
+      "name": "Big Arena Pack",
+      "description": "Limited, for a new arena: Strength Pack V's strength, 10 Rainbow Eggs and 10 Super Lucky Tosses. Rainbow Egg odds are shown before you buy.",
+      "price": null,
+      "forSale": false,
+      "icon": 117439195595894,
+      "created": "2026-12-04T18:20:15.335Z",
+      "updated": "2026-12-04T18:44:57.357Z"
+    },
+    {
+      "id": 3739750011,
+      "name": "Frost Egg x50",
+      "description": "50 Frost Eggs, hatched straight into your pen.",
+      "price": 2199,
+      "forSale": true,
+      "icon": 85536191905172,
+      "created": "2026-12-04T21:33:37.546Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3739910677,
+      "name": "Gift: Auto Toss",
+      "description": "Gift a friend Auto Toss: tosses for them, even while they're AFK. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 138078403746154,
+      "created": "2026-12-05T03:32:06.294Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3739910694,
+      "name": "Auto + Triple Toss",
+      "description": "Auto Toss and Triple Toss together, for good.",
+      "price": 349,
+      "forSale": true,
+      "icon": 71088793473270,
+      "created": "2026-12-05T03:32:09.111Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3740428625,
+      "name": "Gold Pass",
+      "description": "The Present Shop's GOLD PASS for this Christmas season: every present you catch counts x2 in your Present Shop wallet, 8 free Mystery Boxes every week, and the Winter Egg once.",
+      "price": 199,
+      "forSale": true,
+      "icon": 109757795289090,
+      "created": "2026-12-05T23:18:58.089Z",
+      "updated": "2026-12-11T04:53:43.928Z"
+    },
+    {
+      "id": 3741205393,
+      "name": "Free Cash (Ad)",
+      "description": "Reward for watching a short video at the Free Cash chest in the hub: a minute of your income.",
+      "price": 5,
+      "forSale": true,
+      "icon": 104807270019496,
+      "created": "2026-12-07T15:50:09.346Z",
+      "updated": "2026-12-07T15:50:09.395Z"
+    },
+    {
+      "id": 3742147721,
+      "name": "Bag of Presents",
+      "description": "Presents to spend in the Present Shop. Shop money only: your prize track does not move.",
+      "price": 79,
+      "forSale": true,
+      "icon": 103161698705731,
+      "created": "2026-12-09T20:53:43.312Z",
+      "updated": "2026-12-10T16:13:21.651Z"
+    },
+    {
+      "id": 3730607844,
+      "name": "Cash Pack: Handful",
+      "description": "Cash right now: 10 minutes of what your pets earn (at least $2.5K).",
+      "price": 49,
+      "forSale": true,
+      "icon": 121865323825904,
+      "created": "2026-11-12T10:03:07.163Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3730607850,
+      "name": "Cash Pack: Stack",
+      "description": "Cash right now: 30 minutes of what your pets earn (at least $10K).",
+      "price": 99,
+      "forSale": true,
+      "icon": 134007013981451,
+      "created": "2026-11-12T10:03:09.848Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3730607854,
+      "name": "Cash Pack: Bag",
+      "description": "Cash right now: 2 hours of what your pets earn (at least $50K).",
+      "price": 249,
+      "forSale": true,
+      "icon": 71366749524269,
+      "created": "2026-11-12T10:03:12.357Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3730607873,
+      "name": "Cash Pack: Crate",
+      "description": "Cash right now: 6 hours of what your pets earn (at least $250K).",
+      "price": 499,
+      "forSale": true,
+      "icon": 117832558937964,
+      "created": "2026-11-12T10:03:18.44Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3730607878,
+      "name": "Cash Pack: Vault",
+      "description": "Cash right now: a whole day of what your pets earn (at least $1.5M).",
+      "price": 799,
+      "forSale": true,
+      "icon": 139353725627575,
+      "created": "2026-11-12T10:03:21.032Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3730607886,
+      "name": "Cash Pack: Mountain",
+      "description": "Cash right now: 3 days of what your pets earn (at least $6M).",
+      "price": null,
+      "forSale": false,
+      "icon": 113743264134358,
+      "created": "2026-11-12T10:03:23.579Z",
+      "updated": "2026-11-16T23:23:17.856Z"
+    },
+    {
+      "id": 3730731819,
+      "name": "Donut Bar",
+      "description": "Upgrade to the Donut Bar: more Strength with every lift.",
+      "price": 29,
+      "forSale": true,
+      "icon": 117215695877285,
+      "created": "2026-11-12T22:23:07.766Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3730733489,
+      "name": "Diamond Bar",
+      "description": "Upgrade to the Diamond Bar: more Strength with every lift.",
+      "price": 59,
+      "forSale": true,
+      "icon": 101419780497295,
+      "created": "2026-11-12T22:31:25.363Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3730733523,
+      "name": "Earth Bar",
+      "description": "Upgrade to the Earth Bar: more Strength with every lift.",
+      "price": 99,
+      "forSale": true,
+      "icon": 81729860649478,
+      "created": "2026-11-12T22:31:34.532Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3730733538,
+      "name": "Bar Upgrade (retired)",
+      "description": "No longer sold in the game.",
+      "price": 1560,
+      "forSale": true,
+      "icon": 108948135049903,
+      "created": "2026-11-12T22:31:40.8Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3730733550,
+      "name": "Black Hole Bar",
+      "description": "Upgrade to the Black Hole Bar: more Strength with every lift.",
+      "price": 249,
+      "forSale": true,
+      "icon": 137938497188277,
+      "created": "2026-11-12T22:31:44.008Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3730733567,
+      "name": "Divine Bar",
+      "description": "Upgrade to the Divine Bar: more Strength with every lift.",
+      "price": 399,
+      "forSale": true,
+      "icon": 122491640810044,
+      "created": "2026-11-12T22:31:47.27Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3731867485,
+      "name": "24h Pen Lock (retired)",
+      "description": "Retired: there is no stealing any more.",
+      "price": null,
+      "forSale": false,
+      "icon": 126684039683914,
+      "created": "2026-11-15T16:31:52.385Z",
+      "updated": "2026-11-16T23:22:30.689Z"
+    },
+    {
+      "id": 3733959021,
+      "name": "Flash Deal: 2x Cash",
+      "description": "Every pet earns double. Forever. Half price for 10 minutes!",
+      "price": 74,
+      "forSale": true,
+      "icon": 87774866382666,
+      "created": "2026-11-20T17:06:26.244Z",
+      "updated": "2026-12-10T14:01:26.03Z"
+    },
+    {
+      "id": 3733959048,
+      "name": "Flash Deal: 3 Rainbow Eggs",
+      "description": "Three Rainbow Eggs at half price: each hatches a random Rainbow TITANIC pet from your best eggs. Odds are shown in the shop.",
+      "price": 79,
+      "forSale": true,
+      "icon": 123958723773148,
+      "created": "2026-11-20T17:06:34.478Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3733959062,
+      "name": "Flash Deal: 3 Mecha Eggs",
+      "description": "Three Mecha Eggs at half price: each hatches one of the Mecha pets. Odds are shown in the shop.",
+      "price": 99,
+      "forSale": true,
+      "icon": 104762397499655,
+      "created": "2026-11-20T17:06:40.856Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3734246164,
+      "name": "Gift: 2x Cash",
+      "description": "A gift for a friend: every pet they own earns double. Forever.",
+      "price": 149,
+      "forSale": true,
+      "icon": 83916023147934,
+      "created": "2026-11-21T18:56:28.706Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3734300609,
+      "name": "Arcforge Bar",
+      "description": "Upgrade to the Arcforge Bar: more Strength with every lift.",
+      "price": 599,
+      "forSale": true,
+      "icon": 91752908026277,
+      "created": "2026-11-21T21:20:11.646Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3734300787,
+      "name": "Dragonfire Bar",
+      "description": "Upgrade to the Dragonfire Bar: more Strength with every lift.",
+      "price": 999,
+      "forSale": true,
+      "icon": 126299007957620,
+      "created": "2026-11-21T21:20:37.037Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3734300804,
+      "name": "Chaosbringer Bar",
+      "description": "Upgrade to the Chaosbringer Bar, the strongest bar there is: more Strength with every lift.",
+      "price": 1099,
+      "forSale": true,
+      "icon": 128909387175574,
+      "created": "2026-11-21T21:20:39.789Z",
+      "updated": "2026-12-10T14:01:27.015Z"
+    },
+    {
+      "id": 3734300908,
+      "name": "Chroma Bar",
+      "description": "Upgrade to the Chroma Bar: more Strength with every lift.",
+      "price": 849,
+      "forSale": true,
+      "icon": 84942696756598,
+      "created": "2026-11-21T21:20:53.911Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3736978526,
+      "name": "2x Lift Speed (25 sec)",
+      "description": "Reward for watching a short video on the lifting pad: 2x lift speed for 25 seconds.",
+      "price": 5,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-27T12:24:34.445Z",
+      "updated": "2026-11-27T22:05:34.237Z"
+    },
+    {
+      "id": 3737407656,
+      "name": "Frost Egg x1",
+      "description": "A Frost Egg: one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 79,
+      "forSale": true,
+      "icon": 79799340548843,
+      "created": "2026-11-28T22:28:43.515Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3737407683,
+      "name": "Frost Egg x3",
+      "description": "Three Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 199,
+      "forSale": true,
+      "icon": 107601057820984,
+      "created": "2026-11-28T22:28:49.759Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3737407687,
+      "name": "Frost Egg x10",
+      "description": "Ten Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 499,
+      "forSale": true,
+      "icon": 115921926821068,
+      "created": "2026-11-28T22:28:51.408Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3737416455,
+      "name": "Crystal Bar",
+      "description": "Upgrade to the Crystal Bar: more Strength with every lift.",
+      "price": 49,
+      "forSale": true,
+      "icon": 135326853811990,
+      "created": "2026-11-28T23:10:05.107Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3737595116,
+      "name": "Forever Pack (1)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 49,
+      "forSale": true,
+      "icon": 140429457881768,
+      "created": "2026-11-29T17:02:40.581Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3737595143,
+      "name": "Forever Pack (2)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 99,
+      "forSale": true,
+      "icon": 120216901173733,
+      "created": "2026-11-29T17:02:47.419Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3737595152,
+      "name": "Forever Pack (3)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 249,
+      "forSale": true,
+      "icon": 100335362469289,
+      "created": "2026-11-29T17:02:49.219Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3737595158,
+      "name": "Forever Pack (4)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 499,
+      "forSale": true,
+      "icon": 87762554433761,
+      "created": "2026-11-29T17:02:52.699Z",
+      "updated": "2026-12-10T14:01:26.199Z"
+    },
+    {
+      "id": 3737595169,
+      "name": "Forever Pack (5)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 799,
+      "forSale": true,
+      "icon": 132714594036398,
+      "created": "2026-11-29T17:02:55.319Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3737595176,
+      "name": "Arena Bundle",
+      "description": "One time only: the arena's first egg in Rainbow, 2 hours of cash, XP and 3 Super Lucky Tosses.",
+      "price": 29,
+      "forSale": true,
+      "icon": 117389256194560,
+      "created": "2026-11-29T17:02:57.822Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3737658698,
+      "name": "Frost Egg x1 (2)",
+      "description": "One Frost Egg: one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 99,
+      "forSale": true,
+      "icon": 120156854165806,
+      "created": "2026-11-29T21:49:55.316Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3737658711,
+      "name": "Frost Egg x3 (2)",
+      "description": "Three Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 249,
+      "forSale": true,
+      "icon": 84483370712783,
+      "created": "2026-11-29T21:49:58.061Z",
+      "updated": "2026-12-10T14:01:25.552Z"
+    },
+    {
+      "id": 3737658723,
+      "name": "Frost Egg x10 (2)",
+      "description": "Ten Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 799,
+      "forSale": true,
+      "icon": 121299451244748,
+      "created": "2026-11-29T21:50:00.595Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3738119986,
+      "name": "Frost Egg x25",
+      "description": "Twenty-five Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 1199,
+      "forSale": true,
+      "icon": 109174057167055,
+      "created": "2026-12-01T16:20:49.937Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3738119994,
+      "name": "Frost Egg x25 (2)",
+      "description": "Twenty-five Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 1899,
+      "forSale": true,
+      "icon": 70504178492217,
+      "created": "2026-12-01T16:20:51.754Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3738180236,
+      "name": "Golden Advent",
+      "description": "The Advent Calendar's gold row: every door you opened pays its gold reward now, and every door after it pays one too. 5 Frost Eggs, 30 Super Lucky Tosses and cash over December.",
+      "price": 99,
+      "forSale": true,
+      "icon": 140542224602274,
+      "created": "2026-12-01T19:03:46.497Z",
+      "updated": "2026-12-10T14:01:37.838Z"
+    },
+    {
+      "id": 3738798299,
+      "name": "Gift: Triple Toss",
+      "description": "A gift for a friend: they throw 3 eggs at once, 3 pets every toss. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 89684213929439,
+      "created": "2026-12-03T01:01:31.361Z",
+      "updated": "2026-12-10T14:01:26.03Z"
+    },
+    {
+      "id": 3738798339,
+      "name": "Gift: Lucky",
+      "description": "A gift for a friend: x5 luck on every free toss. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 135810247254455,
+      "created": "2026-12-03T01:01:36.827Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3738798356,
+      "name": "Gift: Mega Lucky",
+      "description": "A gift for a friend: x20 luck on every free toss. Forever.",
+      "price": 499,
+      "forSale": true,
+      "icon": 90055173062710,
+      "created": "2026-12-03T01:01:39.335Z",
+      "updated": "2026-12-10T14:01:26.199Z"
+    },
+    {
+      "id": 3739599042,
+      "name": "+1 Pen Slot",
+      "description": "Room for one more pet in your pen, past the max. Yours forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 139019816745730,
+      "created": "2026-12-04T16:14:32.024Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3739659598,
+      "name": "Arena Pack",
+      "description": "Limited, once per new arena: the Strength to reach your next area, 1 Rainbow Egg and 3 Super Lucky Tosses. Rainbow Egg odds are shown before you buy.",
+      "price": 79,
+      "forSale": true,
+      "icon": 73298280053044,
+      "created": "2026-12-04T18:20:11.886Z",
+      "updated": "2026-12-10T14:01:27.015Z"
+    },
+    {
+      "id": 3739659621,
+      "name": "Big Arena Pack",
+      "description": "Limited, for a new arena: Strength Pack V's strength, 10 Rainbow Eggs and 10 Super Lucky Tosses. Rainbow Egg odds are shown before you buy.",
+      "price": null,
+      "forSale": false,
+      "icon": 117439195595894,
+      "created": "2026-12-04T18:20:15.335Z",
+      "updated": "2026-12-04T18:44:57.357Z"
+    },
+    {
+      "id": 3739750011,
+      "name": "Frost Egg x50",
+      "description": "50 Frost Eggs, hatched straight into your pen.",
+      "price": 2199,
+      "forSale": true,
+      "icon": 85536191905172,
+      "created": "2026-12-04T21:33:37.546Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3739910677,
+      "name": "Gift: Auto Toss",
+      "description": "Gift a friend Auto Toss: tosses for them, even while they're AFK. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 138078403746154,
+      "created": "2026-12-05T03:32:06.294Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3739910694,
+      "name": "Auto + Triple Toss",
+      "description": "Auto Toss and Triple Toss together, for good.",
+      "price": 349,
+      "forSale": true,
+      "icon": 71088793473270,
+      "created": "2026-12-05T03:32:09.111Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3740428625,
+      "name": "Gold Pass",
+      "description": "The Present Shop's GOLD PASS for this Christmas season: every present you catch counts x2 in your Present Shop wallet, 8 free Mystery Boxes every week, and the Winter Egg once.",
+      "price": 199,
+      "forSale": true,
+      "icon": 109757795289090,
+      "created": "2026-12-05T23:18:58.089Z",
+      "updated": "2026-12-11T04:53:43.928Z"
+    },
+    {
+      "id": 3741205393,
+      "name": "Free Cash (Ad)",
+      "description": "Reward for watching a short video at the Free Cash chest in the hub: a minute of your income.",
+      "price": 5,
+      "forSale": true,
+      "icon": 104807270019496,
+      "created": "2026-12-07T15:50:09.346Z",
+      "updated": "2026-12-07T15:50:09.395Z"
+    },
+    {
+      "id": 3742147721,
+      "name": "Bag of Presents",
+      "description": "Presents to spend in the Present Shop. Shop money only: your prize track does not move.",
+      "price": 79,
+      "forSale": true,
+      "icon": 103161698705731,
+      "created": "2026-12-09T20:53:43.312Z",
+      "updated": "2026-12-10T16:13:21.651Z"
+    },
+    {
+      "id": 3730607844,
+      "name": "Cash Pack: Handful",
+      "description": "Cash right now: 10 minutes of what your pets earn (at least $2.5K).",
+      "price": 49,
+      "forSale": true,
+      "icon": 121865323825904,
+      "created": "2026-11-12T10:03:07.163Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3730607850,
+      "name": "Cash Pack: Stack",
+      "description": "Cash right now: 30 minutes of what your pets earn (at least $10K).",
+      "price": 99,
+      "forSale": true,
+      "icon": 134007013981451,
+      "created": "2026-11-12T10:03:09.848Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3730607854,
+      "name": "Cash Pack: Bag",
+      "description": "Cash right now: 2 hours of what your pets earn (at least $50K).",
+      "price": 249,
+      "forSale": true,
+      "icon": 71366749524269,
+      "created": "2026-11-12T10:03:12.357Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3730607873,
+      "name": "Cash Pack: Crate",
+      "description": "Cash right now: 6 hours of what your pets earn (at least $250K).",
+      "price": 499,
+      "forSale": true,
+      "icon": 117832558937964,
+      "created": "2026-11-12T10:03:18.44Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3730607878,
+      "name": "Cash Pack: Vault",
+      "description": "Cash right now: a whole day of what your pets earn (at least $1.5M).",
+      "price": 799,
+      "forSale": true,
+      "icon": 139353725627575,
+      "created": "2026-11-12T10:03:21.032Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3730607886,
+      "name": "Cash Pack: Mountain",
+      "description": "Cash right now: 3 days of what your pets earn (at least $6M).",
+      "price": null,
+      "forSale": false,
+      "icon": 113743264134358,
+      "created": "2026-11-12T10:03:23.579Z",
+      "updated": "2026-11-16T23:23:17.856Z"
+    },
+    {
+      "id": 3730731819,
+      "name": "Donut Bar",
+      "description": "Upgrade to the Donut Bar: more Strength with every lift.",
+      "price": 29,
+      "forSale": true,
+      "icon": 117215695877285,
+      "created": "2026-11-12T22:23:07.766Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3730733489,
+      "name": "Diamond Bar",
+      "description": "Upgrade to the Diamond Bar: more Strength with every lift.",
+      "price": 59,
+      "forSale": true,
+      "icon": 101419780497295,
+      "created": "2026-11-12T22:31:25.363Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3730733523,
+      "name": "Earth Bar",
+      "description": "Upgrade to the Earth Bar: more Strength with every lift.",
+      "price": 99,
+      "forSale": true,
+      "icon": 81729860649478,
+      "created": "2026-11-12T22:31:34.532Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3730733538,
+      "name": "Bar Upgrade (retired)",
+      "description": "No longer sold in the game.",
+      "price": 1560,
+      "forSale": true,
+      "icon": 108948135049903,
+      "created": "2026-11-12T22:31:40.8Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3730733550,
+      "name": "Black Hole Bar",
+      "description": "Upgrade to the Black Hole Bar: more Strength with every lift.",
+      "price": 249,
+      "forSale": true,
+      "icon": 137938497188277,
+      "created": "2026-11-12T22:31:44.008Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3730733567,
+      "name": "Divine Bar",
+      "description": "Upgrade to the Divine Bar: more Strength with every lift.",
+      "price": 399,
+      "forSale": true,
+      "icon": 122491640810044,
+      "created": "2026-11-12T22:31:47.27Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3731867485,
+      "name": "24h Pen Lock (retired)",
+      "description": "Retired: there is no stealing any more.",
+      "price": null,
+      "forSale": false,
+      "icon": 126684039683914,
+      "created": "2026-11-15T16:31:52.385Z",
+      "updated": "2026-11-16T23:22:30.689Z"
+    },
+    {
+      "id": 3733959021,
+      "name": "Flash Deal: 2x Cash",
+      "description": "Every pet earns double. Forever. Half price for 10 minutes!",
+      "price": 74,
+      "forSale": true,
+      "icon": 87774866382666,
+      "created": "2026-11-20T17:06:26.244Z",
+      "updated": "2026-12-10T14:01:26.03Z"
+    },
+    {
+      "id": 3733959048,
+      "name": "Flash Deal: 3 Rainbow Eggs",
+      "description": "Three Rainbow Eggs at half price: each hatches a random Rainbow TITANIC pet from your best eggs. Odds are shown in the shop.",
+      "price": 79,
+      "forSale": true,
+      "icon": 123958723773148,
+      "created": "2026-11-20T17:06:34.478Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3733959062,
+      "name": "Flash Deal: 3 Mecha Eggs",
+      "description": "Three Mecha Eggs at half price: each hatches one of the Mecha pets. Odds are shown in the shop.",
+      "price": 99,
+      "forSale": true,
+      "icon": 104762397499655,
+      "created": "2026-11-20T17:06:40.856Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3734246164,
+      "name": "Gift: 2x Cash",
+      "description": "A gift for a friend: every pet they own earns double. Forever.",
+      "price": 149,
+      "forSale": true,
+      "icon": 83916023147934,
+      "created": "2026-11-21T18:56:28.706Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3734300609,
+      "name": "Arcforge Bar",
+      "description": "Upgrade to the Arcforge Bar: more Strength with every lift.",
+      "price": 599,
+      "forSale": true,
+      "icon": 91752908026277,
+      "created": "2026-11-21T21:20:11.646Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3734300787,
+      "name": "Dragonfire Bar",
+      "description": "Upgrade to the Dragonfire Bar: more Strength with every lift.",
+      "price": 999,
+      "forSale": true,
+      "icon": 126299007957620,
+      "created": "2026-11-21T21:20:37.037Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3734300804,
+      "name": "Chaosbringer Bar",
+      "description": "Upgrade to the Chaosbringer Bar, the strongest bar there is: more Strength with every lift.",
+      "price": 1099,
+      "forSale": true,
+      "icon": 128909387175574,
+      "created": "2026-11-21T21:20:39.789Z",
+      "updated": "2026-12-10T14:01:27.015Z"
+    },
+    {
+      "id": 3734300908,
+      "name": "Chroma Bar",
+      "description": "Upgrade to the Chroma Bar: more Strength with every lift.",
+      "price": 849,
+      "forSale": true,
+      "icon": 84942696756598,
+      "created": "2026-11-21T21:20:53.911Z",
+      "updated": "2026-12-10T14:01:26.845Z"
+    },
+    {
+      "id": 3736978526,
+      "name": "2x Lift Speed (25 sec)",
+      "description": "Reward for watching a short video on the lifting pad: 2x lift speed for 25 seconds.",
+      "price": 5,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-27T12:24:34.445Z",
+      "updated": "2026-11-27T22:05:34.237Z"
+    },
+    {
+      "id": 3737407656,
+      "name": "Frost Egg x1",
+      "description": "A Frost Egg: one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 79,
+      "forSale": true,
+      "icon": 79799340548843,
+      "created": "2026-11-28T22:28:43.515Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3737407683,
+      "name": "Frost Egg x3",
+      "description": "Three Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 199,
+      "forSale": true,
+      "icon": 107601057820984,
+      "created": "2026-11-28T22:28:49.759Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3737407687,
+      "name": "Frost Egg x10",
+      "description": "Ten Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 499,
+      "forSale": true,
+      "icon": 115921926821068,
+      "created": "2026-11-28T22:28:51.408Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3737416455,
+      "name": "Crystal Bar",
+      "description": "Upgrade to the Crystal Bar: more Strength with every lift.",
+      "price": 49,
+      "forSale": true,
+      "icon": 135326853811990,
+      "created": "2026-11-28T23:10:05.107Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3737595116,
+      "name": "Forever Pack (1)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 49,
+      "forSale": true,
+      "icon": 140429457881768,
+      "created": "2026-11-29T17:02:40.581Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3737595143,
+      "name": "Forever Pack (2)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 99,
+      "forSale": true,
+      "icon": 120216901173733,
+      "created": "2026-11-29T17:02:47.419Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3737595152,
+      "name": "Forever Pack (3)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 249,
+      "forSale": true,
+      "icon": 100335362469289,
+      "created": "2026-11-29T17:02:49.219Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3737595158,
+      "name": "Forever Pack (4)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 499,
+      "forSale": true,
+      "icon": 87762554433761,
+      "created": "2026-11-29T17:02:52.699Z",
+      "updated": "2026-12-10T14:01:26.199Z"
+    },
+    {
+      "id": 3737595169,
+      "name": "Forever Pack (5)",
+      "description": "The next step of the Forever Pack in the shop: its rewards now, and the free steps after it.",
+      "price": 799,
+      "forSale": true,
+      "icon": 132714594036398,
+      "created": "2026-11-29T17:02:55.319Z",
+      "updated": "2026-12-10T14:01:27.539Z"
+    },
+    {
+      "id": 3737595176,
+      "name": "Arena Bundle",
+      "description": "One time only: the arena's first egg in Rainbow, 2 hours of cash, XP and 3 Super Lucky Tosses.",
+      "price": 29,
+      "forSale": true,
+      "icon": 117389256194560,
+      "created": "2026-11-29T17:02:57.822Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3737658698,
+      "name": "Frost Egg x1 (2)",
+      "description": "One Frost Egg: one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 99,
+      "forSale": true,
+      "icon": 120156854165806,
+      "created": "2026-11-29T21:49:55.316Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3737658711,
+      "name": "Frost Egg x3 (2)",
+      "description": "Three Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 249,
+      "forSale": true,
+      "icon": 84483370712783,
+      "created": "2026-11-29T21:49:58.061Z",
+      "updated": "2026-12-10T14:01:25.552Z"
+    },
+    {
+      "id": 3737658723,
+      "name": "Frost Egg x10 (2)",
+      "description": "Ten Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 799,
+      "forSale": true,
+      "icon": 121299451244748,
+      "created": "2026-11-29T21:50:00.595Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3738119986,
+      "name": "Frost Egg x25",
+      "description": "Twenty-five Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 1199,
+      "forSale": true,
+      "icon": 109174057167055,
+      "created": "2026-12-01T16:20:49.937Z",
+      "updated": "2026-12-10T14:01:26.358Z"
+    },
+    {
+      "id": 3738119994,
+      "name": "Frost Egg x25 (2)",
+      "description": "Twenty-five Frost Eggs: each one of five frosty pets that earn forever, the Yeti King the rarest. Odds are shown in the shop.",
+      "price": 1899,
+      "forSale": true,
+      "icon": 70504178492217,
+      "created": "2026-12-01T16:20:51.754Z",
+      "updated": "2026-12-10T14:01:26.692Z"
+    },
+    {
+      "id": 3738180236,
+      "name": "Golden Advent",
+      "description": "The Advent Calendar's gold row: every door you opened pays its gold reward now, and every door after it pays one too. 5 Frost Eggs, 30 Super Lucky Tosses and cash over December.",
+      "price": 99,
+      "forSale": true,
+      "icon": 140542224602274,
+      "created": "2026-12-01T19:03:46.497Z",
+      "updated": "2026-12-10T14:01:37.838Z"
+    },
+    {
+      "id": 3738798299,
+      "name": "Gift: Triple Toss",
+      "description": "A gift for a friend: they throw 3 eggs at once, 3 pets every toss. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 89684213929439,
+      "created": "2026-12-03T01:01:31.361Z",
+      "updated": "2026-12-10T14:01:26.03Z"
+    },
+    {
+      "id": 3738798339,
+      "name": "Gift: Lucky",
+      "description": "A gift for a friend: x5 luck on every free toss. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 135810247254455,
+      "created": "2026-12-03T01:01:36.827Z",
+      "updated": "2026-12-10T14:01:25.722Z"
+    },
+    {
+      "id": 3738798356,
+      "name": "Gift: Mega Lucky",
+      "description": "A gift for a friend: x20 luck on every free toss. Forever.",
+      "price": 499,
+      "forSale": true,
+      "icon": 90055173062710,
+      "created": "2026-12-03T01:01:39.335Z",
+      "updated": "2026-12-10T14:01:26.199Z"
+    },
+    {
+      "id": 3739599042,
+      "name": "+1 Pen Slot",
+      "description": "Room for one more pet in your pen, past the max. Yours forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 139019816745730,
+      "created": "2026-12-04T16:14:32.024Z",
+      "updated": "2026-12-10T14:01:25.875Z"
+    },
+    {
+      "id": 3739659598,
+      "name": "Arena Pack",
+      "description": "Limited, once per new arena: the Strength to reach your next area, 1 Rainbow Egg and 3 Super Lucky Tosses. Rainbow Egg odds are shown before you buy.",
+      "price": 79,
+      "forSale": true,
+      "icon": 73298280053044,
+      "created": "2026-12-04T18:20:11.886Z",
+      "updated": "2026-12-10T14:01:27.015Z"
+    },
+    {
+      "id": 3739659621,
+      "name": "Big Arena Pack",
+      "description": "Limited, for a new arena: Strength Pack V's strength, 10 Rainbow Eggs and 10 Super Lucky Tosses. Rainbow Egg odds are shown before you buy.",
+      "price": null,
+      "forSale": false,
+      "icon": 117439195595894,
+      "created": "2026-12-04T18:20:15.335Z",
+      "updated": "2026-12-04T18:44:57.357Z"
+    },
+    {
+      "id": 3739750011,
+      "name": "Frost Egg x50",
+      "description": "50 Frost Eggs, hatched straight into your pen.",
+      "price": 2199,
+      "forSale": true,
+      "icon": 85536191905172,
+      "created": "2026-12-04T21:33:37.546Z",
+      "updated": "2026-12-10T14:01:27.367Z"
+    },
+    {
+      "id": 3739910677,
+      "name": "Gift: Auto Toss",
+      "description": "Gift a friend Auto Toss: tosses for them, even while they're AFK. Forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 138078403746154,
+      "created": "2026-12-05T03:32:06.294Z",
+      "updated": "2026-12-10T14:01:26.529Z"
+    },
+    {
+      "id": 3739910694,
+      "name": "Auto + Triple Toss",
+      "description": "Auto Toss and Triple Toss together, for good.",
+      "price": 349,
+      "forSale": true,
+      "icon": 71088793473270,
+      "created": "2026-12-05T03:32:09.111Z",
+      "updated": "2026-12-10T14:01:27.191Z"
+    },
+    {
+      "id": 3740428625,
+      "name": "Gold Pass",
+      "description": "The Present Shop's GOLD PASS for this Christmas season: every present you catch counts x2 in your Present Shop wallet, 8 free Mystery Boxes every week, and the Winter Egg once.",
+      "price": 199,
+      "forSale": true,
+      "icon": 109757795289090,
+      "created": "2026-12-05T23:18:58.089Z",
+      "updated": "2026-12-11T04:53:43.928Z"
+    },
+    {
+      "id": 3741205393,
+      "name": "Free Cash (Ad)",
+      "description": "Reward for watching a short video at the Free Cash chest in the hub: a minute of your income.",
+      "price": 5,
+      "forSale": true,
+      "icon": 104807270019496,
+      "created": "2026-12-07T15:50:09.346Z",
+      "updated": "2026-12-07T15:50:09.395Z"
+    },
+    {
+      "id": 3742147721,
+      "name": "Bag of Presents",
+      "description": "Presents to spend in the Present Shop. Shop money only: your prize track does not move.",
+      "price": 79,
+      "forSale": true,
+      "icon": 103161698705731,
+      "created": "2026-12-09T20:53:43.312Z",
+      "updated": "2026-12-10T16:13:21.651Z"
+    }
+  ],
+  "badges": [
+    {
+      "id": 642793469379313,
+      "name": "Hatched Secret!",
+      "description": "Hatch a Secret pet. Only the luckiest tosses crack one open!",
+      "enabled": true,
+      "created": "2026-11-21T20:47:34.014+00:00",
+      "updated": "2026-12-02T17:37:56.973+00:00",
+      "awarded": 2379653,
+      "winRate": 0.255,
+      "icon": 93608792371356
+    },
+    {
+      "id": 2143461312709967,
+      "name": "Maxed Out Trail!",
+      "description": "Own the best trail in the game.",
+      "enabled": true,
+      "created": "2026-11-21T20:48:14.424+00:00",
+      "updated": "2026-12-02T17:37:52.9+00:00",
+      "awarded": 74496,
+      "winRate": 0.008,
+      "icon": 136764931150108
+    },
+    {
+      "id": 2160288980163186,
+      "name": "Hatched Eternal!",
+      "description": "Hatch an Eternal pet. Rarer than Secret!",
+      "enabled": true,
+      "created": "2026-11-21T20:49:06.569+00:00",
+      "updated": "2026-12-02T17:37:59.025+00:00",
+      "awarded": 1239740,
+      "winRate": 0.134,
+      "icon": 121014427029202
+    },
+    {
+      "id": 4301302591178774,
+      "name": "Hatched Divine!",
+      "description": "Hatch a Divine pet, the rarest pet there is!",
+      "enabled": true,
+      "created": "2026-11-21T20:49:24.57+00:00",
+      "updated": "2026-12-02T17:38:01.193+00:00",
+      "awarded": 375824,
+      "winRate": 0.041,
+      "icon": 109588863927737
+    },
+    {
+      "id": 645519954589843,
+      "name": "Maxed Out Bar!",
+      "description": "Lift the strongest bar there is.",
+      "enabled": true,
+      "created": "2026-11-21T20:49:51.526+00:00",
+      "updated": "2026-12-02T17:37:54.976+00:00",
+      "awarded": 57654,
+      "winRate": 0.007,
+      "icon": 126155045685660
+    },
+    {
+      "id": 1298214658572637,
+      "name": "Reached The World Nest!",
+      "description": "Toss your egg all the way to The World Nest.",
+      "enabled": true,
+      "created": "2026-11-24T21:33:39.96+00:00",
+      "updated": "2026-11-24T21:33:39.96+00:00",
+      "awarded": 1831184,
+      "winRate": 0.232,
+      "icon": 137984003829718
+    },
+    {
+      "id": 244450271210390,
+      "name": "Reached The Great Hen!",
+      "description": "Toss your egg all the way to The Great Hen.",
+      "enabled": true,
+      "created": "2026-11-24T21:33:46.345+00:00",
+      "updated": "2026-11-24T21:33:46.345+00:00",
+      "awarded": 1437641,
+      "winRate": 0.187,
+      "icon": 109621830296377
+    },
+    {
+      "id": 1578332156793047,
+      "name": "Reached The Aurora!",
+      "description": "Toss your egg all the way to The Aurora, past the Great Hen.",
+      "enabled": true,
+      "created": "2026-11-24T21:33:49.531+00:00",
+      "updated": "2026-11-24T21:33:49.531+00:00",
+      "awarded": 1070094,
+      "winRate": 0.145,
+      "icon": 132943489577671
+    },
+    {
+      "id": 2617046058922548,
+      "name": "Reached The Sky Forge!",
+      "description": "Toss your egg all the way to The Sky Forge, past The Aurora.",
+      "enabled": true,
+      "created": "2026-12-02T17:37:37.985+00:00",
+      "updated": "2026-12-02T17:37:37.985+00:00",
+      "awarded": 591152,
+      "winRate": 0.085,
+      "icon": 131708176141769
+    },
+    {
+      "id": 185901182332343,
+      "name": "Reached The Creator!",
+      "description": "Toss your egg all the way to The Creator, past The Sky Forge.",
+      "enabled": true,
+      "created": "2026-12-02T17:37:43.772+00:00",
+      "updated": "2026-12-02T17:37:43.772+00:00",
+      "awarded": 256704,
+      "winRate": 0.037,
+      "icon": 123785957707500
+    },
+    {
+      "id": 164403866668181,
+      "name": "Reached The Clockwork Heavens!",
+      "description": "Toss your egg all the way to The Clockwork Heavens, past The Creator.",
+      "enabled": true,
+      "created": "2026-12-06T11:10:19.173+00:00",
+      "updated": "2026-12-06T11:10:19.173+00:00",
+      "awarded": 146574,
+      "winRate": 0.022,
+      "icon": 94570754669049
+    },
+    {
+      "id": 1277296521596893,
+      "name": "Reached The Starlit Garden!",
+      "description": "Toss your egg all the way to The Starlit Garden, past The Clockwork Heavens.",
+      "enabled": true,
+      "created": "2026-12-06T11:10:25.405+00:00",
+      "updated": "2026-12-06T11:10:25.405+00:00",
+      "awarded": 95761,
+      "winRate": 0.014,
+      "icon": 121925063292568
+    },
+    {
+      "id": 572185350692549,
+      "name": "Reached The Mirror Realm!",
+      "description": "Toss your egg all the way to The Mirror Realm, past The Starlit Garden.",
+      "enabled": true,
+      "created": "2026-12-06T11:10:27.891+00:00",
+      "updated": "2026-12-06T11:10:27.891+00:00",
+      "awarded": 66208,
+      "winRate": 0.01,
+      "icon": 106058535184954
+    }
+  ],
+  "media": {
+    "screenshots": [
+      "https://tr.rbxcdn.com/180DAY-27abc9b5312dd3548cb4789b22d71b0e/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-c5c9170c51126dc09d6c7034ed40a1d9/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-9de8889135396fb63b1d4ba12fa70370/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-048de5d6f6b04f06ac600bb098792aa4/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-3da8abe0800a967a2dd3a838c87c2c31/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-51c21ba5c9974e6a4bb46d807cbe58ff/768/432/Image/Png/noFilter"
+    ],
+    "icon": "https://tr.rbxcdn.com/180DAY-514febb090502dc8cc840826df260a14/512/512/Image/Png/noFilter"
+  }
+}

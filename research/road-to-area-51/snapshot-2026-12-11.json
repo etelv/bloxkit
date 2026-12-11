@@ -1,0 +1,5147 @@
+{
+  "takenAt": "2026-12-11T12:44:52.639Z",
+  "game": {
+    "universeId": 10776816185,
+    "placeId": 115862955981341,
+    "name": "Road to Area 51",
+    "description": "The aliens took the city in one night. The emergency broadcast gave one order: get to Area 51.\n\nPile your crew onto an old flatbed truck and drive 51 miles of open road, from quiet farm towns to the alien desert.\n\n🚚 Keep the truck fueled and upgrade it on the way\n🔍 Search houses, cars and roadside stops for loot\n💰 Sell your finds in town for better gear\n👽 Fight off aliens and giant monsters, day and night\n🎖️ Unlock classes, each with its own kit and perk\n🛸 Break into Area 51 and end the invasion\n\nUp to 4 players per truck. No crew has made it there yet. Will yours?",
+    "creator": "Road to Area 51",
+    "creatorType": "Group",
+    "genre": "All",
+    "genreL1": "Adventure",
+    "genreL2": "",
+    "playing": 62297,
+    "visits": 26567216,
+    "favorites": 104204,
+    "maxPlayers": 50,
+    "created": "2026-11-15T05:36:08.169Z",
+    "updated": "2026-12-11T07:11:23.087Z",
+    "price": null,
+    "copyable": false,
+    "upVotes": 19563,
+    "downVotes": 1317,
+    "likeRatio": 0.9369252873563219
+  },
+  "passes": [
+    {
+      "id": 2110960524,
+      "name": "VIP",
+      "description": "Gold name and VIP tag in the lobby and chat, a shiny gold truck and trailer, a gold crown flag for your hand and your truck, gold starter gear and 10% more stamps from every run.",
+      "price": 399,
+      "forSale": true,
+      "icon": 98550476734202,
+      "created": "2026-12-05T19:12:37.232Z",
+      "updated": "2026-12-08T04:59:31.572Z"
+    },
+    {
+      "id": 2096791743,
+      "name": "Pro Pack",
+      "description": "Start every run with +$500, a pump shotgun, 32 shells, 2 first aid kits, 2 gas cans and extra ammo. Yours forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 72032202888906,
+      "created": "2026-11-22T07:29:30.821Z",
+      "updated": "2026-12-01T05:31:38.454Z"
+    },
+    {
+      "id": 2094005756,
+      "name": "Big Backpack",
+      "description": "+5 pack slots on every run, on top of any pack you wear. Yours forever.",
+      "price": 79,
+      "forSale": true,
+      "icon": 122006336142492,
+      "created": "2026-11-22T07:29:36.727Z",
+      "updated": "2026-12-01T04:24:25.984Z"
+    },
+    {
+      "id": 2093021861,
+      "name": "2x Health",
+      "description": "Double max health on every run. Yours forever.",
+      "price": 299,
+      "forSale": true,
+      "icon": 76161356538742,
+      "created": "2026-11-22T07:29:34.78Z",
+      "updated": "2026-12-08T04:52:54.031Z"
+    },
+    {
+      "id": 2094371886,
+      "name": "2x Money",
+      "description": "You earn 2x cash on every run. Yours forever.",
+      "price": 249,
+      "forSale": true,
+      "icon": 117535286747836,
+      "created": "2026-11-22T07:29:32.638Z",
+      "updated": "2026-12-08T04:52:46.011Z"
+    },
+    {
+      "id": 2094455879,
+      "name": "Supply Pass",
+      "description": "Start every run with +$200, a first aid kit, a gas can and pistol ammo. Yours forever.",
+      "price": 149,
+      "forSale": true,
+      "icon": 127775377244332,
+      "created": "2026-11-22T07:29:29.044Z",
+      "updated": "2026-12-08T04:59:04.248Z"
+    },
+    {
+      "id": 2098559428,
+      "name": "Shotgun",
+      "description": "Start every run with a pump shotgun and 24 shells. Yours forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 138562311939273,
+      "created": "2026-11-25T03:04:53.381Z",
+      "updated": "2026-12-01T04:24:41.098Z"
+    },
+    {
+      "id": 2107786364,
+      "name": "Limited Tank",
+      "description": "The Ironclad: a missile tank truck with its own gunner seat and tank trailer. Equipped the moment you buy it. Only 100 will ever be sold. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 91357360853627,
+      "created": "2026-12-01T22:06:25.836Z",
+      "updated": "2026-12-05T21:17:36.046Z"
+    }
+  ],
+  "products": [
+    {
+      "id": 3734416824,
+      "name": "Crew Revive",
+      "description": "Stands the whole crew back up where they fell.",
+      "price": 200,
+      "forSale": true,
+      "icon": 99364755376064,
+      "created": "2026-11-22T02:15:05.747Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514385,
+      "name": "60 Stamps",
+      "description": "60 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 92878141048715,
+      "created": "2026-11-22T07:29:39.955Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514400,
+      "name": "150 Stamps",
+      "description": "150 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 105403133385398,
+      "created": "2026-11-22T07:29:43.091Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514415,
+      "name": "325 Stamps",
+      "description": "325 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 132438201420658,
+      "created": "2026-11-22T07:29:46.226Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514430,
+      "name": "700 Stamps",
+      "description": "700 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 399,
+      "forSale": true,
+      "icon": 135826521497325,
+      "created": "2026-11-22T07:29:49.348Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514449,
+      "name": "1800 Stamps",
+      "description": "1,800 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 899,
+      "forSale": true,
+      "icon": 138888293396397,
+      "created": "2026-11-22T07:29:52.389Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3736019256,
+      "name": "GIFT: SUPPLY PASS",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with +$200, a first aid kit, a gas can and pistol ammo. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 124765495140068,
+      "created": "2026-11-25T05:21:29.607Z",
+      "updated": "2026-12-07T22:00:39.353Z"
+    },
+    {
+      "id": 3736019269,
+      "name": "GIFT: PRO PACK",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with +$500, a pump shotgun, 2 first aid kits, 2 gas cans and shells. Yours forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 137348087827586,
+      "created": "2026-11-25T05:21:32.637Z",
+      "updated": "2026-12-01T05:31:50.51Z"
+    },
+    {
+      "id": 3736019283,
+      "name": "GIFT: 2X MONEY",
+      "description": "A GIFT FOR ANOTHER PLAYER. You earn 2x cash on every run. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 87282371103296,
+      "created": "2026-11-25T05:21:35.664Z",
+      "updated": "2026-12-07T21:59:47.157Z"
+    },
+    {
+      "id": 3736019295,
+      "name": "GIFT: 2X HEALTH",
+      "description": "A GIFT FOR ANOTHER PLAYER. Double max health on every run. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 120939967404878,
+      "created": "2026-11-25T05:21:38.693Z",
+      "updated": "2026-12-07T22:00:14.795Z"
+    },
+    {
+      "id": 3736019312,
+      "name": "GIFT: BIG BACKPACK",
+      "description": "A GIFT FOR ANOTHER PLAYER. +5 pack slots on every run, on top of any pack you wear. Yours forever.",
+      "price": 79,
+      "forSale": true,
+      "icon": 96187372643061,
+      "created": "2026-11-25T05:21:41.668Z",
+      "updated": "2026-12-01T18:56:58.673Z"
+    },
+    {
+      "id": 3736019331,
+      "name": "GIFT: SHOTGUN",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with a pump shotgun and 24 shells. Yours forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 100525323682418,
+      "created": "2026-11-25T05:21:44.584Z",
+      "updated": "2026-12-01T18:56:29.396Z"
+    },
+    {
+      "id": 3736019352,
+      "name": "GIFT: 60 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 60 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 135502473539289,
+      "created": "2026-11-25T05:21:47.427Z",
+      "updated": "2026-11-25T05:21:47.427Z"
+    },
+    {
+      "id": 3736019368,
+      "name": "GIFT: 150 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 150 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 92093203410837,
+      "created": "2026-11-25T05:21:50.28Z",
+      "updated": "2026-11-25T05:21:50.28Z"
+    },
+    {
+      "id": 3736019381,
+      "name": "GIFT: 325 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 325 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 109646348822391,
+      "created": "2026-11-25T05:21:53.24Z",
+      "updated": "2026-11-25T05:21:53.24Z"
+    },
+    {
+      "id": 3736019395,
+      "name": "GIFT: 700 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 700 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 399,
+      "forSale": true,
+      "icon": 99414093640220,
+      "created": "2026-11-25T05:21:56.217Z",
+      "updated": "2026-11-25T05:21:56.217Z"
+    },
+    {
+      "id": 3736019409,
+      "name": "GIFT: 1,800 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 1,800 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 899,
+      "forSale": true,
+      "icon": 110092118669863,
+      "created": "2026-11-25T05:21:59.247Z",
+      "updated": "2026-11-25T05:21:59.247Z"
+    },
+    {
+      "id": 3736239519,
+      "name": "Crew Revive x2",
+      "description": "Stands your 2 downed crew back up where they fell.",
+      "price": 129,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:37.797Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3736239523,
+      "name": "Crew Revive x3",
+      "description": "Stands your 3 downed crew back up where they fell.",
+      "price": 189,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:38.166Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3736239525,
+      "name": "Crew Revive x4",
+      "description": "Stands your whole downed crew back up where they fell.",
+      "price": 249,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:38.538Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3737195061,
+      "name": "25 Stamps",
+      "description": "Tops up your balance with 25 STAMPS to spend in the lobby. Kept forever.",
+      "price": 25,
+      "forSale": true,
+      "icon": 93361260706775,
+      "created": "2026-11-28T07:48:38.899Z",
+      "updated": "2026-11-28T07:48:38.899Z"
+    },
+    {
+      "id": 3737195098,
+      "name": "50 Stamps",
+      "description": "Tops up your balance with 50 STAMPS to spend in the lobby. Kept forever.",
+      "price": 42,
+      "forSale": true,
+      "icon": 82346345125156,
+      "created": "2026-11-28T07:48:47.273Z",
+      "updated": "2026-11-28T07:48:47.273Z"
+    },
+    {
+      "id": 3737195110,
+      "name": "75 Stamps",
+      "description": "Tops up your balance with 75 STAMPS to spend in the lobby. Kept forever.",
+      "price": 57,
+      "forSale": true,
+      "icon": 123608857172291,
+      "created": "2026-11-28T07:48:49.806Z",
+      "updated": "2026-11-28T07:48:49.806Z"
+    },
+    {
+      "id": 3737195127,
+      "name": "100 Stamps",
+      "description": "Tops up your balance with 100 STAMPS to spend in the lobby. Kept forever.",
+      "price": 71,
+      "forSale": true,
+      "icon": 90155452993635,
+      "created": "2026-11-28T07:48:52.668Z",
+      "updated": "2026-11-28T07:48:52.668Z"
+    },
+    {
+      "id": 3737195143,
+      "name": "125 Stamps",
+      "description": "Tops up your balance with 125 STAMPS to spend in the lobby. Kept forever.",
+      "price": 85,
+      "forSale": true,
+      "icon": 119596186312033,
+      "created": "2026-11-28T07:48:55.596Z",
+      "updated": "2026-11-28T07:48:55.596Z"
+    },
+    {
+      "id": 3737195155,
+      "name": "175 Stamps",
+      "description": "Tops up your balance with 175 STAMPS to spend in the lobby. Kept forever.",
+      "price": 113,
+      "forSale": true,
+      "icon": 136379192597742,
+      "created": "2026-11-28T07:48:58.25Z",
+      "updated": "2026-11-28T07:48:58.25Z"
+    },
+    {
+      "id": 3737195184,
+      "name": "200 Stamps",
+      "description": "Tops up your balance with 200 STAMPS to spend in the lobby. Kept forever.",
+      "price": 128,
+      "forSale": true,
+      "icon": 80352391038060,
+      "created": "2026-11-28T07:49:04.612Z",
+      "updated": "2026-11-28T07:49:04.612Z"
+    },
+    {
+      "id": 3737195200,
+      "name": "225 Stamps",
+      "description": "Tops up your balance with 225 STAMPS to spend in the lobby. Kept forever.",
+      "price": 142,
+      "forSale": true,
+      "icon": 108108744484264,
+      "created": "2026-11-28T07:49:07.319Z",
+      "updated": "2026-11-28T07:49:07.319Z"
+    },
+    {
+      "id": 3737195213,
+      "name": "250 Stamps",
+      "description": "Tops up your balance with 250 STAMPS to spend in the lobby. Kept forever.",
+      "price": 156,
+      "forSale": true,
+      "icon": 106099227360099,
+      "created": "2026-11-28T07:49:09.992Z",
+      "updated": "2026-11-28T07:49:09.992Z"
+    },
+    {
+      "id": 3737195238,
+      "name": "275 Stamps",
+      "description": "Tops up your balance with 275 STAMPS to spend in the lobby. Kept forever.",
+      "price": 170,
+      "forSale": true,
+      "icon": 107260114693292,
+      "created": "2026-11-28T07:49:14.502Z",
+      "updated": "2026-11-28T07:49:14.502Z"
+    },
+    {
+      "id": 3737195268,
+      "name": "300 Stamps",
+      "description": "Tops up your balance with 300 STAMPS to spend in the lobby. Kept forever.",
+      "price": 185,
+      "forSale": true,
+      "icon": 124459592096687,
+      "created": "2026-11-28T07:49:22.514Z",
+      "updated": "2026-11-28T07:49:22.514Z"
+    },
+    {
+      "id": 3737195280,
+      "name": "350 Stamps",
+      "description": "Tops up your balance with 350 STAMPS to spend in the lobby. Kept forever.",
+      "price": 212,
+      "forSale": true,
+      "icon": 98502970017179,
+      "created": "2026-11-28T07:49:25.265Z",
+      "updated": "2026-11-28T07:49:25.265Z"
+    },
+    {
+      "id": 3737195318,
+      "name": "375 Stamps",
+      "description": "Tops up your balance with 375 STAMPS to spend in the lobby. Kept forever.",
+      "price": 226,
+      "forSale": true,
+      "icon": 123155406287625,
+      "created": "2026-11-28T07:49:36.822Z",
+      "updated": "2026-11-28T07:49:36.822Z"
+    },
+    {
+      "id": 3737195326,
+      "name": "400 Stamps",
+      "description": "Tops up your balance with 400 STAMPS to spend in the lobby. Kept forever.",
+      "price": 239,
+      "forSale": true,
+      "icon": 94958905481845,
+      "created": "2026-11-28T07:49:39.478Z",
+      "updated": "2026-11-28T07:49:39.478Z"
+    },
+    {
+      "id": 3737195338,
+      "name": "425 Stamps",
+      "description": "Tops up your balance with 425 STAMPS to spend in the lobby. Kept forever.",
+      "price": 252,
+      "forSale": true,
+      "icon": 138270200352672,
+      "created": "2026-11-28T07:49:42.205Z",
+      "updated": "2026-11-28T07:49:42.205Z"
+    },
+    {
+      "id": 3737195365,
+      "name": "450 Stamps",
+      "description": "Tops up your balance with 450 STAMPS to spend in the lobby. Kept forever.",
+      "price": 266,
+      "forSale": true,
+      "icon": 84799303801306,
+      "created": "2026-11-28T07:49:48.838Z",
+      "updated": "2026-11-28T07:49:48.838Z"
+    },
+    {
+      "id": 3737195377,
+      "name": "475 Stamps",
+      "description": "Tops up your balance with 475 STAMPS to spend in the lobby. Kept forever.",
+      "price": 279,
+      "forSale": true,
+      "icon": 126433188290827,
+      "created": "2026-11-28T07:49:51.667Z",
+      "updated": "2026-11-28T07:49:51.667Z"
+    },
+    {
+      "id": 3737195394,
+      "name": "500 Stamps",
+      "description": "Tops up your balance with 500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 292,
+      "forSale": true,
+      "icon": 101618025657239,
+      "created": "2026-11-28T07:49:55.641Z",
+      "updated": "2026-11-28T07:49:55.641Z"
+    },
+    {
+      "id": 3737957177,
+      "name": "Engraved Pistol",
+      "description": "Start every run with the engraved pistol, a red dot sight and 50 rounds. Yours forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 78479687939905,
+      "created": "2026-12-01T05:40:18.055Z",
+      "updated": "2026-12-01T05:40:18.055Z"
+    },
+    {
+      "id": 3737977277,
+      "name": "2x Money Next Run",
+      "description": "You earn double cash for your whole next run.",
+      "price": null,
+      "forSale": false,
+      "icon": 77852215925145,
+      "created": "2026-12-01T08:34:33.934Z",
+      "updated": "2026-12-07T22:01:08.513Z"
+    },
+    {
+      "id": 3737977294,
+      "name": "2x Health Next Run",
+      "description": "Double max health for your whole next run.",
+      "price": null,
+      "forSale": false,
+      "icon": 103121301896486,
+      "created": "2026-12-01T08:34:39.751Z",
+      "updated": "2026-12-07T22:01:30.778Z"
+    },
+    {
+      "id": 3738710502,
+      "name": "Gold AK47",
+      "description": "The Gold AK47 and 100 rifle rounds for this run only. Buy it again on your next run.",
+      "price": 99,
+      "forSale": true,
+      "icon": 124063584917861,
+      "created": "2026-12-02T21:13:19.022Z",
+      "updated": "2026-12-02T21:50:18.339Z"
+    },
+    {
+      "id": 3738710564,
+      "name": "GIFT: GOLD AK47",
+      "description": "A GIFT FOR ANOTHER PLAYER. The Gold AK47 and 100 rifle rounds for one run.",
+      "price": 99,
+      "forSale": true,
+      "icon": 96876184576583,
+      "created": "2026-12-02T21:13:26.89Z",
+      "updated": "2026-12-02T21:50:24.25Z"
+    },
+    {
+      "id": 3739736739,
+      "name": "GIFT: UFO SALVAGE x1",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 1 UFO Salvage crate. Every prize and its odds are shown in the game before you buy.",
+      "price": 39,
+      "forSale": true,
+      "icon": 89402453509974,
+      "created": "2026-12-04T21:04:28.604Z",
+      "updated": "2026-12-04T21:04:28.648Z"
+    },
+    {
+      "id": 3739736757,
+      "name": "GIFT: UFO SALVAGE x3",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 3 UFO Salvage crates. Every prize and its odds are shown in the game before you buy.",
+      "price": 99,
+      "forSale": true,
+      "icon": 114913218053730,
+      "created": "2026-12-04T21:04:31.42Z",
+      "updated": "2026-12-04T21:04:31.467Z"
+    },
+    {
+      "id": 3739736787,
+      "name": "GIFT: UFO SALVAGE x10",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 10 UFO Salvage crates. Every prize and its odds are shown in the game before you buy.",
+      "price": 299,
+      "forSale": true,
+      "icon": 109285822092620,
+      "created": "2026-12-04T21:04:34.567Z",
+      "updated": "2026-12-04T21:04:34.611Z"
+    },
+    {
+      "id": 3740483392,
+      "name": "Limited Blackout Tank",
+      "description": "THE BLACKOUT: THE MISSILE TANK, BLACKED OUT. YOURS FOREVER. ONLY 100 WILL EVER BE SOLD.",
+      "price": 999,
+      "forSale": true,
+      "icon": 74725621236421,
+      "created": "2026-12-06T01:38:11.931Z",
+      "updated": "2026-12-06T01:38:11.976Z"
+    },
+    {
+      "id": 3741014687,
+      "name": "Limited Afterglow Tank",
+      "description": "THE AFTERGLOW: THE MISSILE TANK IN SHIMMERING CANDY CHROME, GOLD TO DEEP BLUE. YOURS FOREVER. ONLY 100 WILL EVER BE SOLD.",
+      "price": 999,
+      "forSale": true,
+      "icon": 98824332846238,
+      "created": "2026-12-07T04:01:41.806Z",
+      "updated": "2026-12-07T04:01:41.853Z"
+    },
+    {
+      "id": 3742157557,
+      "name": "4500 Stamps",
+      "description": "4,500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 1999,
+      "forSale": true,
+      "icon": 116782961779603,
+      "created": "2026-12-09T21:23:44.938Z",
+      "updated": "2026-12-09T21:23:44.983Z"
+    },
+    {
+      "id": 3742157575,
+      "name": "GIFT: 4,500 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 4,500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 1999,
+      "forSale": true,
+      "icon": 82847818720284,
+      "created": "2026-12-09T21:23:47.224Z",
+      "updated": "2026-12-09T21:23:47.269Z"
+    },
+    {
+      "id": 3734416824,
+      "name": "Crew Revive",
+      "description": "Stands the whole crew back up where they fell.",
+      "price": 200,
+      "forSale": true,
+      "icon": 99364755376064,
+      "created": "2026-11-22T02:15:05.747Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514385,
+      "name": "60 Stamps",
+      "description": "60 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 92878141048715,
+      "created": "2026-11-22T07:29:39.955Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514400,
+      "name": "150 Stamps",
+      "description": "150 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 105403133385398,
+      "created": "2026-11-22T07:29:43.091Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514415,
+      "name": "325 Stamps",
+      "description": "325 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 132438201420658,
+      "created": "2026-11-22T07:29:46.226Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514430,
+      "name": "700 Stamps",
+      "description": "700 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 399,
+      "forSale": true,
+      "icon": 135826521497325,
+      "created": "2026-11-22T07:29:49.348Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514449,
+      "name": "1800 Stamps",
+      "description": "1,800 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 899,
+      "forSale": true,
+      "icon": 138888293396397,
+      "created": "2026-11-22T07:29:52.389Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3736019256,
+      "name": "GIFT: SUPPLY PASS",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with +$200, a first aid kit, a gas can and pistol ammo. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 124765495140068,
+      "created": "2026-11-25T05:21:29.607Z",
+      "updated": "2026-12-07T22:00:39.353Z"
+    },
+    {
+      "id": 3736019269,
+      "name": "GIFT: PRO PACK",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with +$500, a pump shotgun, 2 first aid kits, 2 gas cans and shells. Yours forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 137348087827586,
+      "created": "2026-11-25T05:21:32.637Z",
+      "updated": "2026-12-01T05:31:50.51Z"
+    },
+    {
+      "id": 3736019283,
+      "name": "GIFT: 2X MONEY",
+      "description": "A GIFT FOR ANOTHER PLAYER. You earn 2x cash on every run. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 87282371103296,
+      "created": "2026-11-25T05:21:35.664Z",
+      "updated": "2026-12-07T21:59:47.157Z"
+    },
+    {
+      "id": 3736019295,
+      "name": "GIFT: 2X HEALTH",
+      "description": "A GIFT FOR ANOTHER PLAYER. Double max health on every run. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 120939967404878,
+      "created": "2026-11-25T05:21:38.693Z",
+      "updated": "2026-12-07T22:00:14.795Z"
+    },
+    {
+      "id": 3736019312,
+      "name": "GIFT: BIG BACKPACK",
+      "description": "A GIFT FOR ANOTHER PLAYER. +5 pack slots on every run, on top of any pack you wear. Yours forever.",
+      "price": 79,
+      "forSale": true,
+      "icon": 96187372643061,
+      "created": "2026-11-25T05:21:41.668Z",
+      "updated": "2026-12-01T18:56:58.673Z"
+    },
+    {
+      "id": 3736019331,
+      "name": "GIFT: SHOTGUN",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with a pump shotgun and 24 shells. Yours forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 100525323682418,
+      "created": "2026-11-25T05:21:44.584Z",
+      "updated": "2026-12-01T18:56:29.396Z"
+    },
+    {
+      "id": 3736019352,
+      "name": "GIFT: 60 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 60 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 135502473539289,
+      "created": "2026-11-25T05:21:47.427Z",
+      "updated": "2026-11-25T05:21:47.427Z"
+    },
+    {
+      "id": 3736019368,
+      "name": "GIFT: 150 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 150 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 92093203410837,
+      "created": "2026-11-25T05:21:50.28Z",
+      "updated": "2026-11-25T05:21:50.28Z"
+    },
+    {
+      "id": 3736019381,
+      "name": "GIFT: 325 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 325 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 109646348822391,
+      "created": "2026-11-25T05:21:53.24Z",
+      "updated": "2026-11-25T05:21:53.24Z"
+    },
+    {
+      "id": 3736019395,
+      "name": "GIFT: 700 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 700 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 399,
+      "forSale": true,
+      "icon": 99414093640220,
+      "created": "2026-11-25T05:21:56.217Z",
+      "updated": "2026-11-25T05:21:56.217Z"
+    },
+    {
+      "id": 3736019409,
+      "name": "GIFT: 1,800 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 1,800 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 899,
+      "forSale": true,
+      "icon": 110092118669863,
+      "created": "2026-11-25T05:21:59.247Z",
+      "updated": "2026-11-25T05:21:59.247Z"
+    },
+    {
+      "id": 3736239519,
+      "name": "Crew Revive x2",
+      "description": "Stands your 2 downed crew back up where they fell.",
+      "price": 129,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:37.797Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3736239523,
+      "name": "Crew Revive x3",
+      "description": "Stands your 3 downed crew back up where they fell.",
+      "price": 189,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:38.166Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3736239525,
+      "name": "Crew Revive x4",
+      "description": "Stands your whole downed crew back up where they fell.",
+      "price": 249,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:38.538Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3737195061,
+      "name": "25 Stamps",
+      "description": "Tops up your balance with 25 STAMPS to spend in the lobby. Kept forever.",
+      "price": 25,
+      "forSale": true,
+      "icon": 93361260706775,
+      "created": "2026-11-28T07:48:38.899Z",
+      "updated": "2026-11-28T07:48:38.899Z"
+    },
+    {
+      "id": 3737195098,
+      "name": "50 Stamps",
+      "description": "Tops up your balance with 50 STAMPS to spend in the lobby. Kept forever.",
+      "price": 42,
+      "forSale": true,
+      "icon": 82346345125156,
+      "created": "2026-11-28T07:48:47.273Z",
+      "updated": "2026-11-28T07:48:47.273Z"
+    },
+    {
+      "id": 3737195110,
+      "name": "75 Stamps",
+      "description": "Tops up your balance with 75 STAMPS to spend in the lobby. Kept forever.",
+      "price": 57,
+      "forSale": true,
+      "icon": 123608857172291,
+      "created": "2026-11-28T07:48:49.806Z",
+      "updated": "2026-11-28T07:48:49.806Z"
+    },
+    {
+      "id": 3737195127,
+      "name": "100 Stamps",
+      "description": "Tops up your balance with 100 STAMPS to spend in the lobby. Kept forever.",
+      "price": 71,
+      "forSale": true,
+      "icon": 90155452993635,
+      "created": "2026-11-28T07:48:52.668Z",
+      "updated": "2026-11-28T07:48:52.668Z"
+    },
+    {
+      "id": 3737195143,
+      "name": "125 Stamps",
+      "description": "Tops up your balance with 125 STAMPS to spend in the lobby. Kept forever.",
+      "price": 85,
+      "forSale": true,
+      "icon": 119596186312033,
+      "created": "2026-11-28T07:48:55.596Z",
+      "updated": "2026-11-28T07:48:55.596Z"
+    },
+    {
+      "id": 3737195155,
+      "name": "175 Stamps",
+      "description": "Tops up your balance with 175 STAMPS to spend in the lobby. Kept forever.",
+      "price": 113,
+      "forSale": true,
+      "icon": 136379192597742,
+      "created": "2026-11-28T07:48:58.25Z",
+      "updated": "2026-11-28T07:48:58.25Z"
+    },
+    {
+      "id": 3737195184,
+      "name": "200 Stamps",
+      "description": "Tops up your balance with 200 STAMPS to spend in the lobby. Kept forever.",
+      "price": 128,
+      "forSale": true,
+      "icon": 80352391038060,
+      "created": "2026-11-28T07:49:04.612Z",
+      "updated": "2026-11-28T07:49:04.612Z"
+    },
+    {
+      "id": 3737195200,
+      "name": "225 Stamps",
+      "description": "Tops up your balance with 225 STAMPS to spend in the lobby. Kept forever.",
+      "price": 142,
+      "forSale": true,
+      "icon": 108108744484264,
+      "created": "2026-11-28T07:49:07.319Z",
+      "updated": "2026-11-28T07:49:07.319Z"
+    },
+    {
+      "id": 3737195213,
+      "name": "250 Stamps",
+      "description": "Tops up your balance with 250 STAMPS to spend in the lobby. Kept forever.",
+      "price": 156,
+      "forSale": true,
+      "icon": 106099227360099,
+      "created": "2026-11-28T07:49:09.992Z",
+      "updated": "2026-11-28T07:49:09.992Z"
+    },
+    {
+      "id": 3737195238,
+      "name": "275 Stamps",
+      "description": "Tops up your balance with 275 STAMPS to spend in the lobby. Kept forever.",
+      "price": 170,
+      "forSale": true,
+      "icon": 107260114693292,
+      "created": "2026-11-28T07:49:14.502Z",
+      "updated": "2026-11-28T07:49:14.502Z"
+    },
+    {
+      "id": 3737195268,
+      "name": "300 Stamps",
+      "description": "Tops up your balance with 300 STAMPS to spend in the lobby. Kept forever.",
+      "price": 185,
+      "forSale": true,
+      "icon": 124459592096687,
+      "created": "2026-11-28T07:49:22.514Z",
+      "updated": "2026-11-28T07:49:22.514Z"
+    },
+    {
+      "id": 3737195280,
+      "name": "350 Stamps",
+      "description": "Tops up your balance with 350 STAMPS to spend in the lobby. Kept forever.",
+      "price": 212,
+      "forSale": true,
+      "icon": 98502970017179,
+      "created": "2026-11-28T07:49:25.265Z",
+      "updated": "2026-11-28T07:49:25.265Z"
+    },
+    {
+      "id": 3737195318,
+      "name": "375 Stamps",
+      "description": "Tops up your balance with 375 STAMPS to spend in the lobby. Kept forever.",
+      "price": 226,
+      "forSale": true,
+      "icon": 123155406287625,
+      "created": "2026-11-28T07:49:36.822Z",
+      "updated": "2026-11-28T07:49:36.822Z"
+    },
+    {
+      "id": 3737195326,
+      "name": "400 Stamps",
+      "description": "Tops up your balance with 400 STAMPS to spend in the lobby. Kept forever.",
+      "price": 239,
+      "forSale": true,
+      "icon": 94958905481845,
+      "created": "2026-11-28T07:49:39.478Z",
+      "updated": "2026-11-28T07:49:39.478Z"
+    },
+    {
+      "id": 3737195338,
+      "name": "425 Stamps",
+      "description": "Tops up your balance with 425 STAMPS to spend in the lobby. Kept forever.",
+      "price": 252,
+      "forSale": true,
+      "icon": 138270200352672,
+      "created": "2026-11-28T07:49:42.205Z",
+      "updated": "2026-11-28T07:49:42.205Z"
+    },
+    {
+      "id": 3737195365,
+      "name": "450 Stamps",
+      "description": "Tops up your balance with 450 STAMPS to spend in the lobby. Kept forever.",
+      "price": 266,
+      "forSale": true,
+      "icon": 84799303801306,
+      "created": "2026-11-28T07:49:48.838Z",
+      "updated": "2026-11-28T07:49:48.838Z"
+    },
+    {
+      "id": 3737195377,
+      "name": "475 Stamps",
+      "description": "Tops up your balance with 475 STAMPS to spend in the lobby. Kept forever.",
+      "price": 279,
+      "forSale": true,
+      "icon": 126433188290827,
+      "created": "2026-11-28T07:49:51.667Z",
+      "updated": "2026-11-28T07:49:51.667Z"
+    },
+    {
+      "id": 3737195394,
+      "name": "500 Stamps",
+      "description": "Tops up your balance with 500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 292,
+      "forSale": true,
+      "icon": 101618025657239,
+      "created": "2026-11-28T07:49:55.641Z",
+      "updated": "2026-11-28T07:49:55.641Z"
+    },
+    {
+      "id": 3737957177,
+      "name": "Engraved Pistol",
+      "description": "Start every run with the engraved pistol, a red dot sight and 50 rounds. Yours forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 78479687939905,
+      "created": "2026-12-01T05:40:18.055Z",
+      "updated": "2026-12-01T05:40:18.055Z"
+    },
+    {
+      "id": 3737977277,
+      "name": "2x Money Next Run",
+      "description": "You earn double cash for your whole next run.",
+      "price": null,
+      "forSale": false,
+      "icon": 77852215925145,
+      "created": "2026-12-01T08:34:33.934Z",
+      "updated": "2026-12-07T22:01:08.513Z"
+    },
+    {
+      "id": 3737977294,
+      "name": "2x Health Next Run",
+      "description": "Double max health for your whole next run.",
+      "price": null,
+      "forSale": false,
+      "icon": 103121301896486,
+      "created": "2026-12-01T08:34:39.751Z",
+      "updated": "2026-12-07T22:01:30.778Z"
+    },
+    {
+      "id": 3738710502,
+      "name": "Gold AK47",
+      "description": "The Gold AK47 and 100 rifle rounds for this run only. Buy it again on your next run.",
+      "price": 99,
+      "forSale": true,
+      "icon": 124063584917861,
+      "created": "2026-12-02T21:13:19.022Z",
+      "updated": "2026-12-02T21:50:18.339Z"
+    },
+    {
+      "id": 3738710564,
+      "name": "GIFT: GOLD AK47",
+      "description": "A GIFT FOR ANOTHER PLAYER. The Gold AK47 and 100 rifle rounds for one run.",
+      "price": 99,
+      "forSale": true,
+      "icon": 96876184576583,
+      "created": "2026-12-02T21:13:26.89Z",
+      "updated": "2026-12-02T21:50:24.25Z"
+    },
+    {
+      "id": 3739736739,
+      "name": "GIFT: UFO SALVAGE x1",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 1 UFO Salvage crate. Every prize and its odds are shown in the game before you buy.",
+      "price": 39,
+      "forSale": true,
+      "icon": 89402453509974,
+      "created": "2026-12-04T21:04:28.604Z",
+      "updated": "2026-12-04T21:04:28.648Z"
+    },
+    {
+      "id": 3739736757,
+      "name": "GIFT: UFO SALVAGE x3",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 3 UFO Salvage crates. Every prize and its odds are shown in the game before you buy.",
+      "price": 99,
+      "forSale": true,
+      "icon": 114913218053730,
+      "created": "2026-12-04T21:04:31.42Z",
+      "updated": "2026-12-04T21:04:31.467Z"
+    },
+    {
+      "id": 3739736787,
+      "name": "GIFT: UFO SALVAGE x10",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 10 UFO Salvage crates. Every prize and its odds are shown in the game before you buy.",
+      "price": 299,
+      "forSale": true,
+      "icon": 109285822092620,
+      "created": "2026-12-04T21:04:34.567Z",
+      "updated": "2026-12-04T21:04:34.611Z"
+    },
+    {
+      "id": 3740483392,
+      "name": "Limited Blackout Tank",
+      "description": "THE BLACKOUT: THE MISSILE TANK, BLACKED OUT. YOURS FOREVER. ONLY 100 WILL EVER BE SOLD.",
+      "price": 999,
+      "forSale": true,
+      "icon": 74725621236421,
+      "created": "2026-12-06T01:38:11.931Z",
+      "updated": "2026-12-06T01:38:11.976Z"
+    },
+    {
+      "id": 3741014687,
+      "name": "Limited Afterglow Tank",
+      "description": "THE AFTERGLOW: THE MISSILE TANK IN SHIMMERING CANDY CHROME, GOLD TO DEEP BLUE. YOURS FOREVER. ONLY 100 WILL EVER BE SOLD.",
+      "price": 999,
+      "forSale": true,
+      "icon": 98824332846238,
+      "created": "2026-12-07T04:01:41.806Z",
+      "updated": "2026-12-07T04:01:41.853Z"
+    },
+    {
+      "id": 3742157557,
+      "name": "4500 Stamps",
+      "description": "4,500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 1999,
+      "forSale": true,
+      "icon": 116782961779603,
+      "created": "2026-12-09T21:23:44.938Z",
+      "updated": "2026-12-09T21:23:44.983Z"
+    },
+    {
+      "id": 3742157575,
+      "name": "GIFT: 4,500 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 4,500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 1999,
+      "forSale": true,
+      "icon": 82847818720284,
+      "created": "2026-12-09T21:23:47.224Z",
+      "updated": "2026-12-09T21:23:47.269Z"
+    },
+    {
+      "id": 3734416824,
+      "name": "Crew Revive",
+      "description": "Stands the whole crew back up where they fell.",
+      "price": 200,
+      "forSale": true,
+      "icon": 99364755376064,
+      "created": "2026-11-22T02:15:05.747Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514385,
+      "name": "60 Stamps",
+      "description": "60 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 92878141048715,
+      "created": "2026-11-22T07:29:39.955Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514400,
+      "name": "150 Stamps",
+      "description": "150 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 105403133385398,
+      "created": "2026-11-22T07:29:43.091Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514415,
+      "name": "325 Stamps",
+      "description": "325 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 132438201420658,
+      "created": "2026-11-22T07:29:46.226Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514430,
+      "name": "700 Stamps",
+      "description": "700 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 399,
+      "forSale": true,
+      "icon": 135826521497325,
+      "created": "2026-11-22T07:29:49.348Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514449,
+      "name": "1800 Stamps",
+      "description": "1,800 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 899,
+      "forSale": true,
+      "icon": 138888293396397,
+      "created": "2026-11-22T07:29:52.389Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3736019256,
+      "name": "GIFT: SUPPLY PASS",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with +$200, a first aid kit, a gas can and pistol ammo. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 124765495140068,
+      "created": "2026-11-25T05:21:29.607Z",
+      "updated": "2026-12-07T22:00:39.353Z"
+    },
+    {
+      "id": 3736019269,
+      "name": "GIFT: PRO PACK",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with +$500, a pump shotgun, 2 first aid kits, 2 gas cans and shells. Yours forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 137348087827586,
+      "created": "2026-11-25T05:21:32.637Z",
+      "updated": "2026-12-01T05:31:50.51Z"
+    },
+    {
+      "id": 3736019283,
+      "name": "GIFT: 2X MONEY",
+      "description": "A GIFT FOR ANOTHER PLAYER. You earn 2x cash on every run. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 87282371103296,
+      "created": "2026-11-25T05:21:35.664Z",
+      "updated": "2026-12-07T21:59:47.157Z"
+    },
+    {
+      "id": 3736019295,
+      "name": "GIFT: 2X HEALTH",
+      "description": "A GIFT FOR ANOTHER PLAYER. Double max health on every run. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 120939967404878,
+      "created": "2026-11-25T05:21:38.693Z",
+      "updated": "2026-12-07T22:00:14.795Z"
+    },
+    {
+      "id": 3736019312,
+      "name": "GIFT: BIG BACKPACK",
+      "description": "A GIFT FOR ANOTHER PLAYER. +5 pack slots on every run, on top of any pack you wear. Yours forever.",
+      "price": 79,
+      "forSale": true,
+      "icon": 96187372643061,
+      "created": "2026-11-25T05:21:41.668Z",
+      "updated": "2026-12-01T18:56:58.673Z"
+    },
+    {
+      "id": 3736019331,
+      "name": "GIFT: SHOTGUN",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with a pump shotgun and 24 shells. Yours forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 100525323682418,
+      "created": "2026-11-25T05:21:44.584Z",
+      "updated": "2026-12-01T18:56:29.396Z"
+    },
+    {
+      "id": 3736019352,
+      "name": "GIFT: 60 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 60 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 135502473539289,
+      "created": "2026-11-25T05:21:47.427Z",
+      "updated": "2026-11-25T05:21:47.427Z"
+    },
+    {
+      "id": 3736019368,
+      "name": "GIFT: 150 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 150 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 92093203410837,
+      "created": "2026-11-25T05:21:50.28Z",
+      "updated": "2026-11-25T05:21:50.28Z"
+    },
+    {
+      "id": 3736019381,
+      "name": "GIFT: 325 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 325 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 109646348822391,
+      "created": "2026-11-25T05:21:53.24Z",
+      "updated": "2026-11-25T05:21:53.24Z"
+    },
+    {
+      "id": 3736019395,
+      "name": "GIFT: 700 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 700 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 399,
+      "forSale": true,
+      "icon": 99414093640220,
+      "created": "2026-11-25T05:21:56.217Z",
+      "updated": "2026-11-25T05:21:56.217Z"
+    },
+    {
+      "id": 3736019409,
+      "name": "GIFT: 1,800 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 1,800 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 899,
+      "forSale": true,
+      "icon": 110092118669863,
+      "created": "2026-11-25T05:21:59.247Z",
+      "updated": "2026-11-25T05:21:59.247Z"
+    },
+    {
+      "id": 3736239519,
+      "name": "Crew Revive x2",
+      "description": "Stands your 2 downed crew back up where they fell.",
+      "price": 129,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:37.797Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3736239523,
+      "name": "Crew Revive x3",
+      "description": "Stands your 3 downed crew back up where they fell.",
+      "price": 189,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:38.166Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3736239525,
+      "name": "Crew Revive x4",
+      "description": "Stands your whole downed crew back up where they fell.",
+      "price": 249,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:38.538Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3737195061,
+      "name": "25 Stamps",
+      "description": "Tops up your balance with 25 STAMPS to spend in the lobby. Kept forever.",
+      "price": 25,
+      "forSale": true,
+      "icon": 93361260706775,
+      "created": "2026-11-28T07:48:38.899Z",
+      "updated": "2026-11-28T07:48:38.899Z"
+    },
+    {
+      "id": 3737195098,
+      "name": "50 Stamps",
+      "description": "Tops up your balance with 50 STAMPS to spend in the lobby. Kept forever.",
+      "price": 42,
+      "forSale": true,
+      "icon": 82346345125156,
+      "created": "2026-11-28T07:48:47.273Z",
+      "updated": "2026-11-28T07:48:47.273Z"
+    },
+    {
+      "id": 3737195110,
+      "name": "75 Stamps",
+      "description": "Tops up your balance with 75 STAMPS to spend in the lobby. Kept forever.",
+      "price": 57,
+      "forSale": true,
+      "icon": 123608857172291,
+      "created": "2026-11-28T07:48:49.806Z",
+      "updated": "2026-11-28T07:48:49.806Z"
+    },
+    {
+      "id": 3737195127,
+      "name": "100 Stamps",
+      "description": "Tops up your balance with 100 STAMPS to spend in the lobby. Kept forever.",
+      "price": 71,
+      "forSale": true,
+      "icon": 90155452993635,
+      "created": "2026-11-28T07:48:52.668Z",
+      "updated": "2026-11-28T07:48:52.668Z"
+    },
+    {
+      "id": 3737195143,
+      "name": "125 Stamps",
+      "description": "Tops up your balance with 125 STAMPS to spend in the lobby. Kept forever.",
+      "price": 85,
+      "forSale": true,
+      "icon": 119596186312033,
+      "created": "2026-11-28T07:48:55.596Z",
+      "updated": "2026-11-28T07:48:55.596Z"
+    },
+    {
+      "id": 3737195155,
+      "name": "175 Stamps",
+      "description": "Tops up your balance with 175 STAMPS to spend in the lobby. Kept forever.",
+      "price": 113,
+      "forSale": true,
+      "icon": 136379192597742,
+      "created": "2026-11-28T07:48:58.25Z",
+      "updated": "2026-11-28T07:48:58.25Z"
+    },
+    {
+      "id": 3737195184,
+      "name": "200 Stamps",
+      "description": "Tops up your balance with 200 STAMPS to spend in the lobby. Kept forever.",
+      "price": 128,
+      "forSale": true,
+      "icon": 80352391038060,
+      "created": "2026-11-28T07:49:04.612Z",
+      "updated": "2026-11-28T07:49:04.612Z"
+    },
+    {
+      "id": 3737195200,
+      "name": "225 Stamps",
+      "description": "Tops up your balance with 225 STAMPS to spend in the lobby. Kept forever.",
+      "price": 142,
+      "forSale": true,
+      "icon": 108108744484264,
+      "created": "2026-11-28T07:49:07.319Z",
+      "updated": "2026-11-28T07:49:07.319Z"
+    },
+    {
+      "id": 3737195213,
+      "name": "250 Stamps",
+      "description": "Tops up your balance with 250 STAMPS to spend in the lobby. Kept forever.",
+      "price": 156,
+      "forSale": true,
+      "icon": 106099227360099,
+      "created": "2026-11-28T07:49:09.992Z",
+      "updated": "2026-11-28T07:49:09.992Z"
+    },
+    {
+      "id": 3737195238,
+      "name": "275 Stamps",
+      "description": "Tops up your balance with 275 STAMPS to spend in the lobby. Kept forever.",
+      "price": 170,
+      "forSale": true,
+      "icon": 107260114693292,
+      "created": "2026-11-28T07:49:14.502Z",
+      "updated": "2026-11-28T07:49:14.502Z"
+    },
+    {
+      "id": 3737195268,
+      "name": "300 Stamps",
+      "description": "Tops up your balance with 300 STAMPS to spend in the lobby. Kept forever.",
+      "price": 185,
+      "forSale": true,
+      "icon": 124459592096687,
+      "created": "2026-11-28T07:49:22.514Z",
+      "updated": "2026-11-28T07:49:22.514Z"
+    },
+    {
+      "id": 3737195280,
+      "name": "350 Stamps",
+      "description": "Tops up your balance with 350 STAMPS to spend in the lobby. Kept forever.",
+      "price": 212,
+      "forSale": true,
+      "icon": 98502970017179,
+      "created": "2026-11-28T07:49:25.265Z",
+      "updated": "2026-11-28T07:49:25.265Z"
+    },
+    {
+      "id": 3737195318,
+      "name": "375 Stamps",
+      "description": "Tops up your balance with 375 STAMPS to spend in the lobby. Kept forever.",
+      "price": 226,
+      "forSale": true,
+      "icon": 123155406287625,
+      "created": "2026-11-28T07:49:36.822Z",
+      "updated": "2026-11-28T07:49:36.822Z"
+    },
+    {
+      "id": 3737195326,
+      "name": "400 Stamps",
+      "description": "Tops up your balance with 400 STAMPS to spend in the lobby. Kept forever.",
+      "price": 239,
+      "forSale": true,
+      "icon": 94958905481845,
+      "created": "2026-11-28T07:49:39.478Z",
+      "updated": "2026-11-28T07:49:39.478Z"
+    },
+    {
+      "id": 3737195338,
+      "name": "425 Stamps",
+      "description": "Tops up your balance with 425 STAMPS to spend in the lobby. Kept forever.",
+      "price": 252,
+      "forSale": true,
+      "icon": 138270200352672,
+      "created": "2026-11-28T07:49:42.205Z",
+      "updated": "2026-11-28T07:49:42.205Z"
+    },
+    {
+      "id": 3737195365,
+      "name": "450 Stamps",
+      "description": "Tops up your balance with 450 STAMPS to spend in the lobby. Kept forever.",
+      "price": 266,
+      "forSale": true,
+      "icon": 84799303801306,
+      "created": "2026-11-28T07:49:48.838Z",
+      "updated": "2026-11-28T07:49:48.838Z"
+    },
+    {
+      "id": 3737195377,
+      "name": "475 Stamps",
+      "description": "Tops up your balance with 475 STAMPS to spend in the lobby. Kept forever.",
+      "price": 279,
+      "forSale": true,
+      "icon": 126433188290827,
+      "created": "2026-11-28T07:49:51.667Z",
+      "updated": "2026-11-28T07:49:51.667Z"
+    },
+    {
+      "id": 3737195394,
+      "name": "500 Stamps",
+      "description": "Tops up your balance with 500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 292,
+      "forSale": true,
+      "icon": 101618025657239,
+      "created": "2026-11-28T07:49:55.641Z",
+      "updated": "2026-11-28T07:49:55.641Z"
+    },
+    {
+      "id": 3737957177,
+      "name": "Engraved Pistol",
+      "description": "Start every run with the engraved pistol, a red dot sight and 50 rounds. Yours forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 78479687939905,
+      "created": "2026-12-01T05:40:18.055Z",
+      "updated": "2026-12-01T05:40:18.055Z"
+    },
+    {
+      "id": 3737977277,
+      "name": "2x Money Next Run",
+      "description": "You earn double cash for your whole next run.",
+      "price": null,
+      "forSale": false,
+      "icon": 77852215925145,
+      "created": "2026-12-01T08:34:33.934Z",
+      "updated": "2026-12-07T22:01:08.513Z"
+    },
+    {
+      "id": 3737977294,
+      "name": "2x Health Next Run",
+      "description": "Double max health for your whole next run.",
+      "price": null,
+      "forSale": false,
+      "icon": 103121301896486,
+      "created": "2026-12-01T08:34:39.751Z",
+      "updated": "2026-12-07T22:01:30.778Z"
+    },
+    {
+      "id": 3738710502,
+      "name": "Gold AK47",
+      "description": "The Gold AK47 and 100 rifle rounds for this run only. Buy it again on your next run.",
+      "price": 99,
+      "forSale": true,
+      "icon": 124063584917861,
+      "created": "2026-12-02T21:13:19.022Z",
+      "updated": "2026-12-02T21:50:18.339Z"
+    },
+    {
+      "id": 3738710564,
+      "name": "GIFT: GOLD AK47",
+      "description": "A GIFT FOR ANOTHER PLAYER. The Gold AK47 and 100 rifle rounds for one run.",
+      "price": 99,
+      "forSale": true,
+      "icon": 96876184576583,
+      "created": "2026-12-02T21:13:26.89Z",
+      "updated": "2026-12-02T21:50:24.25Z"
+    },
+    {
+      "id": 3739736739,
+      "name": "GIFT: UFO SALVAGE x1",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 1 UFO Salvage crate. Every prize and its odds are shown in the game before you buy.",
+      "price": 39,
+      "forSale": true,
+      "icon": 89402453509974,
+      "created": "2026-12-04T21:04:28.604Z",
+      "updated": "2026-12-04T21:04:28.648Z"
+    },
+    {
+      "id": 3739736757,
+      "name": "GIFT: UFO SALVAGE x3",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 3 UFO Salvage crates. Every prize and its odds are shown in the game before you buy.",
+      "price": 99,
+      "forSale": true,
+      "icon": 114913218053730,
+      "created": "2026-12-04T21:04:31.42Z",
+      "updated": "2026-12-04T21:04:31.467Z"
+    },
+    {
+      "id": 3739736787,
+      "name": "GIFT: UFO SALVAGE x10",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 10 UFO Salvage crates. Every prize and its odds are shown in the game before you buy.",
+      "price": 299,
+      "forSale": true,
+      "icon": 109285822092620,
+      "created": "2026-12-04T21:04:34.567Z",
+      "updated": "2026-12-04T21:04:34.611Z"
+    },
+    {
+      "id": 3740483392,
+      "name": "Limited Blackout Tank",
+      "description": "THE BLACKOUT: THE MISSILE TANK, BLACKED OUT. YOURS FOREVER. ONLY 100 WILL EVER BE SOLD.",
+      "price": 999,
+      "forSale": true,
+      "icon": 74725621236421,
+      "created": "2026-12-06T01:38:11.931Z",
+      "updated": "2026-12-06T01:38:11.976Z"
+    },
+    {
+      "id": 3741014687,
+      "name": "Limited Afterglow Tank",
+      "description": "THE AFTERGLOW: THE MISSILE TANK IN SHIMMERING CANDY CHROME, GOLD TO DEEP BLUE. YOURS FOREVER. ONLY 100 WILL EVER BE SOLD.",
+      "price": 999,
+      "forSale": true,
+      "icon": 98824332846238,
+      "created": "2026-12-07T04:01:41.806Z",
+      "updated": "2026-12-07T04:01:41.853Z"
+    },
+    {
+      "id": 3742157557,
+      "name": "4500 Stamps",
+      "description": "4,500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 1999,
+      "forSale": true,
+      "icon": 116782961779603,
+      "created": "2026-12-09T21:23:44.938Z",
+      "updated": "2026-12-09T21:23:44.983Z"
+    },
+    {
+      "id": 3742157575,
+      "name": "GIFT: 4,500 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 4,500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 1999,
+      "forSale": true,
+      "icon": 82847818720284,
+      "created": "2026-12-09T21:23:47.224Z",
+      "updated": "2026-12-09T21:23:47.269Z"
+    },
+    {
+      "id": 3734416824,
+      "name": "Crew Revive",
+      "description": "Stands the whole crew back up where they fell.",
+      "price": 200,
+      "forSale": true,
+      "icon": 99364755376064,
+      "created": "2026-11-22T02:15:05.747Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514385,
+      "name": "60 Stamps",
+      "description": "60 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 92878141048715,
+      "created": "2026-11-22T07:29:39.955Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514400,
+      "name": "150 Stamps",
+      "description": "150 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 105403133385398,
+      "created": "2026-11-22T07:29:43.091Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514415,
+      "name": "325 Stamps",
+      "description": "325 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 132438201420658,
+      "created": "2026-11-22T07:29:46.226Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514430,
+      "name": "700 Stamps",
+      "description": "700 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 399,
+      "forSale": true,
+      "icon": 135826521497325,
+      "created": "2026-11-22T07:29:49.348Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514449,
+      "name": "1800 Stamps",
+      "description": "1,800 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 899,
+      "forSale": true,
+      "icon": 138888293396397,
+      "created": "2026-11-22T07:29:52.389Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3736019256,
+      "name": "GIFT: SUPPLY PASS",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with +$200, a first aid kit, a gas can and pistol ammo. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 124765495140068,
+      "created": "2026-11-25T05:21:29.607Z",
+      "updated": "2026-12-07T22:00:39.353Z"
+    },
+    {
+      "id": 3736019269,
+      "name": "GIFT: PRO PACK",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with +$500, a pump shotgun, 2 first aid kits, 2 gas cans and shells. Yours forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 137348087827586,
+      "created": "2026-11-25T05:21:32.637Z",
+      "updated": "2026-12-01T05:31:50.51Z"
+    },
+    {
+      "id": 3736019283,
+      "name": "GIFT: 2X MONEY",
+      "description": "A GIFT FOR ANOTHER PLAYER. You earn 2x cash on every run. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 87282371103296,
+      "created": "2026-11-25T05:21:35.664Z",
+      "updated": "2026-12-07T21:59:47.157Z"
+    },
+    {
+      "id": 3736019295,
+      "name": "GIFT: 2X HEALTH",
+      "description": "A GIFT FOR ANOTHER PLAYER. Double max health on every run. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 120939967404878,
+      "created": "2026-11-25T05:21:38.693Z",
+      "updated": "2026-12-07T22:00:14.795Z"
+    },
+    {
+      "id": 3736019312,
+      "name": "GIFT: BIG BACKPACK",
+      "description": "A GIFT FOR ANOTHER PLAYER. +5 pack slots on every run, on top of any pack you wear. Yours forever.",
+      "price": 79,
+      "forSale": true,
+      "icon": 96187372643061,
+      "created": "2026-11-25T05:21:41.668Z",
+      "updated": "2026-12-01T18:56:58.673Z"
+    },
+    {
+      "id": 3736019331,
+      "name": "GIFT: SHOTGUN",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with a pump shotgun and 24 shells. Yours forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 100525323682418,
+      "created": "2026-11-25T05:21:44.584Z",
+      "updated": "2026-12-01T18:56:29.396Z"
+    },
+    {
+      "id": 3736019352,
+      "name": "GIFT: 60 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 60 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 135502473539289,
+      "created": "2026-11-25T05:21:47.427Z",
+      "updated": "2026-11-25T05:21:47.427Z"
+    },
+    {
+      "id": 3736019368,
+      "name": "GIFT: 150 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 150 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 92093203410837,
+      "created": "2026-11-25T05:21:50.28Z",
+      "updated": "2026-11-25T05:21:50.28Z"
+    },
+    {
+      "id": 3736019381,
+      "name": "GIFT: 325 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 325 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 109646348822391,
+      "created": "2026-11-25T05:21:53.24Z",
+      "updated": "2026-11-25T05:21:53.24Z"
+    },
+    {
+      "id": 3736019395,
+      "name": "GIFT: 700 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 700 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 399,
+      "forSale": true,
+      "icon": 99414093640220,
+      "created": "2026-11-25T05:21:56.217Z",
+      "updated": "2026-11-25T05:21:56.217Z"
+    },
+    {
+      "id": 3736019409,
+      "name": "GIFT: 1,800 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 1,800 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 899,
+      "forSale": true,
+      "icon": 110092118669863,
+      "created": "2026-11-25T05:21:59.247Z",
+      "updated": "2026-11-25T05:21:59.247Z"
+    },
+    {
+      "id": 3736239519,
+      "name": "Crew Revive x2",
+      "description": "Stands your 2 downed crew back up where they fell.",
+      "price": 129,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:37.797Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3736239523,
+      "name": "Crew Revive x3",
+      "description": "Stands your 3 downed crew back up where they fell.",
+      "price": 189,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:38.166Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3736239525,
+      "name": "Crew Revive x4",
+      "description": "Stands your whole downed crew back up where they fell.",
+      "price": 249,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:38.538Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3737195061,
+      "name": "25 Stamps",
+      "description": "Tops up your balance with 25 STAMPS to spend in the lobby. Kept forever.",
+      "price": 25,
+      "forSale": true,
+      "icon": 93361260706775,
+      "created": "2026-11-28T07:48:38.899Z",
+      "updated": "2026-11-28T07:48:38.899Z"
+    },
+    {
+      "id": 3737195098,
+      "name": "50 Stamps",
+      "description": "Tops up your balance with 50 STAMPS to spend in the lobby. Kept forever.",
+      "price": 42,
+      "forSale": true,
+      "icon": 82346345125156,
+      "created": "2026-11-28T07:48:47.273Z",
+      "updated": "2026-11-28T07:48:47.273Z"
+    },
+    {
+      "id": 3737195110,
+      "name": "75 Stamps",
+      "description": "Tops up your balance with 75 STAMPS to spend in the lobby. Kept forever.",
+      "price": 57,
+      "forSale": true,
+      "icon": 123608857172291,
+      "created": "2026-11-28T07:48:49.806Z",
+      "updated": "2026-11-28T07:48:49.806Z"
+    },
+    {
+      "id": 3737195127,
+      "name": "100 Stamps",
+      "description": "Tops up your balance with 100 STAMPS to spend in the lobby. Kept forever.",
+      "price": 71,
+      "forSale": true,
+      "icon": 90155452993635,
+      "created": "2026-11-28T07:48:52.668Z",
+      "updated": "2026-11-28T07:48:52.668Z"
+    },
+    {
+      "id": 3737195143,
+      "name": "125 Stamps",
+      "description": "Tops up your balance with 125 STAMPS to spend in the lobby. Kept forever.",
+      "price": 85,
+      "forSale": true,
+      "icon": 119596186312033,
+      "created": "2026-11-28T07:48:55.596Z",
+      "updated": "2026-11-28T07:48:55.596Z"
+    },
+    {
+      "id": 3737195155,
+      "name": "175 Stamps",
+      "description": "Tops up your balance with 175 STAMPS to spend in the lobby. Kept forever.",
+      "price": 113,
+      "forSale": true,
+      "icon": 136379192597742,
+      "created": "2026-11-28T07:48:58.25Z",
+      "updated": "2026-11-28T07:48:58.25Z"
+    },
+    {
+      "id": 3737195184,
+      "name": "200 Stamps",
+      "description": "Tops up your balance with 200 STAMPS to spend in the lobby. Kept forever.",
+      "price": 128,
+      "forSale": true,
+      "icon": 80352391038060,
+      "created": "2026-11-28T07:49:04.612Z",
+      "updated": "2026-11-28T07:49:04.612Z"
+    },
+    {
+      "id": 3737195200,
+      "name": "225 Stamps",
+      "description": "Tops up your balance with 225 STAMPS to spend in the lobby. Kept forever.",
+      "price": 142,
+      "forSale": true,
+      "icon": 108108744484264,
+      "created": "2026-11-28T07:49:07.319Z",
+      "updated": "2026-11-28T07:49:07.319Z"
+    },
+    {
+      "id": 3737195213,
+      "name": "250 Stamps",
+      "description": "Tops up your balance with 250 STAMPS to spend in the lobby. Kept forever.",
+      "price": 156,
+      "forSale": true,
+      "icon": 106099227360099,
+      "created": "2026-11-28T07:49:09.992Z",
+      "updated": "2026-11-28T07:49:09.992Z"
+    },
+    {
+      "id": 3737195238,
+      "name": "275 Stamps",
+      "description": "Tops up your balance with 275 STAMPS to spend in the lobby. Kept forever.",
+      "price": 170,
+      "forSale": true,
+      "icon": 107260114693292,
+      "created": "2026-11-28T07:49:14.502Z",
+      "updated": "2026-11-28T07:49:14.502Z"
+    },
+    {
+      "id": 3737195268,
+      "name": "300 Stamps",
+      "description": "Tops up your balance with 300 STAMPS to spend in the lobby. Kept forever.",
+      "price": 185,
+      "forSale": true,
+      "icon": 124459592096687,
+      "created": "2026-11-28T07:49:22.514Z",
+      "updated": "2026-11-28T07:49:22.514Z"
+    },
+    {
+      "id": 3737195280,
+      "name": "350 Stamps",
+      "description": "Tops up your balance with 350 STAMPS to spend in the lobby. Kept forever.",
+      "price": 212,
+      "forSale": true,
+      "icon": 98502970017179,
+      "created": "2026-11-28T07:49:25.265Z",
+      "updated": "2026-11-28T07:49:25.265Z"
+    },
+    {
+      "id": 3737195318,
+      "name": "375 Stamps",
+      "description": "Tops up your balance with 375 STAMPS to spend in the lobby. Kept forever.",
+      "price": 226,
+      "forSale": true,
+      "icon": 123155406287625,
+      "created": "2026-11-28T07:49:36.822Z",
+      "updated": "2026-11-28T07:49:36.822Z"
+    },
+    {
+      "id": 3737195326,
+      "name": "400 Stamps",
+      "description": "Tops up your balance with 400 STAMPS to spend in the lobby. Kept forever.",
+      "price": 239,
+      "forSale": true,
+      "icon": 94958905481845,
+      "created": "2026-11-28T07:49:39.478Z",
+      "updated": "2026-11-28T07:49:39.478Z"
+    },
+    {
+      "id": 3737195338,
+      "name": "425 Stamps",
+      "description": "Tops up your balance with 425 STAMPS to spend in the lobby. Kept forever.",
+      "price": 252,
+      "forSale": true,
+      "icon": 138270200352672,
+      "created": "2026-11-28T07:49:42.205Z",
+      "updated": "2026-11-28T07:49:42.205Z"
+    },
+    {
+      "id": 3737195365,
+      "name": "450 Stamps",
+      "description": "Tops up your balance with 450 STAMPS to spend in the lobby. Kept forever.",
+      "price": 266,
+      "forSale": true,
+      "icon": 84799303801306,
+      "created": "2026-11-28T07:49:48.838Z",
+      "updated": "2026-11-28T07:49:48.838Z"
+    },
+    {
+      "id": 3737195377,
+      "name": "475 Stamps",
+      "description": "Tops up your balance with 475 STAMPS to spend in the lobby. Kept forever.",
+      "price": 279,
+      "forSale": true,
+      "icon": 126433188290827,
+      "created": "2026-11-28T07:49:51.667Z",
+      "updated": "2026-11-28T07:49:51.667Z"
+    },
+    {
+      "id": 3737195394,
+      "name": "500 Stamps",
+      "description": "Tops up your balance with 500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 292,
+      "forSale": true,
+      "icon": 101618025657239,
+      "created": "2026-11-28T07:49:55.641Z",
+      "updated": "2026-11-28T07:49:55.641Z"
+    },
+    {
+      "id": 3737957177,
+      "name": "Engraved Pistol",
+      "description": "Start every run with the engraved pistol, a red dot sight and 50 rounds. Yours forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 78479687939905,
+      "created": "2026-12-01T05:40:18.055Z",
+      "updated": "2026-12-01T05:40:18.055Z"
+    },
+    {
+      "id": 3737977277,
+      "name": "2x Money Next Run",
+      "description": "You earn double cash for your whole next run.",
+      "price": null,
+      "forSale": false,
+      "icon": 77852215925145,
+      "created": "2026-12-01T08:34:33.934Z",
+      "updated": "2026-12-07T22:01:08.513Z"
+    },
+    {
+      "id": 3737977294,
+      "name": "2x Health Next Run",
+      "description": "Double max health for your whole next run.",
+      "price": null,
+      "forSale": false,
+      "icon": 103121301896486,
+      "created": "2026-12-01T08:34:39.751Z",
+      "updated": "2026-12-07T22:01:30.778Z"
+    },
+    {
+      "id": 3738710502,
+      "name": "Gold AK47",
+      "description": "The Gold AK47 and 100 rifle rounds for this run only. Buy it again on your next run.",
+      "price": 99,
+      "forSale": true,
+      "icon": 124063584917861,
+      "created": "2026-12-02T21:13:19.022Z",
+      "updated": "2026-12-02T21:50:18.339Z"
+    },
+    {
+      "id": 3738710564,
+      "name": "GIFT: GOLD AK47",
+      "description": "A GIFT FOR ANOTHER PLAYER. The Gold AK47 and 100 rifle rounds for one run.",
+      "price": 99,
+      "forSale": true,
+      "icon": 96876184576583,
+      "created": "2026-12-02T21:13:26.89Z",
+      "updated": "2026-12-02T21:50:24.25Z"
+    },
+    {
+      "id": 3739736739,
+      "name": "GIFT: UFO SALVAGE x1",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 1 UFO Salvage crate. Every prize and its odds are shown in the game before you buy.",
+      "price": 39,
+      "forSale": true,
+      "icon": 89402453509974,
+      "created": "2026-12-04T21:04:28.604Z",
+      "updated": "2026-12-04T21:04:28.648Z"
+    },
+    {
+      "id": 3739736757,
+      "name": "GIFT: UFO SALVAGE x3",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 3 UFO Salvage crates. Every prize and its odds are shown in the game before you buy.",
+      "price": 99,
+      "forSale": true,
+      "icon": 114913218053730,
+      "created": "2026-12-04T21:04:31.42Z",
+      "updated": "2026-12-04T21:04:31.467Z"
+    },
+    {
+      "id": 3739736787,
+      "name": "GIFT: UFO SALVAGE x10",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 10 UFO Salvage crates. Every prize and its odds are shown in the game before you buy.",
+      "price": 299,
+      "forSale": true,
+      "icon": 109285822092620,
+      "created": "2026-12-04T21:04:34.567Z",
+      "updated": "2026-12-04T21:04:34.611Z"
+    },
+    {
+      "id": 3740483392,
+      "name": "Limited Blackout Tank",
+      "description": "THE BLACKOUT: THE MISSILE TANK, BLACKED OUT. YOURS FOREVER. ONLY 100 WILL EVER BE SOLD.",
+      "price": 999,
+      "forSale": true,
+      "icon": 74725621236421,
+      "created": "2026-12-06T01:38:11.931Z",
+      "updated": "2026-12-06T01:38:11.976Z"
+    },
+    {
+      "id": 3741014687,
+      "name": "Limited Afterglow Tank",
+      "description": "THE AFTERGLOW: THE MISSILE TANK IN SHIMMERING CANDY CHROME, GOLD TO DEEP BLUE. YOURS FOREVER. ONLY 100 WILL EVER BE SOLD.",
+      "price": 999,
+      "forSale": true,
+      "icon": 98824332846238,
+      "created": "2026-12-07T04:01:41.806Z",
+      "updated": "2026-12-07T04:01:41.853Z"
+    },
+    {
+      "id": 3742157557,
+      "name": "4500 Stamps",
+      "description": "4,500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 1999,
+      "forSale": true,
+      "icon": 116782961779603,
+      "created": "2026-12-09T21:23:44.938Z",
+      "updated": "2026-12-09T21:23:44.983Z"
+    },
+    {
+      "id": 3742157575,
+      "name": "GIFT: 4,500 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 4,500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 1999,
+      "forSale": true,
+      "icon": 82847818720284,
+      "created": "2026-12-09T21:23:47.224Z",
+      "updated": "2026-12-09T21:23:47.269Z"
+    },
+    {
+      "id": 3734416824,
+      "name": "Crew Revive",
+      "description": "Stands the whole crew back up where they fell.",
+      "price": 200,
+      "forSale": true,
+      "icon": 99364755376064,
+      "created": "2026-11-22T02:15:05.747Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514385,
+      "name": "60 Stamps",
+      "description": "60 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 92878141048715,
+      "created": "2026-11-22T07:29:39.955Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514400,
+      "name": "150 Stamps",
+      "description": "150 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 105403133385398,
+      "created": "2026-11-22T07:29:43.091Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514415,
+      "name": "325 Stamps",
+      "description": "325 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 132438201420658,
+      "created": "2026-11-22T07:29:46.226Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514430,
+      "name": "700 Stamps",
+      "description": "700 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 399,
+      "forSale": true,
+      "icon": 135826521497325,
+      "created": "2026-11-22T07:29:49.348Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514449,
+      "name": "1800 Stamps",
+      "description": "1,800 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 899,
+      "forSale": true,
+      "icon": 138888293396397,
+      "created": "2026-11-22T07:29:52.389Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3736019256,
+      "name": "GIFT: SUPPLY PASS",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with +$200, a first aid kit, a gas can and pistol ammo. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 124765495140068,
+      "created": "2026-11-25T05:21:29.607Z",
+      "updated": "2026-12-07T22:00:39.353Z"
+    },
+    {
+      "id": 3736019269,
+      "name": "GIFT: PRO PACK",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with +$500, a pump shotgun, 2 first aid kits, 2 gas cans and shells. Yours forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 137348087827586,
+      "created": "2026-11-25T05:21:32.637Z",
+      "updated": "2026-12-01T05:31:50.51Z"
+    },
+    {
+      "id": 3736019283,
+      "name": "GIFT: 2X MONEY",
+      "description": "A GIFT FOR ANOTHER PLAYER. You earn 2x cash on every run. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 87282371103296,
+      "created": "2026-11-25T05:21:35.664Z",
+      "updated": "2026-12-07T21:59:47.157Z"
+    },
+    {
+      "id": 3736019295,
+      "name": "GIFT: 2X HEALTH",
+      "description": "A GIFT FOR ANOTHER PLAYER. Double max health on every run. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 120939967404878,
+      "created": "2026-11-25T05:21:38.693Z",
+      "updated": "2026-12-07T22:00:14.795Z"
+    },
+    {
+      "id": 3736019312,
+      "name": "GIFT: BIG BACKPACK",
+      "description": "A GIFT FOR ANOTHER PLAYER. +5 pack slots on every run, on top of any pack you wear. Yours forever.",
+      "price": 79,
+      "forSale": true,
+      "icon": 96187372643061,
+      "created": "2026-11-25T05:21:41.668Z",
+      "updated": "2026-12-01T18:56:58.673Z"
+    },
+    {
+      "id": 3736019331,
+      "name": "GIFT: SHOTGUN",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with a pump shotgun and 24 shells. Yours forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 100525323682418,
+      "created": "2026-11-25T05:21:44.584Z",
+      "updated": "2026-12-01T18:56:29.396Z"
+    },
+    {
+      "id": 3736019352,
+      "name": "GIFT: 60 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 60 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 135502473539289,
+      "created": "2026-11-25T05:21:47.427Z",
+      "updated": "2026-11-25T05:21:47.427Z"
+    },
+    {
+      "id": 3736019368,
+      "name": "GIFT: 150 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 150 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 92093203410837,
+      "created": "2026-11-25T05:21:50.28Z",
+      "updated": "2026-11-25T05:21:50.28Z"
+    },
+    {
+      "id": 3736019381,
+      "name": "GIFT: 325 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 325 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 109646348822391,
+      "created": "2026-11-25T05:21:53.24Z",
+      "updated": "2026-11-25T05:21:53.24Z"
+    },
+    {
+      "id": 3736019395,
+      "name": "GIFT: 700 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 700 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 399,
+      "forSale": true,
+      "icon": 99414093640220,
+      "created": "2026-11-25T05:21:56.217Z",
+      "updated": "2026-11-25T05:21:56.217Z"
+    },
+    {
+      "id": 3736019409,
+      "name": "GIFT: 1,800 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 1,800 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 899,
+      "forSale": true,
+      "icon": 110092118669863,
+      "created": "2026-11-25T05:21:59.247Z",
+      "updated": "2026-11-25T05:21:59.247Z"
+    },
+    {
+      "id": 3736239519,
+      "name": "Crew Revive x2",
+      "description": "Stands your 2 downed crew back up where they fell.",
+      "price": 129,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:37.797Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3736239523,
+      "name": "Crew Revive x3",
+      "description": "Stands your 3 downed crew back up where they fell.",
+      "price": 189,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:38.166Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3736239525,
+      "name": "Crew Revive x4",
+      "description": "Stands your whole downed crew back up where they fell.",
+      "price": 249,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:38.538Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3737195061,
+      "name": "25 Stamps",
+      "description": "Tops up your balance with 25 STAMPS to spend in the lobby. Kept forever.",
+      "price": 25,
+      "forSale": true,
+      "icon": 93361260706775,
+      "created": "2026-11-28T07:48:38.899Z",
+      "updated": "2026-11-28T07:48:38.899Z"
+    },
+    {
+      "id": 3737195098,
+      "name": "50 Stamps",
+      "description": "Tops up your balance with 50 STAMPS to spend in the lobby. Kept forever.",
+      "price": 42,
+      "forSale": true,
+      "icon": 82346345125156,
+      "created": "2026-11-28T07:48:47.273Z",
+      "updated": "2026-11-28T07:48:47.273Z"
+    },
+    {
+      "id": 3737195110,
+      "name": "75 Stamps",
+      "description": "Tops up your balance with 75 STAMPS to spend in the lobby. Kept forever.",
+      "price": 57,
+      "forSale": true,
+      "icon": 123608857172291,
+      "created": "2026-11-28T07:48:49.806Z",
+      "updated": "2026-11-28T07:48:49.806Z"
+    },
+    {
+      "id": 3737195127,
+      "name": "100 Stamps",
+      "description": "Tops up your balance with 100 STAMPS to spend in the lobby. Kept forever.",
+      "price": 71,
+      "forSale": true,
+      "icon": 90155452993635,
+      "created": "2026-11-28T07:48:52.668Z",
+      "updated": "2026-11-28T07:48:52.668Z"
+    },
+    {
+      "id": 3737195143,
+      "name": "125 Stamps",
+      "description": "Tops up your balance with 125 STAMPS to spend in the lobby. Kept forever.",
+      "price": 85,
+      "forSale": true,
+      "icon": 119596186312033,
+      "created": "2026-11-28T07:48:55.596Z",
+      "updated": "2026-11-28T07:48:55.596Z"
+    },
+    {
+      "id": 3737195155,
+      "name": "175 Stamps",
+      "description": "Tops up your balance with 175 STAMPS to spend in the lobby. Kept forever.",
+      "price": 113,
+      "forSale": true,
+      "icon": 136379192597742,
+      "created": "2026-11-28T07:48:58.25Z",
+      "updated": "2026-11-28T07:48:58.25Z"
+    },
+    {
+      "id": 3737195184,
+      "name": "200 Stamps",
+      "description": "Tops up your balance with 200 STAMPS to spend in the lobby. Kept forever.",
+      "price": 128,
+      "forSale": true,
+      "icon": 80352391038060,
+      "created": "2026-11-28T07:49:04.612Z",
+      "updated": "2026-11-28T07:49:04.612Z"
+    },
+    {
+      "id": 3737195200,
+      "name": "225 Stamps",
+      "description": "Tops up your balance with 225 STAMPS to spend in the lobby. Kept forever.",
+      "price": 142,
+      "forSale": true,
+      "icon": 108108744484264,
+      "created": "2026-11-28T07:49:07.319Z",
+      "updated": "2026-11-28T07:49:07.319Z"
+    },
+    {
+      "id": 3737195213,
+      "name": "250 Stamps",
+      "description": "Tops up your balance with 250 STAMPS to spend in the lobby. Kept forever.",
+      "price": 156,
+      "forSale": true,
+      "icon": 106099227360099,
+      "created": "2026-11-28T07:49:09.992Z",
+      "updated": "2026-11-28T07:49:09.992Z"
+    },
+    {
+      "id": 3737195238,
+      "name": "275 Stamps",
+      "description": "Tops up your balance with 275 STAMPS to spend in the lobby. Kept forever.",
+      "price": 170,
+      "forSale": true,
+      "icon": 107260114693292,
+      "created": "2026-11-28T07:49:14.502Z",
+      "updated": "2026-11-28T07:49:14.502Z"
+    },
+    {
+      "id": 3737195268,
+      "name": "300 Stamps",
+      "description": "Tops up your balance with 300 STAMPS to spend in the lobby. Kept forever.",
+      "price": 185,
+      "forSale": true,
+      "icon": 124459592096687,
+      "created": "2026-11-28T07:49:22.514Z",
+      "updated": "2026-11-28T07:49:22.514Z"
+    },
+    {
+      "id": 3737195280,
+      "name": "350 Stamps",
+      "description": "Tops up your balance with 350 STAMPS to spend in the lobby. Kept forever.",
+      "price": 212,
+      "forSale": true,
+      "icon": 98502970017179,
+      "created": "2026-11-28T07:49:25.265Z",
+      "updated": "2026-11-28T07:49:25.265Z"
+    },
+    {
+      "id": 3737195318,
+      "name": "375 Stamps",
+      "description": "Tops up your balance with 375 STAMPS to spend in the lobby. Kept forever.",
+      "price": 226,
+      "forSale": true,
+      "icon": 123155406287625,
+      "created": "2026-11-28T07:49:36.822Z",
+      "updated": "2026-11-28T07:49:36.822Z"
+    },
+    {
+      "id": 3737195326,
+      "name": "400 Stamps",
+      "description": "Tops up your balance with 400 STAMPS to spend in the lobby. Kept forever.",
+      "price": 239,
+      "forSale": true,
+      "icon": 94958905481845,
+      "created": "2026-11-28T07:49:39.478Z",
+      "updated": "2026-11-28T07:49:39.478Z"
+    },
+    {
+      "id": 3737195338,
+      "name": "425 Stamps",
+      "description": "Tops up your balance with 425 STAMPS to spend in the lobby. Kept forever.",
+      "price": 252,
+      "forSale": true,
+      "icon": 138270200352672,
+      "created": "2026-11-28T07:49:42.205Z",
+      "updated": "2026-11-28T07:49:42.205Z"
+    },
+    {
+      "id": 3737195365,
+      "name": "450 Stamps",
+      "description": "Tops up your balance with 450 STAMPS to spend in the lobby. Kept forever.",
+      "price": 266,
+      "forSale": true,
+      "icon": 84799303801306,
+      "created": "2026-11-28T07:49:48.838Z",
+      "updated": "2026-11-28T07:49:48.838Z"
+    },
+    {
+      "id": 3737195377,
+      "name": "475 Stamps",
+      "description": "Tops up your balance with 475 STAMPS to spend in the lobby. Kept forever.",
+      "price": 279,
+      "forSale": true,
+      "icon": 126433188290827,
+      "created": "2026-11-28T07:49:51.667Z",
+      "updated": "2026-11-28T07:49:51.667Z"
+    },
+    {
+      "id": 3737195394,
+      "name": "500 Stamps",
+      "description": "Tops up your balance with 500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 292,
+      "forSale": true,
+      "icon": 101618025657239,
+      "created": "2026-11-28T07:49:55.641Z",
+      "updated": "2026-11-28T07:49:55.641Z"
+    },
+    {
+      "id": 3737957177,
+      "name": "Engraved Pistol",
+      "description": "Start every run with the engraved pistol, a red dot sight and 50 rounds. Yours forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 78479687939905,
+      "created": "2026-12-01T05:40:18.055Z",
+      "updated": "2026-12-01T05:40:18.055Z"
+    },
+    {
+      "id": 3737977277,
+      "name": "2x Money Next Run",
+      "description": "You earn double cash for your whole next run.",
+      "price": null,
+      "forSale": false,
+      "icon": 77852215925145,
+      "created": "2026-12-01T08:34:33.934Z",
+      "updated": "2026-12-07T22:01:08.513Z"
+    },
+    {
+      "id": 3737977294,
+      "name": "2x Health Next Run",
+      "description": "Double max health for your whole next run.",
+      "price": null,
+      "forSale": false,
+      "icon": 103121301896486,
+      "created": "2026-12-01T08:34:39.751Z",
+      "updated": "2026-12-07T22:01:30.778Z"
+    },
+    {
+      "id": 3738710502,
+      "name": "Gold AK47",
+      "description": "The Gold AK47 and 100 rifle rounds for this run only. Buy it again on your next run.",
+      "price": 99,
+      "forSale": true,
+      "icon": 124063584917861,
+      "created": "2026-12-02T21:13:19.022Z",
+      "updated": "2026-12-02T21:50:18.339Z"
+    },
+    {
+      "id": 3738710564,
+      "name": "GIFT: GOLD AK47",
+      "description": "A GIFT FOR ANOTHER PLAYER. The Gold AK47 and 100 rifle rounds for one run.",
+      "price": 99,
+      "forSale": true,
+      "icon": 96876184576583,
+      "created": "2026-12-02T21:13:26.89Z",
+      "updated": "2026-12-02T21:50:24.25Z"
+    },
+    {
+      "id": 3739736739,
+      "name": "GIFT: UFO SALVAGE x1",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 1 UFO Salvage crate. Every prize and its odds are shown in the game before you buy.",
+      "price": 39,
+      "forSale": true,
+      "icon": 89402453509974,
+      "created": "2026-12-04T21:04:28.604Z",
+      "updated": "2026-12-04T21:04:28.648Z"
+    },
+    {
+      "id": 3739736757,
+      "name": "GIFT: UFO SALVAGE x3",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 3 UFO Salvage crates. Every prize and its odds are shown in the game before you buy.",
+      "price": 99,
+      "forSale": true,
+      "icon": 114913218053730,
+      "created": "2026-12-04T21:04:31.42Z",
+      "updated": "2026-12-04T21:04:31.467Z"
+    },
+    {
+      "id": 3739736787,
+      "name": "GIFT: UFO SALVAGE x10",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 10 UFO Salvage crates. Every prize and its odds are shown in the game before you buy.",
+      "price": 299,
+      "forSale": true,
+      "icon": 109285822092620,
+      "created": "2026-12-04T21:04:34.567Z",
+      "updated": "2026-12-04T21:04:34.611Z"
+    },
+    {
+      "id": 3740483392,
+      "name": "Limited Blackout Tank",
+      "description": "THE BLACKOUT: THE MISSILE TANK, BLACKED OUT. YOURS FOREVER. ONLY 100 WILL EVER BE SOLD.",
+      "price": 999,
+      "forSale": true,
+      "icon": 74725621236421,
+      "created": "2026-12-06T01:38:11.931Z",
+      "updated": "2026-12-06T01:38:11.976Z"
+    },
+    {
+      "id": 3741014687,
+      "name": "Limited Afterglow Tank",
+      "description": "THE AFTERGLOW: THE MISSILE TANK IN SHIMMERING CANDY CHROME, GOLD TO DEEP BLUE. YOURS FOREVER. ONLY 100 WILL EVER BE SOLD.",
+      "price": 999,
+      "forSale": true,
+      "icon": 98824332846238,
+      "created": "2026-12-07T04:01:41.806Z",
+      "updated": "2026-12-07T04:01:41.853Z"
+    },
+    {
+      "id": 3742157557,
+      "name": "4500 Stamps",
+      "description": "4,500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 1999,
+      "forSale": true,
+      "icon": 116782961779603,
+      "created": "2026-12-09T21:23:44.938Z",
+      "updated": "2026-12-09T21:23:44.983Z"
+    },
+    {
+      "id": 3742157575,
+      "name": "GIFT: 4,500 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 4,500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 1999,
+      "forSale": true,
+      "icon": 82847818720284,
+      "created": "2026-12-09T21:23:47.224Z",
+      "updated": "2026-12-09T21:23:47.269Z"
+    },
+    {
+      "id": 3734416824,
+      "name": "Crew Revive",
+      "description": "Stands the whole crew back up where they fell.",
+      "price": 200,
+      "forSale": true,
+      "icon": 99364755376064,
+      "created": "2026-11-22T02:15:05.747Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514385,
+      "name": "60 Stamps",
+      "description": "60 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 92878141048715,
+      "created": "2026-11-22T07:29:39.955Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514400,
+      "name": "150 Stamps",
+      "description": "150 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 105403133385398,
+      "created": "2026-11-22T07:29:43.091Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514415,
+      "name": "325 Stamps",
+      "description": "325 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 132438201420658,
+      "created": "2026-11-22T07:29:46.226Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514430,
+      "name": "700 Stamps",
+      "description": "700 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 399,
+      "forSale": true,
+      "icon": 135826521497325,
+      "created": "2026-11-22T07:29:49.348Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514449,
+      "name": "1800 Stamps",
+      "description": "1,800 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 899,
+      "forSale": true,
+      "icon": 138888293396397,
+      "created": "2026-11-22T07:29:52.389Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3736019256,
+      "name": "GIFT: SUPPLY PASS",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with +$200, a first aid kit, a gas can and pistol ammo. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 124765495140068,
+      "created": "2026-11-25T05:21:29.607Z",
+      "updated": "2026-12-07T22:00:39.353Z"
+    },
+    {
+      "id": 3736019269,
+      "name": "GIFT: PRO PACK",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with +$500, a pump shotgun, 2 first aid kits, 2 gas cans and shells. Yours forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 137348087827586,
+      "created": "2026-11-25T05:21:32.637Z",
+      "updated": "2026-12-01T05:31:50.51Z"
+    },
+    {
+      "id": 3736019283,
+      "name": "GIFT: 2X MONEY",
+      "description": "A GIFT FOR ANOTHER PLAYER. You earn 2x cash on every run. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 87282371103296,
+      "created": "2026-11-25T05:21:35.664Z",
+      "updated": "2026-12-07T21:59:47.157Z"
+    },
+    {
+      "id": 3736019295,
+      "name": "GIFT: 2X HEALTH",
+      "description": "A GIFT FOR ANOTHER PLAYER. Double max health on every run. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 120939967404878,
+      "created": "2026-11-25T05:21:38.693Z",
+      "updated": "2026-12-07T22:00:14.795Z"
+    },
+    {
+      "id": 3736019312,
+      "name": "GIFT: BIG BACKPACK",
+      "description": "A GIFT FOR ANOTHER PLAYER. +5 pack slots on every run, on top of any pack you wear. Yours forever.",
+      "price": 79,
+      "forSale": true,
+      "icon": 96187372643061,
+      "created": "2026-11-25T05:21:41.668Z",
+      "updated": "2026-12-01T18:56:58.673Z"
+    },
+    {
+      "id": 3736019331,
+      "name": "GIFT: SHOTGUN",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with a pump shotgun and 24 shells. Yours forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 100525323682418,
+      "created": "2026-11-25T05:21:44.584Z",
+      "updated": "2026-12-01T18:56:29.396Z"
+    },
+    {
+      "id": 3736019352,
+      "name": "GIFT: 60 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 60 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 135502473539289,
+      "created": "2026-11-25T05:21:47.427Z",
+      "updated": "2026-11-25T05:21:47.427Z"
+    },
+    {
+      "id": 3736019368,
+      "name": "GIFT: 150 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 150 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 92093203410837,
+      "created": "2026-11-25T05:21:50.28Z",
+      "updated": "2026-11-25T05:21:50.28Z"
+    },
+    {
+      "id": 3736019381,
+      "name": "GIFT: 325 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 325 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 109646348822391,
+      "created": "2026-11-25T05:21:53.24Z",
+      "updated": "2026-11-25T05:21:53.24Z"
+    },
+    {
+      "id": 3736019395,
+      "name": "GIFT: 700 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 700 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 399,
+      "forSale": true,
+      "icon": 99414093640220,
+      "created": "2026-11-25T05:21:56.217Z",
+      "updated": "2026-11-25T05:21:56.217Z"
+    },
+    {
+      "id": 3736019409,
+      "name": "GIFT: 1,800 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 1,800 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 899,
+      "forSale": true,
+      "icon": 110092118669863,
+      "created": "2026-11-25T05:21:59.247Z",
+      "updated": "2026-11-25T05:21:59.247Z"
+    },
+    {
+      "id": 3736239519,
+      "name": "Crew Revive x2",
+      "description": "Stands your 2 downed crew back up where they fell.",
+      "price": 129,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:37.797Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3736239523,
+      "name": "Crew Revive x3",
+      "description": "Stands your 3 downed crew back up where they fell.",
+      "price": 189,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:38.166Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3736239525,
+      "name": "Crew Revive x4",
+      "description": "Stands your whole downed crew back up where they fell.",
+      "price": 249,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:38.538Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3737195061,
+      "name": "25 Stamps",
+      "description": "Tops up your balance with 25 STAMPS to spend in the lobby. Kept forever.",
+      "price": 25,
+      "forSale": true,
+      "icon": 93361260706775,
+      "created": "2026-11-28T07:48:38.899Z",
+      "updated": "2026-11-28T07:48:38.899Z"
+    },
+    {
+      "id": 3737195098,
+      "name": "50 Stamps",
+      "description": "Tops up your balance with 50 STAMPS to spend in the lobby. Kept forever.",
+      "price": 42,
+      "forSale": true,
+      "icon": 82346345125156,
+      "created": "2026-11-28T07:48:47.273Z",
+      "updated": "2026-11-28T07:48:47.273Z"
+    },
+    {
+      "id": 3737195110,
+      "name": "75 Stamps",
+      "description": "Tops up your balance with 75 STAMPS to spend in the lobby. Kept forever.",
+      "price": 57,
+      "forSale": true,
+      "icon": 123608857172291,
+      "created": "2026-11-28T07:48:49.806Z",
+      "updated": "2026-11-28T07:48:49.806Z"
+    },
+    {
+      "id": 3737195127,
+      "name": "100 Stamps",
+      "description": "Tops up your balance with 100 STAMPS to spend in the lobby. Kept forever.",
+      "price": 71,
+      "forSale": true,
+      "icon": 90155452993635,
+      "created": "2026-11-28T07:48:52.668Z",
+      "updated": "2026-11-28T07:48:52.668Z"
+    },
+    {
+      "id": 3737195143,
+      "name": "125 Stamps",
+      "description": "Tops up your balance with 125 STAMPS to spend in the lobby. Kept forever.",
+      "price": 85,
+      "forSale": true,
+      "icon": 119596186312033,
+      "created": "2026-11-28T07:48:55.596Z",
+      "updated": "2026-11-28T07:48:55.596Z"
+    },
+    {
+      "id": 3737195155,
+      "name": "175 Stamps",
+      "description": "Tops up your balance with 175 STAMPS to spend in the lobby. Kept forever.",
+      "price": 113,
+      "forSale": true,
+      "icon": 136379192597742,
+      "created": "2026-11-28T07:48:58.25Z",
+      "updated": "2026-11-28T07:48:58.25Z"
+    },
+    {
+      "id": 3737195184,
+      "name": "200 Stamps",
+      "description": "Tops up your balance with 200 STAMPS to spend in the lobby. Kept forever.",
+      "price": 128,
+      "forSale": true,
+      "icon": 80352391038060,
+      "created": "2026-11-28T07:49:04.612Z",
+      "updated": "2026-11-28T07:49:04.612Z"
+    },
+    {
+      "id": 3737195200,
+      "name": "225 Stamps",
+      "description": "Tops up your balance with 225 STAMPS to spend in the lobby. Kept forever.",
+      "price": 142,
+      "forSale": true,
+      "icon": 108108744484264,
+      "created": "2026-11-28T07:49:07.319Z",
+      "updated": "2026-11-28T07:49:07.319Z"
+    },
+    {
+      "id": 3737195213,
+      "name": "250 Stamps",
+      "description": "Tops up your balance with 250 STAMPS to spend in the lobby. Kept forever.",
+      "price": 156,
+      "forSale": true,
+      "icon": 106099227360099,
+      "created": "2026-11-28T07:49:09.992Z",
+      "updated": "2026-11-28T07:49:09.992Z"
+    },
+    {
+      "id": 3737195238,
+      "name": "275 Stamps",
+      "description": "Tops up your balance with 275 STAMPS to spend in the lobby. Kept forever.",
+      "price": 170,
+      "forSale": true,
+      "icon": 107260114693292,
+      "created": "2026-11-28T07:49:14.502Z",
+      "updated": "2026-11-28T07:49:14.502Z"
+    },
+    {
+      "id": 3737195268,
+      "name": "300 Stamps",
+      "description": "Tops up your balance with 300 STAMPS to spend in the lobby. Kept forever.",
+      "price": 185,
+      "forSale": true,
+      "icon": 124459592096687,
+      "created": "2026-11-28T07:49:22.514Z",
+      "updated": "2026-11-28T07:49:22.514Z"
+    },
+    {
+      "id": 3737195280,
+      "name": "350 Stamps",
+      "description": "Tops up your balance with 350 STAMPS to spend in the lobby. Kept forever.",
+      "price": 212,
+      "forSale": true,
+      "icon": 98502970017179,
+      "created": "2026-11-28T07:49:25.265Z",
+      "updated": "2026-11-28T07:49:25.265Z"
+    },
+    {
+      "id": 3737195318,
+      "name": "375 Stamps",
+      "description": "Tops up your balance with 375 STAMPS to spend in the lobby. Kept forever.",
+      "price": 226,
+      "forSale": true,
+      "icon": 123155406287625,
+      "created": "2026-11-28T07:49:36.822Z",
+      "updated": "2026-11-28T07:49:36.822Z"
+    },
+    {
+      "id": 3737195326,
+      "name": "400 Stamps",
+      "description": "Tops up your balance with 400 STAMPS to spend in the lobby. Kept forever.",
+      "price": 239,
+      "forSale": true,
+      "icon": 94958905481845,
+      "created": "2026-11-28T07:49:39.478Z",
+      "updated": "2026-11-28T07:49:39.478Z"
+    },
+    {
+      "id": 3737195338,
+      "name": "425 Stamps",
+      "description": "Tops up your balance with 425 STAMPS to spend in the lobby. Kept forever.",
+      "price": 252,
+      "forSale": true,
+      "icon": 138270200352672,
+      "created": "2026-11-28T07:49:42.205Z",
+      "updated": "2026-11-28T07:49:42.205Z"
+    },
+    {
+      "id": 3737195365,
+      "name": "450 Stamps",
+      "description": "Tops up your balance with 450 STAMPS to spend in the lobby. Kept forever.",
+      "price": 266,
+      "forSale": true,
+      "icon": 84799303801306,
+      "created": "2026-11-28T07:49:48.838Z",
+      "updated": "2026-11-28T07:49:48.838Z"
+    },
+    {
+      "id": 3737195377,
+      "name": "475 Stamps",
+      "description": "Tops up your balance with 475 STAMPS to spend in the lobby. Kept forever.",
+      "price": 279,
+      "forSale": true,
+      "icon": 126433188290827,
+      "created": "2026-11-28T07:49:51.667Z",
+      "updated": "2026-11-28T07:49:51.667Z"
+    },
+    {
+      "id": 3737195394,
+      "name": "500 Stamps",
+      "description": "Tops up your balance with 500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 292,
+      "forSale": true,
+      "icon": 101618025657239,
+      "created": "2026-11-28T07:49:55.641Z",
+      "updated": "2026-11-28T07:49:55.641Z"
+    },
+    {
+      "id": 3737957177,
+      "name": "Engraved Pistol",
+      "description": "Start every run with the engraved pistol, a red dot sight and 50 rounds. Yours forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 78479687939905,
+      "created": "2026-12-01T05:40:18.055Z",
+      "updated": "2026-12-01T05:40:18.055Z"
+    },
+    {
+      "id": 3737977277,
+      "name": "2x Money Next Run",
+      "description": "You earn double cash for your whole next run.",
+      "price": null,
+      "forSale": false,
+      "icon": 77852215925145,
+      "created": "2026-12-01T08:34:33.934Z",
+      "updated": "2026-12-07T22:01:08.513Z"
+    },
+    {
+      "id": 3737977294,
+      "name": "2x Health Next Run",
+      "description": "Double max health for your whole next run.",
+      "price": null,
+      "forSale": false,
+      "icon": 103121301896486,
+      "created": "2026-12-01T08:34:39.751Z",
+      "updated": "2026-12-07T22:01:30.778Z"
+    },
+    {
+      "id": 3738710502,
+      "name": "Gold AK47",
+      "description": "The Gold AK47 and 100 rifle rounds for this run only. Buy it again on your next run.",
+      "price": 99,
+      "forSale": true,
+      "icon": 124063584917861,
+      "created": "2026-12-02T21:13:19.022Z",
+      "updated": "2026-12-02T21:50:18.339Z"
+    },
+    {
+      "id": 3738710564,
+      "name": "GIFT: GOLD AK47",
+      "description": "A GIFT FOR ANOTHER PLAYER. The Gold AK47 and 100 rifle rounds for one run.",
+      "price": 99,
+      "forSale": true,
+      "icon": 96876184576583,
+      "created": "2026-12-02T21:13:26.89Z",
+      "updated": "2026-12-02T21:50:24.25Z"
+    },
+    {
+      "id": 3739736739,
+      "name": "GIFT: UFO SALVAGE x1",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 1 UFO Salvage crate. Every prize and its odds are shown in the game before you buy.",
+      "price": 39,
+      "forSale": true,
+      "icon": 89402453509974,
+      "created": "2026-12-04T21:04:28.604Z",
+      "updated": "2026-12-04T21:04:28.648Z"
+    },
+    {
+      "id": 3739736757,
+      "name": "GIFT: UFO SALVAGE x3",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 3 UFO Salvage crates. Every prize and its odds are shown in the game before you buy.",
+      "price": 99,
+      "forSale": true,
+      "icon": 114913218053730,
+      "created": "2026-12-04T21:04:31.42Z",
+      "updated": "2026-12-04T21:04:31.467Z"
+    },
+    {
+      "id": 3739736787,
+      "name": "GIFT: UFO SALVAGE x10",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 10 UFO Salvage crates. Every prize and its odds are shown in the game before you buy.",
+      "price": 299,
+      "forSale": true,
+      "icon": 109285822092620,
+      "created": "2026-12-04T21:04:34.567Z",
+      "updated": "2026-12-04T21:04:34.611Z"
+    },
+    {
+      "id": 3740483392,
+      "name": "Limited Blackout Tank",
+      "description": "THE BLACKOUT: THE MISSILE TANK, BLACKED OUT. YOURS FOREVER. ONLY 100 WILL EVER BE SOLD.",
+      "price": 999,
+      "forSale": true,
+      "icon": 74725621236421,
+      "created": "2026-12-06T01:38:11.931Z",
+      "updated": "2026-12-06T01:38:11.976Z"
+    },
+    {
+      "id": 3741014687,
+      "name": "Limited Afterglow Tank",
+      "description": "THE AFTERGLOW: THE MISSILE TANK IN SHIMMERING CANDY CHROME, GOLD TO DEEP BLUE. YOURS FOREVER. ONLY 100 WILL EVER BE SOLD.",
+      "price": 999,
+      "forSale": true,
+      "icon": 98824332846238,
+      "created": "2026-12-07T04:01:41.806Z",
+      "updated": "2026-12-07T04:01:41.853Z"
+    },
+    {
+      "id": 3742157557,
+      "name": "4500 Stamps",
+      "description": "4,500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 1999,
+      "forSale": true,
+      "icon": 116782961779603,
+      "created": "2026-12-09T21:23:44.938Z",
+      "updated": "2026-12-09T21:23:44.983Z"
+    },
+    {
+      "id": 3742157575,
+      "name": "GIFT: 4,500 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 4,500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 1999,
+      "forSale": true,
+      "icon": 82847818720284,
+      "created": "2026-12-09T21:23:47.224Z",
+      "updated": "2026-12-09T21:23:47.269Z"
+    },
+    {
+      "id": 3734416824,
+      "name": "Crew Revive",
+      "description": "Stands the whole crew back up where they fell.",
+      "price": 200,
+      "forSale": true,
+      "icon": 99364755376064,
+      "created": "2026-11-22T02:15:05.747Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514385,
+      "name": "60 Stamps",
+      "description": "60 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 92878141048715,
+      "created": "2026-11-22T07:29:39.955Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514400,
+      "name": "150 Stamps",
+      "description": "150 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 105403133385398,
+      "created": "2026-11-22T07:29:43.091Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514415,
+      "name": "325 Stamps",
+      "description": "325 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 132438201420658,
+      "created": "2026-11-22T07:29:46.226Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514430,
+      "name": "700 Stamps",
+      "description": "700 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 399,
+      "forSale": true,
+      "icon": 135826521497325,
+      "created": "2026-11-22T07:29:49.348Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514449,
+      "name": "1800 Stamps",
+      "description": "1,800 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 899,
+      "forSale": true,
+      "icon": 138888293396397,
+      "created": "2026-11-22T07:29:52.389Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3736019256,
+      "name": "GIFT: SUPPLY PASS",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with +$200, a first aid kit, a gas can and pistol ammo. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 124765495140068,
+      "created": "2026-11-25T05:21:29.607Z",
+      "updated": "2026-12-07T22:00:39.353Z"
+    },
+    {
+      "id": 3736019269,
+      "name": "GIFT: PRO PACK",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with +$500, a pump shotgun, 2 first aid kits, 2 gas cans and shells. Yours forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 137348087827586,
+      "created": "2026-11-25T05:21:32.637Z",
+      "updated": "2026-12-01T05:31:50.51Z"
+    },
+    {
+      "id": 3736019283,
+      "name": "GIFT: 2X MONEY",
+      "description": "A GIFT FOR ANOTHER PLAYER. You earn 2x cash on every run. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 87282371103296,
+      "created": "2026-11-25T05:21:35.664Z",
+      "updated": "2026-12-07T21:59:47.157Z"
+    },
+    {
+      "id": 3736019295,
+      "name": "GIFT: 2X HEALTH",
+      "description": "A GIFT FOR ANOTHER PLAYER. Double max health on every run. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 120939967404878,
+      "created": "2026-11-25T05:21:38.693Z",
+      "updated": "2026-12-07T22:00:14.795Z"
+    },
+    {
+      "id": 3736019312,
+      "name": "GIFT: BIG BACKPACK",
+      "description": "A GIFT FOR ANOTHER PLAYER. +5 pack slots on every run, on top of any pack you wear. Yours forever.",
+      "price": 79,
+      "forSale": true,
+      "icon": 96187372643061,
+      "created": "2026-11-25T05:21:41.668Z",
+      "updated": "2026-12-01T18:56:58.673Z"
+    },
+    {
+      "id": 3736019331,
+      "name": "GIFT: SHOTGUN",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with a pump shotgun and 24 shells. Yours forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 100525323682418,
+      "created": "2026-11-25T05:21:44.584Z",
+      "updated": "2026-12-01T18:56:29.396Z"
+    },
+    {
+      "id": 3736019352,
+      "name": "GIFT: 60 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 60 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 135502473539289,
+      "created": "2026-11-25T05:21:47.427Z",
+      "updated": "2026-11-25T05:21:47.427Z"
+    },
+    {
+      "id": 3736019368,
+      "name": "GIFT: 150 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 150 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 92093203410837,
+      "created": "2026-11-25T05:21:50.28Z",
+      "updated": "2026-11-25T05:21:50.28Z"
+    },
+    {
+      "id": 3736019381,
+      "name": "GIFT: 325 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 325 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 109646348822391,
+      "created": "2026-11-25T05:21:53.24Z",
+      "updated": "2026-11-25T05:21:53.24Z"
+    },
+    {
+      "id": 3736019395,
+      "name": "GIFT: 700 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 700 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 399,
+      "forSale": true,
+      "icon": 99414093640220,
+      "created": "2026-11-25T05:21:56.217Z",
+      "updated": "2026-11-25T05:21:56.217Z"
+    },
+    {
+      "id": 3736019409,
+      "name": "GIFT: 1,800 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 1,800 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 899,
+      "forSale": true,
+      "icon": 110092118669863,
+      "created": "2026-11-25T05:21:59.247Z",
+      "updated": "2026-11-25T05:21:59.247Z"
+    },
+    {
+      "id": 3736239519,
+      "name": "Crew Revive x2",
+      "description": "Stands your 2 downed crew back up where they fell.",
+      "price": 129,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:37.797Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3736239523,
+      "name": "Crew Revive x3",
+      "description": "Stands your 3 downed crew back up where they fell.",
+      "price": 189,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:38.166Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3736239525,
+      "name": "Crew Revive x4",
+      "description": "Stands your whole downed crew back up where they fell.",
+      "price": 249,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:38.538Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3737195061,
+      "name": "25 Stamps",
+      "description": "Tops up your balance with 25 STAMPS to spend in the lobby. Kept forever.",
+      "price": 25,
+      "forSale": true,
+      "icon": 93361260706775,
+      "created": "2026-11-28T07:48:38.899Z",
+      "updated": "2026-11-28T07:48:38.899Z"
+    },
+    {
+      "id": 3737195098,
+      "name": "50 Stamps",
+      "description": "Tops up your balance with 50 STAMPS to spend in the lobby. Kept forever.",
+      "price": 42,
+      "forSale": true,
+      "icon": 82346345125156,
+      "created": "2026-11-28T07:48:47.273Z",
+      "updated": "2026-11-28T07:48:47.273Z"
+    },
+    {
+      "id": 3737195110,
+      "name": "75 Stamps",
+      "description": "Tops up your balance with 75 STAMPS to spend in the lobby. Kept forever.",
+      "price": 57,
+      "forSale": true,
+      "icon": 123608857172291,
+      "created": "2026-11-28T07:48:49.806Z",
+      "updated": "2026-11-28T07:48:49.806Z"
+    },
+    {
+      "id": 3737195127,
+      "name": "100 Stamps",
+      "description": "Tops up your balance with 100 STAMPS to spend in the lobby. Kept forever.",
+      "price": 71,
+      "forSale": true,
+      "icon": 90155452993635,
+      "created": "2026-11-28T07:48:52.668Z",
+      "updated": "2026-11-28T07:48:52.668Z"
+    },
+    {
+      "id": 3737195143,
+      "name": "125 Stamps",
+      "description": "Tops up your balance with 125 STAMPS to spend in the lobby. Kept forever.",
+      "price": 85,
+      "forSale": true,
+      "icon": 119596186312033,
+      "created": "2026-11-28T07:48:55.596Z",
+      "updated": "2026-11-28T07:48:55.596Z"
+    },
+    {
+      "id": 3737195155,
+      "name": "175 Stamps",
+      "description": "Tops up your balance with 175 STAMPS to spend in the lobby. Kept forever.",
+      "price": 113,
+      "forSale": true,
+      "icon": 136379192597742,
+      "created": "2026-11-28T07:48:58.25Z",
+      "updated": "2026-11-28T07:48:58.25Z"
+    },
+    {
+      "id": 3737195184,
+      "name": "200 Stamps",
+      "description": "Tops up your balance with 200 STAMPS to spend in the lobby. Kept forever.",
+      "price": 128,
+      "forSale": true,
+      "icon": 80352391038060,
+      "created": "2026-11-28T07:49:04.612Z",
+      "updated": "2026-11-28T07:49:04.612Z"
+    },
+    {
+      "id": 3737195200,
+      "name": "225 Stamps",
+      "description": "Tops up your balance with 225 STAMPS to spend in the lobby. Kept forever.",
+      "price": 142,
+      "forSale": true,
+      "icon": 108108744484264,
+      "created": "2026-11-28T07:49:07.319Z",
+      "updated": "2026-11-28T07:49:07.319Z"
+    },
+    {
+      "id": 3737195213,
+      "name": "250 Stamps",
+      "description": "Tops up your balance with 250 STAMPS to spend in the lobby. Kept forever.",
+      "price": 156,
+      "forSale": true,
+      "icon": 106099227360099,
+      "created": "2026-11-28T07:49:09.992Z",
+      "updated": "2026-11-28T07:49:09.992Z"
+    },
+    {
+      "id": 3737195238,
+      "name": "275 Stamps",
+      "description": "Tops up your balance with 275 STAMPS to spend in the lobby. Kept forever.",
+      "price": 170,
+      "forSale": true,
+      "icon": 107260114693292,
+      "created": "2026-11-28T07:49:14.502Z",
+      "updated": "2026-11-28T07:49:14.502Z"
+    },
+    {
+      "id": 3737195268,
+      "name": "300 Stamps",
+      "description": "Tops up your balance with 300 STAMPS to spend in the lobby. Kept forever.",
+      "price": 185,
+      "forSale": true,
+      "icon": 124459592096687,
+      "created": "2026-11-28T07:49:22.514Z",
+      "updated": "2026-11-28T07:49:22.514Z"
+    },
+    {
+      "id": 3737195280,
+      "name": "350 Stamps",
+      "description": "Tops up your balance with 350 STAMPS to spend in the lobby. Kept forever.",
+      "price": 212,
+      "forSale": true,
+      "icon": 98502970017179,
+      "created": "2026-11-28T07:49:25.265Z",
+      "updated": "2026-11-28T07:49:25.265Z"
+    },
+    {
+      "id": 3737195318,
+      "name": "375 Stamps",
+      "description": "Tops up your balance with 375 STAMPS to spend in the lobby. Kept forever.",
+      "price": 226,
+      "forSale": true,
+      "icon": 123155406287625,
+      "created": "2026-11-28T07:49:36.822Z",
+      "updated": "2026-11-28T07:49:36.822Z"
+    },
+    {
+      "id": 3737195326,
+      "name": "400 Stamps",
+      "description": "Tops up your balance with 400 STAMPS to spend in the lobby. Kept forever.",
+      "price": 239,
+      "forSale": true,
+      "icon": 94958905481845,
+      "created": "2026-11-28T07:49:39.478Z",
+      "updated": "2026-11-28T07:49:39.478Z"
+    },
+    {
+      "id": 3737195338,
+      "name": "425 Stamps",
+      "description": "Tops up your balance with 425 STAMPS to spend in the lobby. Kept forever.",
+      "price": 252,
+      "forSale": true,
+      "icon": 138270200352672,
+      "created": "2026-11-28T07:49:42.205Z",
+      "updated": "2026-11-28T07:49:42.205Z"
+    },
+    {
+      "id": 3737195365,
+      "name": "450 Stamps",
+      "description": "Tops up your balance with 450 STAMPS to spend in the lobby. Kept forever.",
+      "price": 266,
+      "forSale": true,
+      "icon": 84799303801306,
+      "created": "2026-11-28T07:49:48.838Z",
+      "updated": "2026-11-28T07:49:48.838Z"
+    },
+    {
+      "id": 3737195377,
+      "name": "475 Stamps",
+      "description": "Tops up your balance with 475 STAMPS to spend in the lobby. Kept forever.",
+      "price": 279,
+      "forSale": true,
+      "icon": 126433188290827,
+      "created": "2026-11-28T07:49:51.667Z",
+      "updated": "2026-11-28T07:49:51.667Z"
+    },
+    {
+      "id": 3737195394,
+      "name": "500 Stamps",
+      "description": "Tops up your balance with 500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 292,
+      "forSale": true,
+      "icon": 101618025657239,
+      "created": "2026-11-28T07:49:55.641Z",
+      "updated": "2026-11-28T07:49:55.641Z"
+    },
+    {
+      "id": 3737957177,
+      "name": "Engraved Pistol",
+      "description": "Start every run with the engraved pistol, a red dot sight and 50 rounds. Yours forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 78479687939905,
+      "created": "2026-12-01T05:40:18.055Z",
+      "updated": "2026-12-01T05:40:18.055Z"
+    },
+    {
+      "id": 3737977277,
+      "name": "2x Money Next Run",
+      "description": "You earn double cash for your whole next run.",
+      "price": null,
+      "forSale": false,
+      "icon": 77852215925145,
+      "created": "2026-12-01T08:34:33.934Z",
+      "updated": "2026-12-07T22:01:08.513Z"
+    },
+    {
+      "id": 3737977294,
+      "name": "2x Health Next Run",
+      "description": "Double max health for your whole next run.",
+      "price": null,
+      "forSale": false,
+      "icon": 103121301896486,
+      "created": "2026-12-01T08:34:39.751Z",
+      "updated": "2026-12-07T22:01:30.778Z"
+    },
+    {
+      "id": 3738710502,
+      "name": "Gold AK47",
+      "description": "The Gold AK47 and 100 rifle rounds for this run only. Buy it again on your next run.",
+      "price": 99,
+      "forSale": true,
+      "icon": 124063584917861,
+      "created": "2026-12-02T21:13:19.022Z",
+      "updated": "2026-12-02T21:50:18.339Z"
+    },
+    {
+      "id": 3738710564,
+      "name": "GIFT: GOLD AK47",
+      "description": "A GIFT FOR ANOTHER PLAYER. The Gold AK47 and 100 rifle rounds for one run.",
+      "price": 99,
+      "forSale": true,
+      "icon": 96876184576583,
+      "created": "2026-12-02T21:13:26.89Z",
+      "updated": "2026-12-02T21:50:24.25Z"
+    },
+    {
+      "id": 3739736739,
+      "name": "GIFT: UFO SALVAGE x1",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 1 UFO Salvage crate. Every prize and its odds are shown in the game before you buy.",
+      "price": 39,
+      "forSale": true,
+      "icon": 89402453509974,
+      "created": "2026-12-04T21:04:28.604Z",
+      "updated": "2026-12-04T21:04:28.648Z"
+    },
+    {
+      "id": 3739736757,
+      "name": "GIFT: UFO SALVAGE x3",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 3 UFO Salvage crates. Every prize and its odds are shown in the game before you buy.",
+      "price": 99,
+      "forSale": true,
+      "icon": 114913218053730,
+      "created": "2026-12-04T21:04:31.42Z",
+      "updated": "2026-12-04T21:04:31.467Z"
+    },
+    {
+      "id": 3739736787,
+      "name": "GIFT: UFO SALVAGE x10",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 10 UFO Salvage crates. Every prize and its odds are shown in the game before you buy.",
+      "price": 299,
+      "forSale": true,
+      "icon": 109285822092620,
+      "created": "2026-12-04T21:04:34.567Z",
+      "updated": "2026-12-04T21:04:34.611Z"
+    },
+    {
+      "id": 3740483392,
+      "name": "Limited Blackout Tank",
+      "description": "THE BLACKOUT: THE MISSILE TANK, BLACKED OUT. YOURS FOREVER. ONLY 100 WILL EVER BE SOLD.",
+      "price": 999,
+      "forSale": true,
+      "icon": 74725621236421,
+      "created": "2026-12-06T01:38:11.931Z",
+      "updated": "2026-12-06T01:38:11.976Z"
+    },
+    {
+      "id": 3741014687,
+      "name": "Limited Afterglow Tank",
+      "description": "THE AFTERGLOW: THE MISSILE TANK IN SHIMMERING CANDY CHROME, GOLD TO DEEP BLUE. YOURS FOREVER. ONLY 100 WILL EVER BE SOLD.",
+      "price": 999,
+      "forSale": true,
+      "icon": 98824332846238,
+      "created": "2026-12-07T04:01:41.806Z",
+      "updated": "2026-12-07T04:01:41.853Z"
+    },
+    {
+      "id": 3742157557,
+      "name": "4500 Stamps",
+      "description": "4,500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 1999,
+      "forSale": true,
+      "icon": 116782961779603,
+      "created": "2026-12-09T21:23:44.938Z",
+      "updated": "2026-12-09T21:23:44.983Z"
+    },
+    {
+      "id": 3742157575,
+      "name": "GIFT: 4,500 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 4,500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 1999,
+      "forSale": true,
+      "icon": 82847818720284,
+      "created": "2026-12-09T21:23:47.224Z",
+      "updated": "2026-12-09T21:23:47.269Z"
+    },
+    {
+      "id": 3734416824,
+      "name": "Crew Revive",
+      "description": "Stands the whole crew back up where they fell.",
+      "price": 200,
+      "forSale": true,
+      "icon": 99364755376064,
+      "created": "2026-11-22T02:15:05.747Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514385,
+      "name": "60 Stamps",
+      "description": "60 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 92878141048715,
+      "created": "2026-11-22T07:29:39.955Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514400,
+      "name": "150 Stamps",
+      "description": "150 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 105403133385398,
+      "created": "2026-11-22T07:29:43.091Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514415,
+      "name": "325 Stamps",
+      "description": "325 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 132438201420658,
+      "created": "2026-11-22T07:29:46.226Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514430,
+      "name": "700 Stamps",
+      "description": "700 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 399,
+      "forSale": true,
+      "icon": 135826521497325,
+      "created": "2026-11-22T07:29:49.348Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514449,
+      "name": "1800 Stamps",
+      "description": "1,800 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 899,
+      "forSale": true,
+      "icon": 138888293396397,
+      "created": "2026-11-22T07:29:52.389Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3736019256,
+      "name": "GIFT: SUPPLY PASS",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with +$200, a first aid kit, a gas can and pistol ammo. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 124765495140068,
+      "created": "2026-11-25T05:21:29.607Z",
+      "updated": "2026-12-07T22:00:39.353Z"
+    },
+    {
+      "id": 3736019269,
+      "name": "GIFT: PRO PACK",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with +$500, a pump shotgun, 2 first aid kits, 2 gas cans and shells. Yours forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 137348087827586,
+      "created": "2026-11-25T05:21:32.637Z",
+      "updated": "2026-12-01T05:31:50.51Z"
+    },
+    {
+      "id": 3736019283,
+      "name": "GIFT: 2X MONEY",
+      "description": "A GIFT FOR ANOTHER PLAYER. You earn 2x cash on every run. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 87282371103296,
+      "created": "2026-11-25T05:21:35.664Z",
+      "updated": "2026-12-07T21:59:47.157Z"
+    },
+    {
+      "id": 3736019295,
+      "name": "GIFT: 2X HEALTH",
+      "description": "A GIFT FOR ANOTHER PLAYER. Double max health on every run. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 120939967404878,
+      "created": "2026-11-25T05:21:38.693Z",
+      "updated": "2026-12-07T22:00:14.795Z"
+    },
+    {
+      "id": 3736019312,
+      "name": "GIFT: BIG BACKPACK",
+      "description": "A GIFT FOR ANOTHER PLAYER. +5 pack slots on every run, on top of any pack you wear. Yours forever.",
+      "price": 79,
+      "forSale": true,
+      "icon": 96187372643061,
+      "created": "2026-11-25T05:21:41.668Z",
+      "updated": "2026-12-01T18:56:58.673Z"
+    },
+    {
+      "id": 3736019331,
+      "name": "GIFT: SHOTGUN",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with a pump shotgun and 24 shells. Yours forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 100525323682418,
+      "created": "2026-11-25T05:21:44.584Z",
+      "updated": "2026-12-01T18:56:29.396Z"
+    },
+    {
+      "id": 3736019352,
+      "name": "GIFT: 60 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 60 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 135502473539289,
+      "created": "2026-11-25T05:21:47.427Z",
+      "updated": "2026-11-25T05:21:47.427Z"
+    },
+    {
+      "id": 3736019368,
+      "name": "GIFT: 150 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 150 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 92093203410837,
+      "created": "2026-11-25T05:21:50.28Z",
+      "updated": "2026-11-25T05:21:50.28Z"
+    },
+    {
+      "id": 3736019381,
+      "name": "GIFT: 325 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 325 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 109646348822391,
+      "created": "2026-11-25T05:21:53.24Z",
+      "updated": "2026-11-25T05:21:53.24Z"
+    },
+    {
+      "id": 3736019395,
+      "name": "GIFT: 700 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 700 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 399,
+      "forSale": true,
+      "icon": 99414093640220,
+      "created": "2026-11-25T05:21:56.217Z",
+      "updated": "2026-11-25T05:21:56.217Z"
+    },
+    {
+      "id": 3736019409,
+      "name": "GIFT: 1,800 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 1,800 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 899,
+      "forSale": true,
+      "icon": 110092118669863,
+      "created": "2026-11-25T05:21:59.247Z",
+      "updated": "2026-11-25T05:21:59.247Z"
+    },
+    {
+      "id": 3736239519,
+      "name": "Crew Revive x2",
+      "description": "Stands your 2 downed crew back up where they fell.",
+      "price": 129,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:37.797Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3736239523,
+      "name": "Crew Revive x3",
+      "description": "Stands your 3 downed crew back up where they fell.",
+      "price": 189,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:38.166Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3736239525,
+      "name": "Crew Revive x4",
+      "description": "Stands your whole downed crew back up where they fell.",
+      "price": 249,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:38.538Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3737195061,
+      "name": "25 Stamps",
+      "description": "Tops up your balance with 25 STAMPS to spend in the lobby. Kept forever.",
+      "price": 25,
+      "forSale": true,
+      "icon": 93361260706775,
+      "created": "2026-11-28T07:48:38.899Z",
+      "updated": "2026-11-28T07:48:38.899Z"
+    },
+    {
+      "id": 3737195098,
+      "name": "50 Stamps",
+      "description": "Tops up your balance with 50 STAMPS to spend in the lobby. Kept forever.",
+      "price": 42,
+      "forSale": true,
+      "icon": 82346345125156,
+      "created": "2026-11-28T07:48:47.273Z",
+      "updated": "2026-11-28T07:48:47.273Z"
+    },
+    {
+      "id": 3737195110,
+      "name": "75 Stamps",
+      "description": "Tops up your balance with 75 STAMPS to spend in the lobby. Kept forever.",
+      "price": 57,
+      "forSale": true,
+      "icon": 123608857172291,
+      "created": "2026-11-28T07:48:49.806Z",
+      "updated": "2026-11-28T07:48:49.806Z"
+    },
+    {
+      "id": 3737195127,
+      "name": "100 Stamps",
+      "description": "Tops up your balance with 100 STAMPS to spend in the lobby. Kept forever.",
+      "price": 71,
+      "forSale": true,
+      "icon": 90155452993635,
+      "created": "2026-11-28T07:48:52.668Z",
+      "updated": "2026-11-28T07:48:52.668Z"
+    },
+    {
+      "id": 3737195143,
+      "name": "125 Stamps",
+      "description": "Tops up your balance with 125 STAMPS to spend in the lobby. Kept forever.",
+      "price": 85,
+      "forSale": true,
+      "icon": 119596186312033,
+      "created": "2026-11-28T07:48:55.596Z",
+      "updated": "2026-11-28T07:48:55.596Z"
+    },
+    {
+      "id": 3737195155,
+      "name": "175 Stamps",
+      "description": "Tops up your balance with 175 STAMPS to spend in the lobby. Kept forever.",
+      "price": 113,
+      "forSale": true,
+      "icon": 136379192597742,
+      "created": "2026-11-28T07:48:58.25Z",
+      "updated": "2026-11-28T07:48:58.25Z"
+    },
+    {
+      "id": 3737195184,
+      "name": "200 Stamps",
+      "description": "Tops up your balance with 200 STAMPS to spend in the lobby. Kept forever.",
+      "price": 128,
+      "forSale": true,
+      "icon": 80352391038060,
+      "created": "2026-11-28T07:49:04.612Z",
+      "updated": "2026-11-28T07:49:04.612Z"
+    },
+    {
+      "id": 3737195200,
+      "name": "225 Stamps",
+      "description": "Tops up your balance with 225 STAMPS to spend in the lobby. Kept forever.",
+      "price": 142,
+      "forSale": true,
+      "icon": 108108744484264,
+      "created": "2026-11-28T07:49:07.319Z",
+      "updated": "2026-11-28T07:49:07.319Z"
+    },
+    {
+      "id": 3737195213,
+      "name": "250 Stamps",
+      "description": "Tops up your balance with 250 STAMPS to spend in the lobby. Kept forever.",
+      "price": 156,
+      "forSale": true,
+      "icon": 106099227360099,
+      "created": "2026-11-28T07:49:09.992Z",
+      "updated": "2026-11-28T07:49:09.992Z"
+    },
+    {
+      "id": 3737195238,
+      "name": "275 Stamps",
+      "description": "Tops up your balance with 275 STAMPS to spend in the lobby. Kept forever.",
+      "price": 170,
+      "forSale": true,
+      "icon": 107260114693292,
+      "created": "2026-11-28T07:49:14.502Z",
+      "updated": "2026-11-28T07:49:14.502Z"
+    },
+    {
+      "id": 3737195268,
+      "name": "300 Stamps",
+      "description": "Tops up your balance with 300 STAMPS to spend in the lobby. Kept forever.",
+      "price": 185,
+      "forSale": true,
+      "icon": 124459592096687,
+      "created": "2026-11-28T07:49:22.514Z",
+      "updated": "2026-11-28T07:49:22.514Z"
+    },
+    {
+      "id": 3737195280,
+      "name": "350 Stamps",
+      "description": "Tops up your balance with 350 STAMPS to spend in the lobby. Kept forever.",
+      "price": 212,
+      "forSale": true,
+      "icon": 98502970017179,
+      "created": "2026-11-28T07:49:25.265Z",
+      "updated": "2026-11-28T07:49:25.265Z"
+    },
+    {
+      "id": 3737195318,
+      "name": "375 Stamps",
+      "description": "Tops up your balance with 375 STAMPS to spend in the lobby. Kept forever.",
+      "price": 226,
+      "forSale": true,
+      "icon": 123155406287625,
+      "created": "2026-11-28T07:49:36.822Z",
+      "updated": "2026-11-28T07:49:36.822Z"
+    },
+    {
+      "id": 3737195326,
+      "name": "400 Stamps",
+      "description": "Tops up your balance with 400 STAMPS to spend in the lobby. Kept forever.",
+      "price": 239,
+      "forSale": true,
+      "icon": 94958905481845,
+      "created": "2026-11-28T07:49:39.478Z",
+      "updated": "2026-11-28T07:49:39.478Z"
+    },
+    {
+      "id": 3737195338,
+      "name": "425 Stamps",
+      "description": "Tops up your balance with 425 STAMPS to spend in the lobby. Kept forever.",
+      "price": 252,
+      "forSale": true,
+      "icon": 138270200352672,
+      "created": "2026-11-28T07:49:42.205Z",
+      "updated": "2026-11-28T07:49:42.205Z"
+    },
+    {
+      "id": 3737195365,
+      "name": "450 Stamps",
+      "description": "Tops up your balance with 450 STAMPS to spend in the lobby. Kept forever.",
+      "price": 266,
+      "forSale": true,
+      "icon": 84799303801306,
+      "created": "2026-11-28T07:49:48.838Z",
+      "updated": "2026-11-28T07:49:48.838Z"
+    },
+    {
+      "id": 3737195377,
+      "name": "475 Stamps",
+      "description": "Tops up your balance with 475 STAMPS to spend in the lobby. Kept forever.",
+      "price": 279,
+      "forSale": true,
+      "icon": 126433188290827,
+      "created": "2026-11-28T07:49:51.667Z",
+      "updated": "2026-11-28T07:49:51.667Z"
+    },
+    {
+      "id": 3737195394,
+      "name": "500 Stamps",
+      "description": "Tops up your balance with 500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 292,
+      "forSale": true,
+      "icon": 101618025657239,
+      "created": "2026-11-28T07:49:55.641Z",
+      "updated": "2026-11-28T07:49:55.641Z"
+    },
+    {
+      "id": 3737957177,
+      "name": "Engraved Pistol",
+      "description": "Start every run with the engraved pistol, a red dot sight and 50 rounds. Yours forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 78479687939905,
+      "created": "2026-12-01T05:40:18.055Z",
+      "updated": "2026-12-01T05:40:18.055Z"
+    },
+    {
+      "id": 3737977277,
+      "name": "2x Money Next Run",
+      "description": "You earn double cash for your whole next run.",
+      "price": null,
+      "forSale": false,
+      "icon": 77852215925145,
+      "created": "2026-12-01T08:34:33.934Z",
+      "updated": "2026-12-07T22:01:08.513Z"
+    },
+    {
+      "id": 3737977294,
+      "name": "2x Health Next Run",
+      "description": "Double max health for your whole next run.",
+      "price": null,
+      "forSale": false,
+      "icon": 103121301896486,
+      "created": "2026-12-01T08:34:39.751Z",
+      "updated": "2026-12-07T22:01:30.778Z"
+    },
+    {
+      "id": 3738710502,
+      "name": "Gold AK47",
+      "description": "The Gold AK47 and 100 rifle rounds for this run only. Buy it again on your next run.",
+      "price": 99,
+      "forSale": true,
+      "icon": 124063584917861,
+      "created": "2026-12-02T21:13:19.022Z",
+      "updated": "2026-12-02T21:50:18.339Z"
+    },
+    {
+      "id": 3738710564,
+      "name": "GIFT: GOLD AK47",
+      "description": "A GIFT FOR ANOTHER PLAYER. The Gold AK47 and 100 rifle rounds for one run.",
+      "price": 99,
+      "forSale": true,
+      "icon": 96876184576583,
+      "created": "2026-12-02T21:13:26.89Z",
+      "updated": "2026-12-02T21:50:24.25Z"
+    },
+    {
+      "id": 3739736739,
+      "name": "GIFT: UFO SALVAGE x1",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 1 UFO Salvage crate. Every prize and its odds are shown in the game before you buy.",
+      "price": 39,
+      "forSale": true,
+      "icon": 89402453509974,
+      "created": "2026-12-04T21:04:28.604Z",
+      "updated": "2026-12-04T21:04:28.648Z"
+    },
+    {
+      "id": 3739736757,
+      "name": "GIFT: UFO SALVAGE x3",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 3 UFO Salvage crates. Every prize and its odds are shown in the game before you buy.",
+      "price": 99,
+      "forSale": true,
+      "icon": 114913218053730,
+      "created": "2026-12-04T21:04:31.42Z",
+      "updated": "2026-12-04T21:04:31.467Z"
+    },
+    {
+      "id": 3739736787,
+      "name": "GIFT: UFO SALVAGE x10",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 10 UFO Salvage crates. Every prize and its odds are shown in the game before you buy.",
+      "price": 299,
+      "forSale": true,
+      "icon": 109285822092620,
+      "created": "2026-12-04T21:04:34.567Z",
+      "updated": "2026-12-04T21:04:34.611Z"
+    },
+    {
+      "id": 3740483392,
+      "name": "Limited Blackout Tank",
+      "description": "THE BLACKOUT: THE MISSILE TANK, BLACKED OUT. YOURS FOREVER. ONLY 100 WILL EVER BE SOLD.",
+      "price": 999,
+      "forSale": true,
+      "icon": 74725621236421,
+      "created": "2026-12-06T01:38:11.931Z",
+      "updated": "2026-12-06T01:38:11.976Z"
+    },
+    {
+      "id": 3741014687,
+      "name": "Limited Afterglow Tank",
+      "description": "THE AFTERGLOW: THE MISSILE TANK IN SHIMMERING CANDY CHROME, GOLD TO DEEP BLUE. YOURS FOREVER. ONLY 100 WILL EVER BE SOLD.",
+      "price": 999,
+      "forSale": true,
+      "icon": 98824332846238,
+      "created": "2026-12-07T04:01:41.806Z",
+      "updated": "2026-12-07T04:01:41.853Z"
+    },
+    {
+      "id": 3742157557,
+      "name": "4500 Stamps",
+      "description": "4,500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 1999,
+      "forSale": true,
+      "icon": 116782961779603,
+      "created": "2026-12-09T21:23:44.938Z",
+      "updated": "2026-12-09T21:23:44.983Z"
+    },
+    {
+      "id": 3742157575,
+      "name": "GIFT: 4,500 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 4,500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 1999,
+      "forSale": true,
+      "icon": 82847818720284,
+      "created": "2026-12-09T21:23:47.224Z",
+      "updated": "2026-12-09T21:23:47.269Z"
+    },
+    {
+      "id": 3734416824,
+      "name": "Crew Revive",
+      "description": "Stands the whole crew back up where they fell.",
+      "price": 200,
+      "forSale": true,
+      "icon": 99364755376064,
+      "created": "2026-11-22T02:15:05.747Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514385,
+      "name": "60 Stamps",
+      "description": "60 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 92878141048715,
+      "created": "2026-11-22T07:29:39.955Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514400,
+      "name": "150 Stamps",
+      "description": "150 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 105403133385398,
+      "created": "2026-11-22T07:29:43.091Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514415,
+      "name": "325 Stamps",
+      "description": "325 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 132438201420658,
+      "created": "2026-11-22T07:29:46.226Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514430,
+      "name": "700 Stamps",
+      "description": "700 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 399,
+      "forSale": true,
+      "icon": 135826521497325,
+      "created": "2026-11-22T07:29:49.348Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514449,
+      "name": "1800 Stamps",
+      "description": "1,800 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 899,
+      "forSale": true,
+      "icon": 138888293396397,
+      "created": "2026-11-22T07:29:52.389Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3736019256,
+      "name": "GIFT: SUPPLY PASS",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with +$200, a first aid kit, a gas can and pistol ammo. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 124765495140068,
+      "created": "2026-11-25T05:21:29.607Z",
+      "updated": "2026-12-07T22:00:39.353Z"
+    },
+    {
+      "id": 3736019269,
+      "name": "GIFT: PRO PACK",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with +$500, a pump shotgun, 2 first aid kits, 2 gas cans and shells. Yours forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 137348087827586,
+      "created": "2026-11-25T05:21:32.637Z",
+      "updated": "2026-12-01T05:31:50.51Z"
+    },
+    {
+      "id": 3736019283,
+      "name": "GIFT: 2X MONEY",
+      "description": "A GIFT FOR ANOTHER PLAYER. You earn 2x cash on every run. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 87282371103296,
+      "created": "2026-11-25T05:21:35.664Z",
+      "updated": "2026-12-07T21:59:47.157Z"
+    },
+    {
+      "id": 3736019295,
+      "name": "GIFT: 2X HEALTH",
+      "description": "A GIFT FOR ANOTHER PLAYER. Double max health on every run. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 120939967404878,
+      "created": "2026-11-25T05:21:38.693Z",
+      "updated": "2026-12-07T22:00:14.795Z"
+    },
+    {
+      "id": 3736019312,
+      "name": "GIFT: BIG BACKPACK",
+      "description": "A GIFT FOR ANOTHER PLAYER. +5 pack slots on every run, on top of any pack you wear. Yours forever.",
+      "price": 79,
+      "forSale": true,
+      "icon": 96187372643061,
+      "created": "2026-11-25T05:21:41.668Z",
+      "updated": "2026-12-01T18:56:58.673Z"
+    },
+    {
+      "id": 3736019331,
+      "name": "GIFT: SHOTGUN",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with a pump shotgun and 24 shells. Yours forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 100525323682418,
+      "created": "2026-11-25T05:21:44.584Z",
+      "updated": "2026-12-01T18:56:29.396Z"
+    },
+    {
+      "id": 3736019352,
+      "name": "GIFT: 60 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 60 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 135502473539289,
+      "created": "2026-11-25T05:21:47.427Z",
+      "updated": "2026-11-25T05:21:47.427Z"
+    },
+    {
+      "id": 3736019368,
+      "name": "GIFT: 150 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 150 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 92093203410837,
+      "created": "2026-11-25T05:21:50.28Z",
+      "updated": "2026-11-25T05:21:50.28Z"
+    },
+    {
+      "id": 3736019381,
+      "name": "GIFT: 325 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 325 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 109646348822391,
+      "created": "2026-11-25T05:21:53.24Z",
+      "updated": "2026-11-25T05:21:53.24Z"
+    },
+    {
+      "id": 3736019395,
+      "name": "GIFT: 700 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 700 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 399,
+      "forSale": true,
+      "icon": 99414093640220,
+      "created": "2026-11-25T05:21:56.217Z",
+      "updated": "2026-11-25T05:21:56.217Z"
+    },
+    {
+      "id": 3736019409,
+      "name": "GIFT: 1,800 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 1,800 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 899,
+      "forSale": true,
+      "icon": 110092118669863,
+      "created": "2026-11-25T05:21:59.247Z",
+      "updated": "2026-11-25T05:21:59.247Z"
+    },
+    {
+      "id": 3736239519,
+      "name": "Crew Revive x2",
+      "description": "Stands your 2 downed crew back up where they fell.",
+      "price": 129,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:37.797Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3736239523,
+      "name": "Crew Revive x3",
+      "description": "Stands your 3 downed crew back up where they fell.",
+      "price": 189,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:38.166Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3736239525,
+      "name": "Crew Revive x4",
+      "description": "Stands your whole downed crew back up where they fell.",
+      "price": 249,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:38.538Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3737195061,
+      "name": "25 Stamps",
+      "description": "Tops up your balance with 25 STAMPS to spend in the lobby. Kept forever.",
+      "price": 25,
+      "forSale": true,
+      "icon": 93361260706775,
+      "created": "2026-11-28T07:48:38.899Z",
+      "updated": "2026-11-28T07:48:38.899Z"
+    },
+    {
+      "id": 3737195098,
+      "name": "50 Stamps",
+      "description": "Tops up your balance with 50 STAMPS to spend in the lobby. Kept forever.",
+      "price": 42,
+      "forSale": true,
+      "icon": 82346345125156,
+      "created": "2026-11-28T07:48:47.273Z",
+      "updated": "2026-11-28T07:48:47.273Z"
+    },
+    {
+      "id": 3737195110,
+      "name": "75 Stamps",
+      "description": "Tops up your balance with 75 STAMPS to spend in the lobby. Kept forever.",
+      "price": 57,
+      "forSale": true,
+      "icon": 123608857172291,
+      "created": "2026-11-28T07:48:49.806Z",
+      "updated": "2026-11-28T07:48:49.806Z"
+    },
+    {
+      "id": 3737195127,
+      "name": "100 Stamps",
+      "description": "Tops up your balance with 100 STAMPS to spend in the lobby. Kept forever.",
+      "price": 71,
+      "forSale": true,
+      "icon": 90155452993635,
+      "created": "2026-11-28T07:48:52.668Z",
+      "updated": "2026-11-28T07:48:52.668Z"
+    },
+    {
+      "id": 3737195143,
+      "name": "125 Stamps",
+      "description": "Tops up your balance with 125 STAMPS to spend in the lobby. Kept forever.",
+      "price": 85,
+      "forSale": true,
+      "icon": 119596186312033,
+      "created": "2026-11-28T07:48:55.596Z",
+      "updated": "2026-11-28T07:48:55.596Z"
+    },
+    {
+      "id": 3737195155,
+      "name": "175 Stamps",
+      "description": "Tops up your balance with 175 STAMPS to spend in the lobby. Kept forever.",
+      "price": 113,
+      "forSale": true,
+      "icon": 136379192597742,
+      "created": "2026-11-28T07:48:58.25Z",
+      "updated": "2026-11-28T07:48:58.25Z"
+    },
+    {
+      "id": 3737195184,
+      "name": "200 Stamps",
+      "description": "Tops up your balance with 200 STAMPS to spend in the lobby. Kept forever.",
+      "price": 128,
+      "forSale": true,
+      "icon": 80352391038060,
+      "created": "2026-11-28T07:49:04.612Z",
+      "updated": "2026-11-28T07:49:04.612Z"
+    },
+    {
+      "id": 3737195200,
+      "name": "225 Stamps",
+      "description": "Tops up your balance with 225 STAMPS to spend in the lobby. Kept forever.",
+      "price": 142,
+      "forSale": true,
+      "icon": 108108744484264,
+      "created": "2026-11-28T07:49:07.319Z",
+      "updated": "2026-11-28T07:49:07.319Z"
+    },
+    {
+      "id": 3737195213,
+      "name": "250 Stamps",
+      "description": "Tops up your balance with 250 STAMPS to spend in the lobby. Kept forever.",
+      "price": 156,
+      "forSale": true,
+      "icon": 106099227360099,
+      "created": "2026-11-28T07:49:09.992Z",
+      "updated": "2026-11-28T07:49:09.992Z"
+    },
+    {
+      "id": 3737195238,
+      "name": "275 Stamps",
+      "description": "Tops up your balance with 275 STAMPS to spend in the lobby. Kept forever.",
+      "price": 170,
+      "forSale": true,
+      "icon": 107260114693292,
+      "created": "2026-11-28T07:49:14.502Z",
+      "updated": "2026-11-28T07:49:14.502Z"
+    },
+    {
+      "id": 3737195268,
+      "name": "300 Stamps",
+      "description": "Tops up your balance with 300 STAMPS to spend in the lobby. Kept forever.",
+      "price": 185,
+      "forSale": true,
+      "icon": 124459592096687,
+      "created": "2026-11-28T07:49:22.514Z",
+      "updated": "2026-11-28T07:49:22.514Z"
+    },
+    {
+      "id": 3737195280,
+      "name": "350 Stamps",
+      "description": "Tops up your balance with 350 STAMPS to spend in the lobby. Kept forever.",
+      "price": 212,
+      "forSale": true,
+      "icon": 98502970017179,
+      "created": "2026-11-28T07:49:25.265Z",
+      "updated": "2026-11-28T07:49:25.265Z"
+    },
+    {
+      "id": 3737195318,
+      "name": "375 Stamps",
+      "description": "Tops up your balance with 375 STAMPS to spend in the lobby. Kept forever.",
+      "price": 226,
+      "forSale": true,
+      "icon": 123155406287625,
+      "created": "2026-11-28T07:49:36.822Z",
+      "updated": "2026-11-28T07:49:36.822Z"
+    },
+    {
+      "id": 3737195326,
+      "name": "400 Stamps",
+      "description": "Tops up your balance with 400 STAMPS to spend in the lobby. Kept forever.",
+      "price": 239,
+      "forSale": true,
+      "icon": 94958905481845,
+      "created": "2026-11-28T07:49:39.478Z",
+      "updated": "2026-11-28T07:49:39.478Z"
+    },
+    {
+      "id": 3737195338,
+      "name": "425 Stamps",
+      "description": "Tops up your balance with 425 STAMPS to spend in the lobby. Kept forever.",
+      "price": 252,
+      "forSale": true,
+      "icon": 138270200352672,
+      "created": "2026-11-28T07:49:42.205Z",
+      "updated": "2026-11-28T07:49:42.205Z"
+    },
+    {
+      "id": 3737195365,
+      "name": "450 Stamps",
+      "description": "Tops up your balance with 450 STAMPS to spend in the lobby. Kept forever.",
+      "price": 266,
+      "forSale": true,
+      "icon": 84799303801306,
+      "created": "2026-11-28T07:49:48.838Z",
+      "updated": "2026-11-28T07:49:48.838Z"
+    },
+    {
+      "id": 3737195377,
+      "name": "475 Stamps",
+      "description": "Tops up your balance with 475 STAMPS to spend in the lobby. Kept forever.",
+      "price": 279,
+      "forSale": true,
+      "icon": 126433188290827,
+      "created": "2026-11-28T07:49:51.667Z",
+      "updated": "2026-11-28T07:49:51.667Z"
+    },
+    {
+      "id": 3737195394,
+      "name": "500 Stamps",
+      "description": "Tops up your balance with 500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 292,
+      "forSale": true,
+      "icon": 101618025657239,
+      "created": "2026-11-28T07:49:55.641Z",
+      "updated": "2026-11-28T07:49:55.641Z"
+    },
+    {
+      "id": 3737957177,
+      "name": "Engraved Pistol",
+      "description": "Start every run with the engraved pistol, a red dot sight and 50 rounds. Yours forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 78479687939905,
+      "created": "2026-12-01T05:40:18.055Z",
+      "updated": "2026-12-01T05:40:18.055Z"
+    },
+    {
+      "id": 3737977277,
+      "name": "2x Money Next Run",
+      "description": "You earn double cash for your whole next run.",
+      "price": null,
+      "forSale": false,
+      "icon": 77852215925145,
+      "created": "2026-12-01T08:34:33.934Z",
+      "updated": "2026-12-07T22:01:08.513Z"
+    },
+    {
+      "id": 3737977294,
+      "name": "2x Health Next Run",
+      "description": "Double max health for your whole next run.",
+      "price": null,
+      "forSale": false,
+      "icon": 103121301896486,
+      "created": "2026-12-01T08:34:39.751Z",
+      "updated": "2026-12-07T22:01:30.778Z"
+    },
+    {
+      "id": 3738710502,
+      "name": "Gold AK47",
+      "description": "The Gold AK47 and 100 rifle rounds for this run only. Buy it again on your next run.",
+      "price": 99,
+      "forSale": true,
+      "icon": 124063584917861,
+      "created": "2026-12-02T21:13:19.022Z",
+      "updated": "2026-12-02T21:50:18.339Z"
+    },
+    {
+      "id": 3738710564,
+      "name": "GIFT: GOLD AK47",
+      "description": "A GIFT FOR ANOTHER PLAYER. The Gold AK47 and 100 rifle rounds for one run.",
+      "price": 99,
+      "forSale": true,
+      "icon": 96876184576583,
+      "created": "2026-12-02T21:13:26.89Z",
+      "updated": "2026-12-02T21:50:24.25Z"
+    },
+    {
+      "id": 3739736739,
+      "name": "GIFT: UFO SALVAGE x1",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 1 UFO Salvage crate. Every prize and its odds are shown in the game before you buy.",
+      "price": 39,
+      "forSale": true,
+      "icon": 89402453509974,
+      "created": "2026-12-04T21:04:28.604Z",
+      "updated": "2026-12-04T21:04:28.648Z"
+    },
+    {
+      "id": 3739736757,
+      "name": "GIFT: UFO SALVAGE x3",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 3 UFO Salvage crates. Every prize and its odds are shown in the game before you buy.",
+      "price": 99,
+      "forSale": true,
+      "icon": 114913218053730,
+      "created": "2026-12-04T21:04:31.42Z",
+      "updated": "2026-12-04T21:04:31.467Z"
+    },
+    {
+      "id": 3739736787,
+      "name": "GIFT: UFO SALVAGE x10",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 10 UFO Salvage crates. Every prize and its odds are shown in the game before you buy.",
+      "price": 299,
+      "forSale": true,
+      "icon": 109285822092620,
+      "created": "2026-12-04T21:04:34.567Z",
+      "updated": "2026-12-04T21:04:34.611Z"
+    },
+    {
+      "id": 3740483392,
+      "name": "Limited Blackout Tank",
+      "description": "THE BLACKOUT: THE MISSILE TANK, BLACKED OUT. YOURS FOREVER. ONLY 100 WILL EVER BE SOLD.",
+      "price": 999,
+      "forSale": true,
+      "icon": 74725621236421,
+      "created": "2026-12-06T01:38:11.931Z",
+      "updated": "2026-12-06T01:38:11.976Z"
+    },
+    {
+      "id": 3741014687,
+      "name": "Limited Afterglow Tank",
+      "description": "THE AFTERGLOW: THE MISSILE TANK IN SHIMMERING CANDY CHROME, GOLD TO DEEP BLUE. YOURS FOREVER. ONLY 100 WILL EVER BE SOLD.",
+      "price": 999,
+      "forSale": true,
+      "icon": 98824332846238,
+      "created": "2026-12-07T04:01:41.806Z",
+      "updated": "2026-12-07T04:01:41.853Z"
+    },
+    {
+      "id": 3742157557,
+      "name": "4500 Stamps",
+      "description": "4,500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 1999,
+      "forSale": true,
+      "icon": 116782961779603,
+      "created": "2026-12-09T21:23:44.938Z",
+      "updated": "2026-12-09T21:23:44.983Z"
+    },
+    {
+      "id": 3742157575,
+      "name": "GIFT: 4,500 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 4,500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 1999,
+      "forSale": true,
+      "icon": 82847818720284,
+      "created": "2026-12-09T21:23:47.224Z",
+      "updated": "2026-12-09T21:23:47.269Z"
+    },
+    {
+      "id": 3734416824,
+      "name": "Crew Revive",
+      "description": "Stands the whole crew back up where they fell.",
+      "price": 200,
+      "forSale": true,
+      "icon": 99364755376064,
+      "created": "2026-11-22T02:15:05.747Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514385,
+      "name": "60 Stamps",
+      "description": "60 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 92878141048715,
+      "created": "2026-11-22T07:29:39.955Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514400,
+      "name": "150 Stamps",
+      "description": "150 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 105403133385398,
+      "created": "2026-11-22T07:29:43.091Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514415,
+      "name": "325 Stamps",
+      "description": "325 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 132438201420658,
+      "created": "2026-11-22T07:29:46.226Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514430,
+      "name": "700 Stamps",
+      "description": "700 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 399,
+      "forSale": true,
+      "icon": 135826521497325,
+      "created": "2026-11-22T07:29:49.348Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3734514449,
+      "name": "1800 Stamps",
+      "description": "1,800 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 899,
+      "forSale": true,
+      "icon": 138888293396397,
+      "created": "2026-11-22T07:29:52.389Z",
+      "updated": "2026-11-25T03:22:38.846Z"
+    },
+    {
+      "id": 3736019256,
+      "name": "GIFT: SUPPLY PASS",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with +$200, a first aid kit, a gas can and pistol ammo. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 124765495140068,
+      "created": "2026-11-25T05:21:29.607Z",
+      "updated": "2026-12-07T22:00:39.353Z"
+    },
+    {
+      "id": 3736019269,
+      "name": "GIFT: PRO PACK",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with +$500, a pump shotgun, 2 first aid kits, 2 gas cans and shells. Yours forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 137348087827586,
+      "created": "2026-11-25T05:21:32.637Z",
+      "updated": "2026-12-01T05:31:50.51Z"
+    },
+    {
+      "id": 3736019283,
+      "name": "GIFT: 2X MONEY",
+      "description": "A GIFT FOR ANOTHER PLAYER. You earn 2x cash on every run. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 87282371103296,
+      "created": "2026-11-25T05:21:35.664Z",
+      "updated": "2026-12-07T21:59:47.157Z"
+    },
+    {
+      "id": 3736019295,
+      "name": "GIFT: 2X HEALTH",
+      "description": "A GIFT FOR ANOTHER PLAYER. Double max health on every run. Yours forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 120939967404878,
+      "created": "2026-11-25T05:21:38.693Z",
+      "updated": "2026-12-07T22:00:14.795Z"
+    },
+    {
+      "id": 3736019312,
+      "name": "GIFT: BIG BACKPACK",
+      "description": "A GIFT FOR ANOTHER PLAYER. +5 pack slots on every run, on top of any pack you wear. Yours forever.",
+      "price": 79,
+      "forSale": true,
+      "icon": 96187372643061,
+      "created": "2026-11-25T05:21:41.668Z",
+      "updated": "2026-12-01T18:56:58.673Z"
+    },
+    {
+      "id": 3736019331,
+      "name": "GIFT: SHOTGUN",
+      "description": "A GIFT FOR ANOTHER PLAYER. Start every run with a pump shotgun and 24 shells. Yours forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 100525323682418,
+      "created": "2026-11-25T05:21:44.584Z",
+      "updated": "2026-12-01T18:56:29.396Z"
+    },
+    {
+      "id": 3736019352,
+      "name": "GIFT: 60 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 60 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 135502473539289,
+      "created": "2026-11-25T05:21:47.427Z",
+      "updated": "2026-11-25T05:21:47.427Z"
+    },
+    {
+      "id": 3736019368,
+      "name": "GIFT: 150 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 150 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 99,
+      "forSale": true,
+      "icon": 92093203410837,
+      "created": "2026-11-25T05:21:50.28Z",
+      "updated": "2026-11-25T05:21:50.28Z"
+    },
+    {
+      "id": 3736019381,
+      "name": "GIFT: 325 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 325 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 199,
+      "forSale": true,
+      "icon": 109646348822391,
+      "created": "2026-11-25T05:21:53.24Z",
+      "updated": "2026-11-25T05:21:53.24Z"
+    },
+    {
+      "id": 3736019395,
+      "name": "GIFT: 700 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 700 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 399,
+      "forSale": true,
+      "icon": 99414093640220,
+      "created": "2026-11-25T05:21:56.217Z",
+      "updated": "2026-11-25T05:21:56.217Z"
+    },
+    {
+      "id": 3736019409,
+      "name": "GIFT: 1,800 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 1,800 STAMPS to spend on classes in the lobby. Kept forever.",
+      "price": 899,
+      "forSale": true,
+      "icon": 110092118669863,
+      "created": "2026-11-25T05:21:59.247Z",
+      "updated": "2026-11-25T05:21:59.247Z"
+    },
+    {
+      "id": 3736239519,
+      "name": "Crew Revive x2",
+      "description": "Stands your 2 downed crew back up where they fell.",
+      "price": 129,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:37.797Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3736239523,
+      "name": "Crew Revive x3",
+      "description": "Stands your 3 downed crew back up where they fell.",
+      "price": 189,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:38.166Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3736239525,
+      "name": "Crew Revive x4",
+      "description": "Stands your whole downed crew back up where they fell.",
+      "price": 249,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-25T21:05:38.538Z",
+      "updated": "2026-12-01T04:33:42.389Z"
+    },
+    {
+      "id": 3737195061,
+      "name": "25 Stamps",
+      "description": "Tops up your balance with 25 STAMPS to spend in the lobby. Kept forever.",
+      "price": 25,
+      "forSale": true,
+      "icon": 93361260706775,
+      "created": "2026-11-28T07:48:38.899Z",
+      "updated": "2026-11-28T07:48:38.899Z"
+    },
+    {
+      "id": 3737195098,
+      "name": "50 Stamps",
+      "description": "Tops up your balance with 50 STAMPS to spend in the lobby. Kept forever.",
+      "price": 42,
+      "forSale": true,
+      "icon": 82346345125156,
+      "created": "2026-11-28T07:48:47.273Z",
+      "updated": "2026-11-28T07:48:47.273Z"
+    },
+    {
+      "id": 3737195110,
+      "name": "75 Stamps",
+      "description": "Tops up your balance with 75 STAMPS to spend in the lobby. Kept forever.",
+      "price": 57,
+      "forSale": true,
+      "icon": 123608857172291,
+      "created": "2026-11-28T07:48:49.806Z",
+      "updated": "2026-11-28T07:48:49.806Z"
+    },
+    {
+      "id": 3737195127,
+      "name": "100 Stamps",
+      "description": "Tops up your balance with 100 STAMPS to spend in the lobby. Kept forever.",
+      "price": 71,
+      "forSale": true,
+      "icon": 90155452993635,
+      "created": "2026-11-28T07:48:52.668Z",
+      "updated": "2026-11-28T07:48:52.668Z"
+    },
+    {
+      "id": 3737195143,
+      "name": "125 Stamps",
+      "description": "Tops up your balance with 125 STAMPS to spend in the lobby. Kept forever.",
+      "price": 85,
+      "forSale": true,
+      "icon": 119596186312033,
+      "created": "2026-11-28T07:48:55.596Z",
+      "updated": "2026-11-28T07:48:55.596Z"
+    },
+    {
+      "id": 3737195155,
+      "name": "175 Stamps",
+      "description": "Tops up your balance with 175 STAMPS to spend in the lobby. Kept forever.",
+      "price": 113,
+      "forSale": true,
+      "icon": 136379192597742,
+      "created": "2026-11-28T07:48:58.25Z",
+      "updated": "2026-11-28T07:48:58.25Z"
+    },
+    {
+      "id": 3737195184,
+      "name": "200 Stamps",
+      "description": "Tops up your balance with 200 STAMPS to spend in the lobby. Kept forever.",
+      "price": 128,
+      "forSale": true,
+      "icon": 80352391038060,
+      "created": "2026-11-28T07:49:04.612Z",
+      "updated": "2026-11-28T07:49:04.612Z"
+    },
+    {
+      "id": 3737195200,
+      "name": "225 Stamps",
+      "description": "Tops up your balance with 225 STAMPS to spend in the lobby. Kept forever.",
+      "price": 142,
+      "forSale": true,
+      "icon": 108108744484264,
+      "created": "2026-11-28T07:49:07.319Z",
+      "updated": "2026-11-28T07:49:07.319Z"
+    },
+    {
+      "id": 3737195213,
+      "name": "250 Stamps",
+      "description": "Tops up your balance with 250 STAMPS to spend in the lobby. Kept forever.",
+      "price": 156,
+      "forSale": true,
+      "icon": 106099227360099,
+      "created": "2026-11-28T07:49:09.992Z",
+      "updated": "2026-11-28T07:49:09.992Z"
+    },
+    {
+      "id": 3737195238,
+      "name": "275 Stamps",
+      "description": "Tops up your balance with 275 STAMPS to spend in the lobby. Kept forever.",
+      "price": 170,
+      "forSale": true,
+      "icon": 107260114693292,
+      "created": "2026-11-28T07:49:14.502Z",
+      "updated": "2026-11-28T07:49:14.502Z"
+    },
+    {
+      "id": 3737195268,
+      "name": "300 Stamps",
+      "description": "Tops up your balance with 300 STAMPS to spend in the lobby. Kept forever.",
+      "price": 185,
+      "forSale": true,
+      "icon": 124459592096687,
+      "created": "2026-11-28T07:49:22.514Z",
+      "updated": "2026-11-28T07:49:22.514Z"
+    },
+    {
+      "id": 3737195280,
+      "name": "350 Stamps",
+      "description": "Tops up your balance with 350 STAMPS to spend in the lobby. Kept forever.",
+      "price": 212,
+      "forSale": true,
+      "icon": 98502970017179,
+      "created": "2026-11-28T07:49:25.265Z",
+      "updated": "2026-11-28T07:49:25.265Z"
+    },
+    {
+      "id": 3737195318,
+      "name": "375 Stamps",
+      "description": "Tops up your balance with 375 STAMPS to spend in the lobby. Kept forever.",
+      "price": 226,
+      "forSale": true,
+      "icon": 123155406287625,
+      "created": "2026-11-28T07:49:36.822Z",
+      "updated": "2026-11-28T07:49:36.822Z"
+    },
+    {
+      "id": 3737195326,
+      "name": "400 Stamps",
+      "description": "Tops up your balance with 400 STAMPS to spend in the lobby. Kept forever.",
+      "price": 239,
+      "forSale": true,
+      "icon": 94958905481845,
+      "created": "2026-11-28T07:49:39.478Z",
+      "updated": "2026-11-28T07:49:39.478Z"
+    },
+    {
+      "id": 3737195338,
+      "name": "425 Stamps",
+      "description": "Tops up your balance with 425 STAMPS to spend in the lobby. Kept forever.",
+      "price": 252,
+      "forSale": true,
+      "icon": 138270200352672,
+      "created": "2026-11-28T07:49:42.205Z",
+      "updated": "2026-11-28T07:49:42.205Z"
+    },
+    {
+      "id": 3737195365,
+      "name": "450 Stamps",
+      "description": "Tops up your balance with 450 STAMPS to spend in the lobby. Kept forever.",
+      "price": 266,
+      "forSale": true,
+      "icon": 84799303801306,
+      "created": "2026-11-28T07:49:48.838Z",
+      "updated": "2026-11-28T07:49:48.838Z"
+    },
+    {
+      "id": 3737195377,
+      "name": "475 Stamps",
+      "description": "Tops up your balance with 475 STAMPS to spend in the lobby. Kept forever.",
+      "price": 279,
+      "forSale": true,
+      "icon": 126433188290827,
+      "created": "2026-11-28T07:49:51.667Z",
+      "updated": "2026-11-28T07:49:51.667Z"
+    },
+    {
+      "id": 3737195394,
+      "name": "500 Stamps",
+      "description": "Tops up your balance with 500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 292,
+      "forSale": true,
+      "icon": 101618025657239,
+      "created": "2026-11-28T07:49:55.641Z",
+      "updated": "2026-11-28T07:49:55.641Z"
+    },
+    {
+      "id": 3737957177,
+      "name": "Engraved Pistol",
+      "description": "Start every run with the engraved pistol, a red dot sight and 50 rounds. Yours forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 78479687939905,
+      "created": "2026-12-01T05:40:18.055Z",
+      "updated": "2026-12-01T05:40:18.055Z"
+    },
+    {
+      "id": 3737977277,
+      "name": "2x Money Next Run",
+      "description": "You earn double cash for your whole next run.",
+      "price": null,
+      "forSale": false,
+      "icon": 77852215925145,
+      "created": "2026-12-01T08:34:33.934Z",
+      "updated": "2026-12-07T22:01:08.513Z"
+    },
+    {
+      "id": 3737977294,
+      "name": "2x Health Next Run",
+      "description": "Double max health for your whole next run.",
+      "price": null,
+      "forSale": false,
+      "icon": 103121301896486,
+      "created": "2026-12-01T08:34:39.751Z",
+      "updated": "2026-12-07T22:01:30.778Z"
+    },
+    {
+      "id": 3738710502,
+      "name": "Gold AK47",
+      "description": "The Gold AK47 and 100 rifle rounds for this run only. Buy it again on your next run.",
+      "price": 99,
+      "forSale": true,
+      "icon": 124063584917861,
+      "created": "2026-12-02T21:13:19.022Z",
+      "updated": "2026-12-02T21:50:18.339Z"
+    },
+    {
+      "id": 3738710564,
+      "name": "GIFT: GOLD AK47",
+      "description": "A GIFT FOR ANOTHER PLAYER. The Gold AK47 and 100 rifle rounds for one run.",
+      "price": 99,
+      "forSale": true,
+      "icon": 96876184576583,
+      "created": "2026-12-02T21:13:26.89Z",
+      "updated": "2026-12-02T21:50:24.25Z"
+    },
+    {
+      "id": 3739736739,
+      "name": "GIFT: UFO SALVAGE x1",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 1 UFO Salvage crate. Every prize and its odds are shown in the game before you buy.",
+      "price": 39,
+      "forSale": true,
+      "icon": 89402453509974,
+      "created": "2026-12-04T21:04:28.604Z",
+      "updated": "2026-12-04T21:04:28.648Z"
+    },
+    {
+      "id": 3739736757,
+      "name": "GIFT: UFO SALVAGE x3",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 3 UFO Salvage crates. Every prize and its odds are shown in the game before you buy.",
+      "price": 99,
+      "forSale": true,
+      "icon": 114913218053730,
+      "created": "2026-12-04T21:04:31.42Z",
+      "updated": "2026-12-04T21:04:31.467Z"
+    },
+    {
+      "id": 3739736787,
+      "name": "GIFT: UFO SALVAGE x10",
+      "description": "A GIFT FOR ANOTHER PLAYER. Opens 10 UFO Salvage crates. Every prize and its odds are shown in the game before you buy.",
+      "price": 299,
+      "forSale": true,
+      "icon": 109285822092620,
+      "created": "2026-12-04T21:04:34.567Z",
+      "updated": "2026-12-04T21:04:34.611Z"
+    },
+    {
+      "id": 3740483392,
+      "name": "Limited Blackout Tank",
+      "description": "THE BLACKOUT: THE MISSILE TANK, BLACKED OUT. YOURS FOREVER. ONLY 100 WILL EVER BE SOLD.",
+      "price": 999,
+      "forSale": true,
+      "icon": 74725621236421,
+      "created": "2026-12-06T01:38:11.931Z",
+      "updated": "2026-12-06T01:38:11.976Z"
+    },
+    {
+      "id": 3741014687,
+      "name": "Limited Afterglow Tank",
+      "description": "THE AFTERGLOW: THE MISSILE TANK IN SHIMMERING CANDY CHROME, GOLD TO DEEP BLUE. YOURS FOREVER. ONLY 100 WILL EVER BE SOLD.",
+      "price": 999,
+      "forSale": true,
+      "icon": 98824332846238,
+      "created": "2026-12-07T04:01:41.806Z",
+      "updated": "2026-12-07T04:01:41.853Z"
+    },
+    {
+      "id": 3742157557,
+      "name": "4500 Stamps",
+      "description": "4,500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 1999,
+      "forSale": true,
+      "icon": 116782961779603,
+      "created": "2026-12-09T21:23:44.938Z",
+      "updated": "2026-12-09T21:23:44.983Z"
+    },
+    {
+      "id": 3742157575,
+      "name": "GIFT: 4,500 STAMPS",
+      "description": "A GIFT FOR ANOTHER PLAYER. 4,500 STAMPS to spend in the lobby. Kept forever.",
+      "price": 1999,
+      "forSale": true,
+      "icon": 82847818720284,
+      "created": "2026-12-09T21:23:47.224Z",
+      "updated": "2026-12-09T21:23:47.269Z"
+    }
+  ],
+  "badges": [
+    {
+      "id": 4298318536917380,
+      "name": "Hit the Road",
+      "description": "Welcome to Road to Area 51! Climb on the truck.",
+      "enabled": true,
+      "created": "2026-11-30T21:39:38.138+00:00",
+      "updated": "2026-11-30T21:41:06.408+00:00",
+      "awarded": 6830687,
+      "winRate": 0.938,
+      "icon": 136831925431070
+    },
+    {
+      "id": 4369703947004395,
+      "name": "Made It Out",
+      "description": "Made it to Area 51 and got out alive.",
+      "enabled": true,
+      "created": "2026-11-30T21:40:34.821+00:00",
+      "updated": "2026-11-30T21:44:55.138+00:00",
+      "awarded": 1216973,
+      "winRate": 0.201,
+      "icon": 136761123929382
+    }
+  ],
+  "media": {
+    "screenshots": [
+      "https://tr.rbxcdn.com/180DAY-2d69c28c8129e3052bda57dd0ca65c9c/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-e1dc11c77c3077ec91b991e2f250f41c/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-7db270fd922f0202c47f265d4c722bd2/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-67d400c52b59bba5846bdc623485966a/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-46695de61ceec918ffbf39aa262b8ae1/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-9faabb13256062c95788cc05d700f9c5/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-defaecef41fb6295da34ecd21eab27c5/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-c5a3412ae39aaf7afc26a2bbd3dbbbf5/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-cf63c67222dac4ebbb3a0ff92f5ddde2/768/432/Image/Png/noFilter"
+    ],
+    "icon": "https://tr.rbxcdn.com/180DAY-cc6a63fbeb0cc2a3462e2447b2e195e9/512/512/Image/Png/noFilter"
+  }
+}

@@ -1,0 +1,497 @@
+{
+  "takenAt": "2026-12-11T12:44:37.789Z",
+  "game": {
+    "universeId": 10774764208,
+    "placeId": 127888232241302,
+    "name": "Anime Pixel Legends",
+    "description": "⚔️ ANIME PIXEL LEGENDS ⚔️\nSummon anime-inspired pixel heroes, build your dream team and fight through the story, raids and endless waves!\n\n⭐ 90+ heroes, from Rare all the way up to Secret and Divine\n🔥 Awaken them, gear them up and roll crests\n🐉 Team up for raid bosses, up to ABYSS difficulty\n🌍 A global World Boss that every server fights together\n💀 Boss Rush, Elemental Rush, a secret boss and Infinite Mode\n🛡️ Guilds with a guild boss, weekly quests and a guild shop\n🐾 Hatch pets and Beast Eggs, and hunt for shinies\n💰 Trade with friends or sell in the Auction House\n🥊 Challenge other players to live duels\n🎮 Auto or manual battles: fire your ultimates yourself\n💤 Earn rewards even while you're offline\n\n🆕 UPDATE 3 IS LIVE! Full update log below\n\n💬 Codes, updates and bug reports: link in the Social Links below\n👍 Like and ⭐ favorite to support the game. More heroes and updates are on the way!",
+    "creator": "FairsGames",
+    "creatorType": "Group",
+    "genre": "All",
+    "genreL1": "RPG",
+    "genreL2": "Turn-based RPG",
+    "playing": 1499975,
+    "visits": 69755383,
+    "favorites": 67160,
+    "maxPlayers": 24,
+    "created": "2026-11-05T05:55:17.95Z",
+    "updated": "2026-12-11T00:04:31.808Z",
+    "price": null,
+    "copyable": false,
+    "upVotes": 82894,
+    "downVotes": 5425,
+    "likeRatio": 0.9385749385749386
+  },
+  "passes": [
+    {
+      "id": 2074504677,
+      "name": "SKIP SUMMON ANIMATION",
+      "description": "Skip the summon animations. A Mythic still plays its cutscene. Toggle it in the summon menu.",
+      "price": 99,
+      "forSale": true,
+      "icon": 106017719795263,
+      "created": "2026-11-10T02:33:24.53Z",
+      "updated": "2026-12-01T21:12:28.504Z"
+    },
+    {
+      "id": 2094393419,
+      "name": "2x DROPS",
+      "description": "Double the chance of every equipment drop: story, raids and the secret boss.",
+      "price": 399,
+      "forSale": true,
+      "icon": 129627708163610,
+      "created": "2026-11-18T22:49:27.383Z",
+      "updated": "2026-11-21T19:38:09.133Z"
+    },
+    {
+      "id": 2075380687,
+      "name": "2x SPEED",
+      "description": "Unlocks 2x and 3x battle speed. Fights play faster everywhere except raids (they keep their own speed).",
+      "price": 149,
+      "forSale": true,
+      "icon": 80049224950234,
+      "created": "2026-11-09T17:45:23.194Z",
+      "updated": "2026-11-22T00:21:51.669Z"
+    },
+    {
+      "id": 2075926651,
+      "name": "VIP",
+      "description": "+25% gems from playing, a daily gift of 500 gems, and a gold VIP tag next to your name in chat and in raids.",
+      "price": 199,
+      "forSale": true,
+      "icon": 78549342607631,
+      "created": "2026-11-09T17:43:49.876Z",
+      "updated": "2026-11-11T07:50:10.694Z"
+    },
+    {
+      "id": 2100116130,
+      "name": "INSTANT CREST ROLL",
+      "description": "ROLL CRESTS HUNDREDS AT A TIME, INSTANTLY: THE BEST ONE IS KEPT",
+      "price": 99,
+      "forSale": true,
+      "icon": 98232673670841,
+      "created": "2026-11-29T01:35:37.051Z",
+      "updated": "2026-12-01T18:16:43.882Z"
+    },
+    {
+      "id": 2075980738,
+      "name": "BIGGER BAG",
+      "description": "+250 gear bag slots (500 in all), so you can keep more equipment.",
+      "price": 149,
+      "forSale": true,
+      "icon": 91776891903001,
+      "created": "2026-11-09T17:47:05.3Z",
+      "updated": "2026-11-11T07:50:53.463Z"
+    },
+    {
+      "id": 2075542770,
+      "name": "MORE PET STORAGE",
+      "description": "+100 pet bag slots: hold up to 200 pets instead of 100.",
+      "price": 149,
+      "forSale": true,
+      "icon": 140400325353526,
+      "created": "2026-11-09T21:46:45.942Z",
+      "updated": "2026-11-11T07:51:06.946Z"
+    },
+    {
+      "id": 2079236311,
+      "name": "HATCH ALL",
+      "description": "Hatch every egg that is ready with one tap.",
+      "price": null,
+      "forSale": false,
+      "icon": 133448903949274,
+      "created": "2026-11-11T05:08:13.379Z",
+      "updated": "2026-11-11T07:29:54.211Z"
+    }
+  ],
+  "products": [
+    {
+      "id": 3729585539,
+      "name": "300 Paid Gems",
+      "description": "300 paid gems for RANIME. Spend them on PAID x10 summons (100x luck).",
+      "price": 79,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-08T03:46:18.461Z",
+      "updated": "2026-12-03T21:33:25.063Z"
+    },
+    {
+      "id": 3729585631,
+      "name": "900 Paid Gems",
+      "description": "900 paid gems for RANIME: one PAID x10 summon (100x luck).",
+      "price": 199,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-08T03:47:00.031Z",
+      "updated": "2026-12-03T21:33:24.864Z"
+    },
+    {
+      "id": 3729585716,
+      "name": "2,000 Paid Gems",
+      "description": "2,000 paid gems for RANIME. Spend them on PAID x10 summons (100x luck).",
+      "price": 399,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-08T03:47:30.47Z",
+      "updated": "2026-12-03T21:33:25.355Z"
+    },
+    {
+      "id": 3729585802,
+      "name": "5,500 Paid Gems",
+      "description": "5,500 paid gems for RANIME. Spend them on PAID x10 summons (100x luck).",
+      "price": 999,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-08T03:48:08.983Z",
+      "updated": "2026-12-03T21:33:24.969Z"
+    },
+    {
+      "id": 3729734285,
+      "name": "Starter Bundle",
+      "description": "500 paid gems, 5,000 gems, 60 blacksmith ore and 5 crest tokens. One per account.",
+      "price": 99,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-08T17:27:22.784Z",
+      "updated": "2026-12-03T21:33:22.28Z"
+    },
+    {
+      "id": 3729734524,
+      "name": "Hero Bundle",
+      "description": "2,800 paid gems, 20,000 gems, 250 blacksmith ore and 15 crest tokens.",
+      "price": 499,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-08T17:28:26.749Z",
+      "updated": "2026-12-03T21:33:23.296Z"
+    },
+    {
+      "id": 3729734637,
+      "name": "Legend Bundle",
+      "description": "9,000 paid gems, 60,000 gems, 800 blacksmith ore and 40 crest tokens.",
+      "price": 1499,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-08T17:29:06.494Z",
+      "updated": "2026-12-03T21:33:22.971Z"
+    },
+    {
+      "id": 3730018464,
+      "name": "Revive",
+      "description": "Revive your whole team at full HP and full energy when it falls in the Boss Rush or a raid (up to 3 per run or raid). In a co-op raid one revive brings everyone back.",
+      "price": 49,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-09T17:41:02.294Z",
+      "updated": "2026-12-03T21:33:22.678Z"
+    },
+    {
+      "id": 3730280030,
+      "name": "Guild Boss Reset",
+      "description": "Resets your 3 daily guild boss tries.",
+      "price": 100,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-10T23:32:09.718Z",
+      "updated": "2026-12-03T21:33:23.388Z"
+    },
+    {
+      "id": 3730327136,
+      "name": "Skip Incubation",
+      "description": "Finish one incubating egg right away.",
+      "price": 28,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-11T05:07:12.768Z",
+      "updated": "2026-12-03T21:33:22.53Z"
+    },
+    {
+      "id": 3732928465,
+      "name": "VIP Gift",
+      "description": "A gift for a friend: they get the VIP pass. Pick who gets it with the GIFT button in the SHOP.",
+      "price": 199,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-17T22:42:06.644Z",
+      "updated": "2026-12-03T21:33:21.874Z"
+    },
+    {
+      "id": 3732928591,
+      "name": "2x Speed Gift",
+      "description": "A gift for a friend: they get the 2x SPEED pass. Pick who gets it with the GIFT button in the SHOP.",
+      "price": 149,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-17T22:42:47.336Z",
+      "updated": "2026-12-03T21:33:25.165Z"
+    },
+    {
+      "id": 3732928652,
+      "name": "Bigger Bag Gift",
+      "description": "A gift for a friend: they get the BIGGER BAG pass. Pick who gets it with the GIFT button in the SHOP.",
+      "price": 149,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-17T22:43:07.722Z",
+      "updated": "2026-12-03T21:33:24.57Z"
+    },
+    {
+      "id": 3732928711,
+      "name": "More Pet Storage Gift",
+      "description": "A gift for a friend: they get the MORE PET STORAGE pass. Pick who gets it with the GIFT button in the SHOP.",
+      "price": 149,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-17T22:43:26.085Z",
+      "updated": "2026-12-03T21:33:22.77Z"
+    },
+    {
+      "id": 3732928768,
+      "name": "Skip Summon Animation Gift",
+      "description": "A gift for a friend: they get the SKIP SUMMON ANIMATION pass. Pick who gets it with the GIFT button in the SHOP.",
+      "price": 99,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-17T22:43:43.798Z",
+      "updated": "2026-12-03T21:33:22.408Z"
+    },
+    {
+      "id": 3732928833,
+      "name": "2x Drops Gift",
+      "description": "A gift for a friend: they get the 2x DROPS pass. Pick who gets it with the GIFT button in the SHOP.",
+      "price": 399,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-17T22:44:03.119Z",
+      "updated": "2026-12-03T21:33:25.258Z"
+    },
+    {
+      "id": 3732928885,
+      "name": "Starter Bundle Gift",
+      "description": "A gift for a friend: they get the STARTER BUNDLE. Pick who gets it with the GIFT button in the SHOP.",
+      "price": 99,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-17T22:44:21.82Z",
+      "updated": "2026-12-03T21:33:22.178Z"
+    },
+    {
+      "id": 3732928969,
+      "name": "Hero Bundle Gift",
+      "description": "A gift for a friend: they get the HERO BUNDLE. Pick who gets it with the GIFT button in the SHOP.",
+      "price": 499,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-17T22:44:40.236Z",
+      "updated": "2026-12-03T21:33:23.196Z"
+    },
+    {
+      "id": 3732929059,
+      "name": "Legend Bundle Gift",
+      "description": "A gift for a friend: they get the LEGEND BUNDLE. Pick who gets it with the GIFT button in the SHOP.",
+      "price": 1499,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-17T22:44:59.11Z",
+      "updated": "2026-12-03T21:33:22.872Z"
+    },
+    {
+      "id": 3736829884,
+      "name": "White Cloak Skin",
+      "description": "The White Cloak skin for the Tempest Slime.",
+      "price": 599,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-27T06:16:05.643Z",
+      "updated": "2026-12-03T21:33:21.774Z"
+    },
+    {
+      "id": 3736830095,
+      "name": "Tempest Bundle",
+      "description": "18,000 paid gems, 120,000 gems, 30,000 ore, 500 crest tokens, the White Cloak skin and 5 Pet Capsule Tokens.",
+      "price": 1599,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-27T06:16:37.152Z",
+      "updated": "2026-12-03T21:33:22.076Z"
+    },
+    {
+      "id": 3736830247,
+      "name": "1 Capsule Token",
+      "description": "1 Pet Capsule Token.",
+      "price": 49,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-27T06:16:59.382Z",
+      "updated": "2026-12-03T21:33:25.542Z"
+    },
+    {
+      "id": 3736830407,
+      "name": "10 Capsule Tokens",
+      "description": "10 Pet Capsule Tokens.",
+      "price": 399,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-27T06:17:29.431Z",
+      "updated": "2026-12-03T21:33:25.453Z"
+    },
+    {
+      "id": 3737444037,
+      "name": "Abyssal Frost Bundle",
+      "description": "18,000 paid gems, 150,000 gems, 30,000 ore, 500 crest tokens, the 5 Abyssal Frost skins and 5 Pet Capsule Tokens.",
+      "price": 1999,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-29T01:48:24.803Z",
+      "updated": "2026-12-03T21:33:24.769Z"
+    },
+    {
+      "id": 3737444128,
+      "name": "Frost Despair Skin",
+      "description": "The Frost Despair skin for Absolute Despair.",
+      "price": 399,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-29T01:48:58.136Z",
+      "updated": "2026-12-03T21:33:24.37Z"
+    },
+    {
+      "id": 3737444189,
+      "name": "Frost Devil Skin",
+      "description": "The Frost Devil skin for Devil's Footprints.",
+      "price": 399,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-29T01:49:26.916Z",
+      "updated": "2026-12-03T21:33:24.144Z"
+    },
+    {
+      "id": 3737444233,
+      "name": "Frost Union Skin",
+      "description": "The Frost Union skin for the Anti-Magic Swordsman.",
+      "price": 399,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-29T01:49:53.099Z",
+      "updated": "2026-12-03T21:33:23.492Z"
+    },
+    {
+      "id": 3737444295,
+      "name": "Frost Overlord Skin",
+      "description": "The Frost Overlord skin for the Sorcerer King.",
+      "price": 399,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-29T01:50:21.179Z",
+      "updated": "2026-12-03T21:33:23.708Z"
+    },
+    {
+      "id": 3737444347,
+      "name": "Frost Lioness Skin",
+      "description": "The Frost Lioness skin for the Crimson Lioness.",
+      "price": 399,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-29T01:50:47.478Z",
+      "updated": "2026-12-03T21:33:23.918Z"
+    },
+    {
+      "id": 3737458021,
+      "name": "Instant Crest Roll Gift",
+      "description": "A gift for a friend: they get the INSTANT CREST ROLL pass. Pick who gets it with the GIFT button in the SHOP.",
+      "price": 99,
+      "forSale": true,
+      "icon": 103546022751049,
+      "created": "2026-11-29T03:22:39.948Z",
+      "updated": "2026-12-03T21:33:23.066Z"
+    },
+    {
+      "id": 3737458137,
+      "name": "Tempest Bundle Gift",
+      "description": "A gift for a friend: they get the TEMPEST BUNDLE. Pick who gets it with the GIFT button in the SHOP.",
+      "price": 1599,
+      "forSale": true,
+      "icon": 74313831620578,
+      "created": "2026-11-29T03:23:25.353Z",
+      "updated": "2026-12-03T21:33:21.977Z"
+    },
+    {
+      "id": 3737458188,
+      "name": "Abyssal Frost Bundle Gift",
+      "description": "A gift for a friend: they get the ABYSSAL FROST BUNDLE. Pick who gets it with the GIFT button in the SHOP.",
+      "price": 1999,
+      "forSale": true,
+      "icon": 123205761333145,
+      "created": "2026-11-29T03:23:48.74Z",
+      "updated": "2026-12-03T21:33:24.67Z"
+    },
+    {
+      "id": 3737458236,
+      "name": "White Cloak Skin Gift",
+      "description": "A gift for a friend: they get the WHITE CLOAK SKIN. Pick who gets it with the GIFT button in the SHOP.",
+      "price": 599,
+      "forSale": true,
+      "icon": 73578559898270,
+      "created": "2026-11-29T03:24:11.777Z",
+      "updated": "2026-12-03T21:33:21.671Z"
+    },
+    {
+      "id": 3737458311,
+      "name": "Frost Despair Gift",
+      "description": "A gift for a friend: they get the FROST DESPAIR skin. Pick who gets it with the GIFT button in the SHOP.",
+      "price": 399,
+      "forSale": true,
+      "icon": 76633495652502,
+      "created": "2026-11-29T03:24:32.717Z",
+      "updated": "2026-12-03T21:33:24.469Z"
+    },
+    {
+      "id": 3737458359,
+      "name": "Frost Devil Gift",
+      "description": "A gift for a friend: they get the FROST DEVIL skin. Pick who gets it with the GIFT button in the SHOP.",
+      "price": 399,
+      "forSale": true,
+      "icon": 85180443314361,
+      "created": "2026-11-29T03:24:54.416Z",
+      "updated": "2026-12-03T21:33:24.266Z"
+    },
+    {
+      "id": 3737458398,
+      "name": "Frost Union Gift",
+      "description": "A gift for a friend: they get the FROST UNION skin. Pick who gets it with the GIFT button in the SHOP.",
+      "price": 399,
+      "forSale": true,
+      "icon": 124779958530266,
+      "created": "2026-11-29T03:25:15.29Z",
+      "updated": "2026-12-03T21:33:23.596Z"
+    },
+    {
+      "id": 3737458441,
+      "name": "Frost Overlord Gift",
+      "description": "A gift for a friend: they get the FROST OVERLORD skin. Pick who gets it with the GIFT button in the SHOP.",
+      "price": 399,
+      "forSale": true,
+      "icon": 128596955361459,
+      "created": "2026-11-29T03:25:37.09Z",
+      "updated": "2026-12-03T21:33:23.803Z"
+    },
+    {
+      "id": 3737458496,
+      "name": "Frost Lioness Gift",
+      "description": "A gift for a friend: they get the FROST LIONESS skin. Pick who gets it with the GIFT button in the SHOP.",
+      "price": 399,
+      "forSale": true,
+      "icon": 102745283050051,
+      "created": "2026-11-29T03:25:58.134Z",
+      "updated": "2026-12-03T21:33:24.031Z"
+    }
+  ],
+  "badges": [],
+  "media": {
+    "screenshots": [
+      "https://tr.rbxcdn.com/180DAY-77fbc13317bffbd53bca574d6e0ad42f/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-40ed95a20769d9b28afd991ae12c9962/768/432/Image/Png/noFilter"
+    ],
+    "icon": "https://tr.rbxcdn.com/180DAY-15105051c95cacac7c0221159df255e3/512/512/Image/Png/noFilter"
+  }
+}

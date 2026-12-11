@@ -1,0 +1,5316 @@
+{
+  "takenAt": "2026-12-11T12:47:20.285Z",
+  "game": {
+    "universeId": 10773618503,
+    "placeId": 101277003916102,
+    "name": "Hyper Realistic Ragdoll",
+    "description": "Hyper realistic ragdoll physics sandbox where every punch, shot and blast makes dummies stumble, limp and fall in a different way!\n\n🎯 Real ragdoll physics: each body part reacts on its own\n🦴 Shoot a leg and they limp, break it and they crawl\n✋ Grab dummies, swing them and throw them\n🔫 Weapons and tools: Katana, Sniper, Railgun, Plasma Saber, Mega Magnet and more\n💥 Destroy everything: walls, towers, trees and cars break apart\n🌪️ Start events: Tornado, Tsunami, Meteor Rain, Black Hole, animal raids\n🐉 Wild creatures: shark, T-Rex, dragon, lion, zombies and more\n🎡 Machines and traps: giant fan, cannon, crusher, minefield, Fight Ring\n🧠 Smart dummies talk, spot danger and become your buddies\n🩹 Play medic: Body Scan, Splint, Prosthetic, heal and revive\n🚗 Vehicles: car, Monster Truck, tank, Fighter Jet, UFO and more\n🐶 Pet the cat and the dog\n🌅 Pick your map, weather and time of day\n👥 Play solo or with friends in Multiplayer\n\n🎮 Supports PC, Mobile, Tablet and Console!",
+    "creator": "Emo Playworks",
+    "creatorType": "Group",
+    "genre": "All",
+    "genreL1": "Simulation",
+    "genreL2": "Physics Sim",
+    "playing": 113023,
+    "visits": 186047566,
+    "favorites": 517899,
+    "maxPlayers": 1,
+    "created": "2026-10-29T08:44:13.696Z",
+    "updated": "2026-12-09T14:36:55.788Z",
+    "price": null,
+    "copyable": false,
+    "upVotes": 163736,
+    "downVotes": 14780,
+    "likeRatio": 0.9172063008357795
+  },
+  "passes": [
+    {
+      "id": 2060819016,
+      "name": "Everything Pass",
+      "description": "All tools and all events, plus every other pass. Does not include vehicles.",
+      "price": 699,
+      "forSale": true,
+      "icon": 113551838820367,
+      "created": "2026-10-29T11:37:09.434Z",
+      "updated": "2026-11-28T15:18:10.186Z"
+    },
+    {
+      "id": 2099822273,
+      "name": "Fighter Jet",
+      "description": "Fly the Fighter Jet, forever. It fires a machine gun and missiles. Not in the Everything Pass.",
+      "price": 549,
+      "forSale": true,
+      "icon": 80726740882949,
+      "created": "2026-11-29T16:41:45.978Z",
+      "updated": "2026-11-30T22:03:09.776Z"
+    },
+    {
+      "id": 2099981168,
+      "name": "Ultimate Pass",
+      "description": "The Everything Pass and every vehicle: all tools, all events, every other pass.",
+      "price": 1999,
+      "forSale": true,
+      "icon": 125817111728705,
+      "created": "2026-11-24T20:46:34.129Z",
+      "updated": "2026-11-30T22:03:10.849Z"
+    },
+    {
+      "id": 2062126396,
+      "name": "Battle Tank",
+      "description": "Drive the Battle Tank, forever. It rolls over things and its cannon fires. Not in the Everything Pass.",
+      "price": 399,
+      "forSale": true,
+      "icon": 99246242576398,
+      "created": "2026-10-29T11:37:02.664Z",
+      "updated": "2026-11-28T15:18:10.085Z"
+    },
+    {
+      "id": 2099537216,
+      "name": "Attack Helicopter",
+      "description": "Fly the Attack Helicopter, forever. It fires a machine gun and missiles. Not in the Everything Pass.",
+      "price": 499,
+      "forSale": true,
+      "icon": 94725586758171,
+      "created": "2026-11-24T20:02:08.161Z",
+      "updated": "2026-11-28T15:06:24.589Z"
+    },
+    {
+      "id": 2057663809,
+      "name": "Lab Controls",
+      "description": "Adds fly mode, stop time and spawning many dummies at once.",
+      "price": 69,
+      "forSale": true,
+      "icon": 111600294503359,
+      "created": "2026-10-29T11:37:06.563Z",
+      "updated": "2026-11-28T15:18:08.807Z"
+    },
+    {
+      "id": 2099135156,
+      "name": "UFO",
+      "description": "Fly the UFO, forever. Its tractor beam lifts what is under it. Not in the Everything Pass.",
+      "price": 399,
+      "forSale": true,
+      "icon": 128198605511040,
+      "created": "2026-11-24T20:02:06.89Z",
+      "updated": "2026-11-28T15:06:23.821Z"
+    },
+    {
+      "id": 2099162324,
+      "name": "Shredder Truck",
+      "description": "Drive the Shredder Truck, forever. Its front drums shred what they reach. Not in the Everything Pass.",
+      "price": 449,
+      "forSale": true,
+      "icon": 103226329914236,
+      "created": "2026-11-29T16:41:44.76Z",
+      "updated": "2026-11-30T22:03:09.011Z"
+    },
+    {
+      "id": 2058437792,
+      "name": "Plague Pack",
+      "description": "Adds the Zombie Dart. Start a Zombie Outbreak any time, 20 seconds apart.",
+      "price": 199,
+      "forSale": true,
+      "icon": 114358423675258,
+      "created": "2026-10-29T11:36:59.29Z",
+      "updated": "2026-11-28T15:18:09.749Z"
+    },
+    {
+      "id": 2057261815,
+      "name": "Heavy Pack",
+      "description": "Adds the Minigun. It spins up, then fires nonstop.",
+      "price": 79,
+      "forSale": true,
+      "icon": 71471311547724,
+      "created": "2026-10-29T11:36:56.677Z",
+      "updated": "2026-11-28T15:18:09.749Z"
+    },
+    {
+      "id": 2100071158,
+      "name": "Road Roller",
+      "description": "Drive the Road Roller, forever. Its drum flattens what it rolls over. Not in the Everything Pass.",
+      "price": 299,
+      "forSale": true,
+      "icon": 93872335403839,
+      "created": "2026-11-24T20:02:05.614Z",
+      "updated": "2026-11-28T15:06:22.276Z"
+    },
+    {
+      "id": 2057903823,
+      "name": "Monster Truck",
+      "description": "Drive the Monster Truck, forever. It rolls over things. Not in the Everything Pass.",
+      "price": 249,
+      "forSale": true,
+      "icon": 133210474593195,
+      "created": "2026-10-29T11:37:01.25Z",
+      "updated": "2026-11-28T15:18:08.68Z"
+    },
+    {
+      "id": 2058605855,
+      "name": "Demolition Pack",
+      "description": "Adds the Rocket Launcher, plus Place barrels in the Lab window.",
+      "price": 39,
+      "forSale": true,
+      "icon": 121668893552124,
+      "created": "2026-10-29T11:36:58.637Z",
+      "updated": "2026-11-28T15:18:09.971Z"
+    },
+    {
+      "id": 2058677777,
+      "name": "Endless Events",
+      "description": "Start every event any time with no charges, 20 seconds apart.",
+      "price": 299,
+      "forSale": true,
+      "icon": 131047477327662,
+      "created": "2026-10-29T11:37:08.118Z",
+      "updated": "2026-11-28T15:18:08.571Z"
+    },
+    {
+      "id": 2099207137,
+      "name": "Vehicle Pack II",
+      "description": "Drive the Road Roller, Bulldozer, UFO and Attack Helicopter, forever. If you own one of them, the Shop prices the rest. Not in the Everything Pass.",
+      "price": 1149,
+      "forSale": true,
+      "icon": 128442209058897,
+      "created": "2026-11-24T20:02:09.954Z",
+      "updated": "2026-11-28T15:06:25.13Z"
+    },
+    {
+      "id": 2057495833,
+      "name": "All Guns",
+      "description": "Unlocks every gun you earn by playing now, forever, new ones included. Special tools are sold separately.",
+      "price": 179,
+      "forSale": true,
+      "icon": 135424043800590,
+      "created": "2026-10-29T11:36:57.317Z",
+      "updated": "2026-11-30T22:04:45.559Z"
+    },
+    {
+      "id": 2058155825,
+      "name": "VIP",
+      "description": "Unlocks all KO tools now. Your tools turn gold. Adds Lab Controls with fly mode and the VIP boards.",
+      "price": 199,
+      "forSale": true,
+      "icon": 87853657003827,
+      "created": "2026-10-29T11:37:04.005Z",
+      "updated": "2026-11-28T15:18:10.085Z"
+    },
+    {
+      "id": 2098322118,
+      "name": "Vehicle Pack III",
+      "description": "Fly the Fighter Jet and drive the Shredder Truck, forever. If you own one of them, the Shop prices the rest. Not in the Everything Pass.",
+      "price": 749,
+      "forSale": true,
+      "icon": 130210360189844,
+      "created": "2026-11-29T16:41:47.351Z",
+      "updated": "2026-11-30T22:03:10.299Z"
+    },
+    {
+      "id": 2098679596,
+      "name": "Bulldozer",
+      "description": "Drive the Bulldozer, forever. Its blade pushes what is in front of it. Not in the Everything Pass.",
+      "price": 349,
+      "forSale": true,
+      "icon": 107217188386936,
+      "created": "2026-11-25T11:13:14.145Z",
+      "updated": "2026-11-28T15:06:23.034Z"
+    },
+    {
+      "id": 2058239807,
+      "name": "All Powers",
+      "description": "Unlocks every power you earn by playing now, forever, new ones included. Special tools are sold separately.",
+      "price": 149,
+      "forSale": true,
+      "icon": 93957060733069,
+      "created": "2026-10-29T11:36:59.947Z",
+      "updated": "2026-11-30T22:05:01.621Z"
+    },
+    {
+      "id": 2078834454,
+      "name": "All Medic",
+      "description": "Unlocks every medic tool now, forever, new ones included.",
+      "price": 69,
+      "forSale": true,
+      "icon": 72554443518895,
+      "created": "2026-11-11T19:04:52.221Z",
+      "updated": "2026-11-28T15:18:09.504Z"
+    },
+    {
+      "id": 2058623832,
+      "name": "Dummy Wardrobe",
+      "description": "Pick any color for your dummies' outfits and goo with the color picker. Goo: any shade but red. The basic colors stay free.",
+      "price": 49,
+      "forSale": true,
+      "icon": 85703548389937,
+      "created": "2026-10-29T11:37:00.599Z",
+      "updated": "2026-11-30T22:03:36.678Z"
+    },
+    {
+      "id": 2063755677,
+      "name": "Vehicle Pack",
+      "description": "Drive both the Monster Truck and the Battle Tank, forever. If you own one of them, buy the other alone. Not in the Everything Pass.",
+      "price": 499,
+      "forSale": true,
+      "icon": 93273807485796,
+      "created": "2026-11-01T12:54:59.03Z",
+      "updated": "2026-11-28T21:02:23.883Z"
+    },
+    {
+      "id": 2061862405,
+      "name": "All Melee",
+      "description": "Unlocks every melee tool you earn by playing now, forever, new ones included. Special tools are sold separately.",
+      "price": 99,
+      "forSale": true,
+      "icon": 91886410024592,
+      "created": "2026-10-29T11:36:56.024Z",
+      "updated": "2026-11-30T22:04:58.444Z"
+    },
+    {
+      "id": 2060765026,
+      "name": "Double KO",
+      "description": "Doubles every KO you earn. KO Boosts you buy are not doubled.",
+      "price": 129,
+      "forSale": true,
+      "icon": 104636981960919,
+      "created": "2026-10-29T11:37:05.236Z",
+      "updated": "2026-11-28T15:18:08.452Z"
+    },
+    {
+      "id": 2057465849,
+      "name": "All Throwables",
+      "description": "Unlocks every throwable now, forever, new ones included.",
+      "price": 69,
+      "forSale": true,
+      "icon": 128607443992154,
+      "created": "2026-10-29T11:36:57.971Z",
+      "updated": "2026-11-28T15:18:08.452Z"
+    }
+  ],
+  "products": [
+    {
+      "id": 3723524244,
+      "name": "All Tools 30 Min",
+      "description": "Use every tool for 30 minutes of play.",
+      "price": 39,
+      "forSale": true,
+      "icon": 84365265876089,
+      "created": "2026-10-29T11:37:12.362Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3723524427,
+      "name": "Bat",
+      "description": "Unlocks the Bat forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 79458206202594,
+      "created": "2026-10-29T11:37:49.217Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3723524489,
+      "name": "Assault Rifle",
+      "description": "Unlocks the Assault Rifle forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 97908781834285,
+      "created": "2026-10-29T11:37:59.721Z",
+      "updated": "2026-11-28T15:18:09.166Z"
+    },
+    {
+      "id": 3723524507,
+      "name": "Bow",
+      "description": "Unlocks the Bow forever.",
+      "price": 19,
+      "forSale": true,
+      "icon": 112305783816892,
+      "created": "2026-10-29T11:38:03.296Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3723524664,
+      "name": "Balloon",
+      "description": "Unlocks the Balloon forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 89628780652289,
+      "created": "2026-10-29T11:38:35.097Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3723524868,
+      "name": "Deep Freeze",
+      "description": "One charge of the Deep Freeze event.",
+      "price": 19,
+      "forSale": true,
+      "icon": 106959342851802,
+      "created": "2026-10-29T11:39:22.124Z",
+      "updated": "2026-11-28T15:18:08.58Z"
+    },
+    {
+      "id": 3723524909,
+      "name": "Black Hole",
+      "description": "One charge of the Black Hole event.",
+      "price": 35,
+      "forSale": true,
+      "icon": 111815345495673,
+      "created": "2026-10-29T11:39:30.856Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3723525122,
+      "name": "Bee Swarm",
+      "description": "One charge of the Bee Swarm event.",
+      "price": 19,
+      "forSale": true,
+      "icon": 124665505363782,
+      "created": "2026-10-29T11:40:23.098Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3726723763,
+      "name": "Boiling Water",
+      "description": "Unlocks the Boiling Water forever.",
+      "price": 39,
+      "forSale": true,
+      "icon": 125661419875129,
+      "created": "2026-11-01T17:50:10.829Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3726723788,
+      "name": "C4",
+      "description": "Unlocks the C4 forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 110931765008998,
+      "created": "2026-11-01T17:50:13.645Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3726743540,
+      "name": "Airstrike",
+      "description": "One charge of the Airstrike event.",
+      "price": 35,
+      "forSale": true,
+      "icon": 123072998649462,
+      "created": "2026-11-01T18:28:18.404Z",
+      "updated": "2026-11-28T15:18:09.051Z"
+    },
+    {
+      "id": 3728896331,
+      "name": "Crossbow",
+      "description": "Unlocks the Crossbow forever.",
+      "price": 35,
+      "forSale": true,
+      "icon": 128358066701075,
+      "created": "2026-11-06T15:03:41.097Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3728896355,
+      "name": "Burn Gel",
+      "description": "Unlocks the Burn Gel forever.",
+      "price": 29,
+      "forSale": true,
+      "icon": 81626666863261,
+      "created": "2026-11-06T15:03:46.361Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3728896364,
+      "name": "Antidote",
+      "description": "Unlocks the Antidote forever.",
+      "price": 25,
+      "forSale": true,
+      "icon": 72962387127464,
+      "created": "2026-11-06T15:03:48.376Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3728896372,
+      "name": "Bandage",
+      "description": "Unlocks the Bandage forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 105961098729535,
+      "created": "2026-11-06T15:03:50.395Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3728896377,
+      "name": "Adrenaline",
+      "description": "Unlocks the Adrenaline forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 105591766673224,
+      "created": "2026-11-06T15:03:52.203Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3728896387,
+      "name": "Chainsaw",
+      "description": "Unlocks the Chainsaw forever.",
+      "price": 149,
+      "forSale": true,
+      "icon": 85065357156405,
+      "created": "2026-11-06T15:03:53.843Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3728896394,
+      "name": "Combat Rifle",
+      "description": "Unlocks the Combat Rifle forever.",
+      "price": 69,
+      "forSale": true,
+      "icon": 96594976781277,
+      "created": "2026-11-06T15:03:55.637Z",
+      "updated": "2026-11-28T15:18:08.82Z"
+    },
+    {
+      "id": 3729422175,
+      "name": "Brick",
+      "description": "Unlocks the Brick forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 122704271871076,
+      "created": "2026-11-07T17:53:11.694Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3729422181,
+      "name": "Crowbar",
+      "description": "Unlocks the Crowbar forever.",
+      "price": 39,
+      "forSale": true,
+      "icon": 128728572020781,
+      "created": "2026-11-07T17:53:13.011Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3730457400,
+      "name": "Deep Freeze x3",
+      "description": "Three charges of the Deep Freeze event.",
+      "price": 39,
+      "forSale": true,
+      "icon": 110789372085195,
+      "created": "2026-11-11T19:05:57.034Z",
+      "updated": "2026-11-28T15:18:09.399Z"
+    },
+    {
+      "id": 3730457419,
+      "name": "Bee Swarm x3",
+      "description": "Three charges of the Bee Swarm event.",
+      "price": 39,
+      "forSale": true,
+      "icon": 139512274549164,
+      "created": "2026-11-11T19:06:03.679Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457434,
+      "name": "Bee Swarm x6",
+      "description": "Six charges of the Bee Swarm event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 90500679029054,
+      "created": "2026-11-11T19:06:06.868Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3730457539,
+      "name": "Croc Raid",
+      "description": "One charge of the Croc Raid event.",
+      "price": 25,
+      "forSale": true,
+      "icon": 99257187622321,
+      "created": "2026-11-11T19:06:34.387Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457545,
+      "name": "Croc Raid x3",
+      "description": "Three charges of the Croc Raid event.",
+      "price": 49,
+      "forSale": true,
+      "icon": 108567820115035,
+      "created": "2026-11-11T19:06:35.729Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3730457550,
+      "name": "Croc Raid x6",
+      "description": "Six charges of the Croc Raid event.",
+      "price": 89,
+      "forSale": true,
+      "icon": 123430607204892,
+      "created": "2026-11-11T19:06:37.131Z",
+      "updated": "2026-11-28T15:18:08.82Z"
+    },
+    {
+      "id": 3730457653,
+      "name": "Bear Attack",
+      "description": "One charge of the Bear Attack event.",
+      "price": 29,
+      "forSale": true,
+      "icon": 81624645672878,
+      "created": "2026-11-11T19:07:03.511Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3730457656,
+      "name": "Bear Attack x3",
+      "description": "Three charges of the Bear Attack event.",
+      "price": 59,
+      "forSale": true,
+      "icon": 106500980140902,
+      "created": "2026-11-11T19:07:04.844Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3730457663,
+      "name": "Bear Attack x6",
+      "description": "Six charges of the Bear Attack event.",
+      "price": 99,
+      "forSale": true,
+      "icon": 111099161437588,
+      "created": "2026-11-11T19:07:06.171Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3730457669,
+      "name": "Bull Run",
+      "description": "One charge of the Bull Run event.",
+      "price": 29,
+      "forSale": true,
+      "icon": 80171409816106,
+      "created": "2026-11-11T19:07:07.435Z",
+      "updated": "2026-11-28T15:18:09.051Z"
+    },
+    {
+      "id": 3730457675,
+      "name": "Bull Run x3",
+      "description": "Three charges of the Bull Run event.",
+      "price": 59,
+      "forSale": true,
+      "icon": 80881475247232,
+      "created": "2026-11-11T19:07:08.705Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457680,
+      "name": "Bull Run x6",
+      "description": "Six charges of the Bull Run event.",
+      "price": 99,
+      "forSale": true,
+      "icon": 85200939698189,
+      "created": "2026-11-11T19:07:10.007Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457692,
+      "name": "Black Hole x3",
+      "description": "Three charges of the Black Hole event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 74842926594560,
+      "created": "2026-11-11T19:07:13.336Z",
+      "updated": "2026-11-28T15:18:08.462Z"
+    },
+    {
+      "id": 3730457703,
+      "name": "Black Hole x6",
+      "description": "Six charges of the Black Hole event.",
+      "price": 119,
+      "forSale": true,
+      "icon": 134214273995101,
+      "created": "2026-11-11T19:07:16.768Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457714,
+      "name": "Airstrike x3",
+      "description": "Three charges of the Airstrike event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 102452451724655,
+      "created": "2026-11-11T19:07:20.028Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457725,
+      "name": "Airstrike x6",
+      "description": "Six charges of the Airstrike event.",
+      "price": 119,
+      "forSale": true,
+      "icon": 114423448893334,
+      "created": "2026-11-11T19:07:23.43Z",
+      "updated": "2026-11-28T15:18:09.399Z"
+    },
+    {
+      "id": 3730644195,
+      "name": "Blood Bag",
+      "description": "Unlocks the Blood Bag forever.",
+      "price": 35,
+      "forSale": true,
+      "icon": 97731478146918,
+      "created": "2026-11-12T14:16:22.894Z",
+      "updated": "2026-11-28T15:18:09.166Z"
+    },
+    {
+      "id": 3733035698,
+      "name": "Bottle",
+      "description": "Unlocks the Bottle forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 113438841039866,
+      "created": "2026-11-18T12:31:34.741Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3733035707,
+      "name": "Boomerang",
+      "description": "Unlocks the Boomerang forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 128795793449162,
+      "created": "2026-11-18T12:31:37.817Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3735837988,
+      "name": "Bounce Gun",
+      "description": "Unlocks the Bounce Gun forever.",
+      "price": 15,
+      "forSale": true,
+      "icon": 88962375816887,
+      "created": "2026-11-24T20:02:18.889Z",
+      "updated": "2026-11-28T15:06:28.695Z"
+    },
+    {
+      "id": 3735838010,
+      "name": "Bungee Cord",
+      "description": "Unlocks the Bungee Cord forever.",
+      "price": 19,
+      "forSale": true,
+      "icon": 127654279594063,
+      "created": "2026-11-24T20:02:22.088Z",
+      "updated": "2026-11-28T15:06:29.523Z"
+    },
+    {
+      "id": 3735838206,
+      "name": "Anesthetic",
+      "description": "Unlocks the Anesthetic forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 99562627538190,
+      "created": "2026-11-24T20:03:00.101Z",
+      "updated": "2026-11-28T15:06:38.84Z"
+    },
+    {
+      "id": 3735838266,
+      "name": "Cluster Bomb",
+      "description": "Unlocks the Cluster Bomb forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 76683368670837,
+      "created": "2026-11-24T20:03:12.51Z",
+      "updated": "2026-11-28T15:06:41.934Z"
+    },
+    {
+      "id": 3735838313,
+      "name": "Auto Shotgun",
+      "description": "Unlocks the Auto Shotgun forever.",
+      "price": 69,
+      "forSale": true,
+      "icon": 73200630477861,
+      "created": "2026-11-24T20:03:21.862Z",
+      "updated": "2026-11-28T15:06:45.219Z"
+    },
+    {
+      "id": 3738673710,
+      "name": "Boxing Gloves",
+      "description": "Unlocks the Boxing Gloves forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:44:55.759Z",
+      "updated": "2026-12-02T19:44:55.759Z"
+    },
+    {
+      "id": 3738673739,
+      "name": "Air Horn",
+      "description": "Unlocks the Air Horn forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:00.484Z",
+      "updated": "2026-12-02T19:45:00.484Z"
+    },
+    {
+      "id": 3738673746,
+      "name": "Dart",
+      "description": "Unlocks the Dart forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:01.397Z",
+      "updated": "2026-12-02T19:45:01.397Z"
+    },
+    {
+      "id": 3738673751,
+      "name": "Carry",
+      "description": "Unlocks the Carry forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:02.297Z",
+      "updated": "2026-12-02T19:45:02.297Z"
+    },
+    {
+      "id": 3738673761,
+      "name": "Bowling Ball",
+      "description": "Unlocks the Bowling Ball forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:04.188Z",
+      "updated": "2026-12-02T19:45:04.188Z"
+    },
+    {
+      "id": 3738673784,
+      "name": "Acid Sprayer",
+      "description": "Unlocks the Acid Sprayer forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:10.322Z",
+      "updated": "2026-12-02T19:45:10.322Z"
+    },
+    {
+      "id": 3723524244,
+      "name": "All Tools 30 Min",
+      "description": "Use every tool for 30 minutes of play.",
+      "price": 39,
+      "forSale": true,
+      "icon": 84365265876089,
+      "created": "2026-10-29T11:37:12.362Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3723524427,
+      "name": "Bat",
+      "description": "Unlocks the Bat forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 79458206202594,
+      "created": "2026-10-29T11:37:49.217Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3723524489,
+      "name": "Assault Rifle",
+      "description": "Unlocks the Assault Rifle forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 97908781834285,
+      "created": "2026-10-29T11:37:59.721Z",
+      "updated": "2026-11-28T15:18:09.166Z"
+    },
+    {
+      "id": 3723524507,
+      "name": "Bow",
+      "description": "Unlocks the Bow forever.",
+      "price": 19,
+      "forSale": true,
+      "icon": 112305783816892,
+      "created": "2026-10-29T11:38:03.296Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3723524664,
+      "name": "Balloon",
+      "description": "Unlocks the Balloon forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 89628780652289,
+      "created": "2026-10-29T11:38:35.097Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3723524868,
+      "name": "Deep Freeze",
+      "description": "One charge of the Deep Freeze event.",
+      "price": 19,
+      "forSale": true,
+      "icon": 106959342851802,
+      "created": "2026-10-29T11:39:22.124Z",
+      "updated": "2026-11-28T15:18:08.58Z"
+    },
+    {
+      "id": 3723524909,
+      "name": "Black Hole",
+      "description": "One charge of the Black Hole event.",
+      "price": 35,
+      "forSale": true,
+      "icon": 111815345495673,
+      "created": "2026-10-29T11:39:30.856Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3723525122,
+      "name": "Bee Swarm",
+      "description": "One charge of the Bee Swarm event.",
+      "price": 19,
+      "forSale": true,
+      "icon": 124665505363782,
+      "created": "2026-10-29T11:40:23.098Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3726723763,
+      "name": "Boiling Water",
+      "description": "Unlocks the Boiling Water forever.",
+      "price": 39,
+      "forSale": true,
+      "icon": 125661419875129,
+      "created": "2026-11-01T17:50:10.829Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3726723788,
+      "name": "C4",
+      "description": "Unlocks the C4 forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 110931765008998,
+      "created": "2026-11-01T17:50:13.645Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3726743540,
+      "name": "Airstrike",
+      "description": "One charge of the Airstrike event.",
+      "price": 35,
+      "forSale": true,
+      "icon": 123072998649462,
+      "created": "2026-11-01T18:28:18.404Z",
+      "updated": "2026-11-28T15:18:09.051Z"
+    },
+    {
+      "id": 3728896331,
+      "name": "Crossbow",
+      "description": "Unlocks the Crossbow forever.",
+      "price": 35,
+      "forSale": true,
+      "icon": 128358066701075,
+      "created": "2026-11-06T15:03:41.097Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3728896355,
+      "name": "Burn Gel",
+      "description": "Unlocks the Burn Gel forever.",
+      "price": 29,
+      "forSale": true,
+      "icon": 81626666863261,
+      "created": "2026-11-06T15:03:46.361Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3728896364,
+      "name": "Antidote",
+      "description": "Unlocks the Antidote forever.",
+      "price": 25,
+      "forSale": true,
+      "icon": 72962387127464,
+      "created": "2026-11-06T15:03:48.376Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3728896372,
+      "name": "Bandage",
+      "description": "Unlocks the Bandage forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 105961098729535,
+      "created": "2026-11-06T15:03:50.395Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3728896377,
+      "name": "Adrenaline",
+      "description": "Unlocks the Adrenaline forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 105591766673224,
+      "created": "2026-11-06T15:03:52.203Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3728896387,
+      "name": "Chainsaw",
+      "description": "Unlocks the Chainsaw forever.",
+      "price": 149,
+      "forSale": true,
+      "icon": 85065357156405,
+      "created": "2026-11-06T15:03:53.843Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3728896394,
+      "name": "Combat Rifle",
+      "description": "Unlocks the Combat Rifle forever.",
+      "price": 69,
+      "forSale": true,
+      "icon": 96594976781277,
+      "created": "2026-11-06T15:03:55.637Z",
+      "updated": "2026-11-28T15:18:08.82Z"
+    },
+    {
+      "id": 3729422175,
+      "name": "Brick",
+      "description": "Unlocks the Brick forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 122704271871076,
+      "created": "2026-11-07T17:53:11.694Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3729422181,
+      "name": "Crowbar",
+      "description": "Unlocks the Crowbar forever.",
+      "price": 39,
+      "forSale": true,
+      "icon": 128728572020781,
+      "created": "2026-11-07T17:53:13.011Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3730457400,
+      "name": "Deep Freeze x3",
+      "description": "Three charges of the Deep Freeze event.",
+      "price": 39,
+      "forSale": true,
+      "icon": 110789372085195,
+      "created": "2026-11-11T19:05:57.034Z",
+      "updated": "2026-11-28T15:18:09.399Z"
+    },
+    {
+      "id": 3730457419,
+      "name": "Bee Swarm x3",
+      "description": "Three charges of the Bee Swarm event.",
+      "price": 39,
+      "forSale": true,
+      "icon": 139512274549164,
+      "created": "2026-11-11T19:06:03.679Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457434,
+      "name": "Bee Swarm x6",
+      "description": "Six charges of the Bee Swarm event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 90500679029054,
+      "created": "2026-11-11T19:06:06.868Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3730457539,
+      "name": "Croc Raid",
+      "description": "One charge of the Croc Raid event.",
+      "price": 25,
+      "forSale": true,
+      "icon": 99257187622321,
+      "created": "2026-11-11T19:06:34.387Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457545,
+      "name": "Croc Raid x3",
+      "description": "Three charges of the Croc Raid event.",
+      "price": 49,
+      "forSale": true,
+      "icon": 108567820115035,
+      "created": "2026-11-11T19:06:35.729Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3730457550,
+      "name": "Croc Raid x6",
+      "description": "Six charges of the Croc Raid event.",
+      "price": 89,
+      "forSale": true,
+      "icon": 123430607204892,
+      "created": "2026-11-11T19:06:37.131Z",
+      "updated": "2026-11-28T15:18:08.82Z"
+    },
+    {
+      "id": 3730457653,
+      "name": "Bear Attack",
+      "description": "One charge of the Bear Attack event.",
+      "price": 29,
+      "forSale": true,
+      "icon": 81624645672878,
+      "created": "2026-11-11T19:07:03.511Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3730457656,
+      "name": "Bear Attack x3",
+      "description": "Three charges of the Bear Attack event.",
+      "price": 59,
+      "forSale": true,
+      "icon": 106500980140902,
+      "created": "2026-11-11T19:07:04.844Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3730457663,
+      "name": "Bear Attack x6",
+      "description": "Six charges of the Bear Attack event.",
+      "price": 99,
+      "forSale": true,
+      "icon": 111099161437588,
+      "created": "2026-11-11T19:07:06.171Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3730457669,
+      "name": "Bull Run",
+      "description": "One charge of the Bull Run event.",
+      "price": 29,
+      "forSale": true,
+      "icon": 80171409816106,
+      "created": "2026-11-11T19:07:07.435Z",
+      "updated": "2026-11-28T15:18:09.051Z"
+    },
+    {
+      "id": 3730457675,
+      "name": "Bull Run x3",
+      "description": "Three charges of the Bull Run event.",
+      "price": 59,
+      "forSale": true,
+      "icon": 80881475247232,
+      "created": "2026-11-11T19:07:08.705Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457680,
+      "name": "Bull Run x6",
+      "description": "Six charges of the Bull Run event.",
+      "price": 99,
+      "forSale": true,
+      "icon": 85200939698189,
+      "created": "2026-11-11T19:07:10.007Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457692,
+      "name": "Black Hole x3",
+      "description": "Three charges of the Black Hole event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 74842926594560,
+      "created": "2026-11-11T19:07:13.336Z",
+      "updated": "2026-11-28T15:18:08.462Z"
+    },
+    {
+      "id": 3730457703,
+      "name": "Black Hole x6",
+      "description": "Six charges of the Black Hole event.",
+      "price": 119,
+      "forSale": true,
+      "icon": 134214273995101,
+      "created": "2026-11-11T19:07:16.768Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457714,
+      "name": "Airstrike x3",
+      "description": "Three charges of the Airstrike event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 102452451724655,
+      "created": "2026-11-11T19:07:20.028Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457725,
+      "name": "Airstrike x6",
+      "description": "Six charges of the Airstrike event.",
+      "price": 119,
+      "forSale": true,
+      "icon": 114423448893334,
+      "created": "2026-11-11T19:07:23.43Z",
+      "updated": "2026-11-28T15:18:09.399Z"
+    },
+    {
+      "id": 3730644195,
+      "name": "Blood Bag",
+      "description": "Unlocks the Blood Bag forever.",
+      "price": 35,
+      "forSale": true,
+      "icon": 97731478146918,
+      "created": "2026-11-12T14:16:22.894Z",
+      "updated": "2026-11-28T15:18:09.166Z"
+    },
+    {
+      "id": 3733035698,
+      "name": "Bottle",
+      "description": "Unlocks the Bottle forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 113438841039866,
+      "created": "2026-11-18T12:31:34.741Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3733035707,
+      "name": "Boomerang",
+      "description": "Unlocks the Boomerang forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 128795793449162,
+      "created": "2026-11-18T12:31:37.817Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3735837988,
+      "name": "Bounce Gun",
+      "description": "Unlocks the Bounce Gun forever.",
+      "price": 15,
+      "forSale": true,
+      "icon": 88962375816887,
+      "created": "2026-11-24T20:02:18.889Z",
+      "updated": "2026-11-28T15:06:28.695Z"
+    },
+    {
+      "id": 3735838010,
+      "name": "Bungee Cord",
+      "description": "Unlocks the Bungee Cord forever.",
+      "price": 19,
+      "forSale": true,
+      "icon": 127654279594063,
+      "created": "2026-11-24T20:02:22.088Z",
+      "updated": "2026-11-28T15:06:29.523Z"
+    },
+    {
+      "id": 3735838206,
+      "name": "Anesthetic",
+      "description": "Unlocks the Anesthetic forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 99562627538190,
+      "created": "2026-11-24T20:03:00.101Z",
+      "updated": "2026-11-28T15:06:38.84Z"
+    },
+    {
+      "id": 3735838266,
+      "name": "Cluster Bomb",
+      "description": "Unlocks the Cluster Bomb forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 76683368670837,
+      "created": "2026-11-24T20:03:12.51Z",
+      "updated": "2026-11-28T15:06:41.934Z"
+    },
+    {
+      "id": 3735838313,
+      "name": "Auto Shotgun",
+      "description": "Unlocks the Auto Shotgun forever.",
+      "price": 69,
+      "forSale": true,
+      "icon": 73200630477861,
+      "created": "2026-11-24T20:03:21.862Z",
+      "updated": "2026-11-28T15:06:45.219Z"
+    },
+    {
+      "id": 3738673710,
+      "name": "Boxing Gloves",
+      "description": "Unlocks the Boxing Gloves forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:44:55.759Z",
+      "updated": "2026-12-02T19:44:55.759Z"
+    },
+    {
+      "id": 3738673739,
+      "name": "Air Horn",
+      "description": "Unlocks the Air Horn forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:00.484Z",
+      "updated": "2026-12-02T19:45:00.484Z"
+    },
+    {
+      "id": 3738673746,
+      "name": "Dart",
+      "description": "Unlocks the Dart forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:01.397Z",
+      "updated": "2026-12-02T19:45:01.397Z"
+    },
+    {
+      "id": 3738673751,
+      "name": "Carry",
+      "description": "Unlocks the Carry forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:02.297Z",
+      "updated": "2026-12-02T19:45:02.297Z"
+    },
+    {
+      "id": 3738673761,
+      "name": "Bowling Ball",
+      "description": "Unlocks the Bowling Ball forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:04.188Z",
+      "updated": "2026-12-02T19:45:04.188Z"
+    },
+    {
+      "id": 3738673784,
+      "name": "Acid Sprayer",
+      "description": "Unlocks the Acid Sprayer forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:10.322Z",
+      "updated": "2026-12-02T19:45:10.322Z"
+    },
+    {
+      "id": 3723524244,
+      "name": "All Tools 30 Min",
+      "description": "Use every tool for 30 minutes of play.",
+      "price": 39,
+      "forSale": true,
+      "icon": 84365265876089,
+      "created": "2026-10-29T11:37:12.362Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3723524427,
+      "name": "Bat",
+      "description": "Unlocks the Bat forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 79458206202594,
+      "created": "2026-10-29T11:37:49.217Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3723524489,
+      "name": "Assault Rifle",
+      "description": "Unlocks the Assault Rifle forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 97908781834285,
+      "created": "2026-10-29T11:37:59.721Z",
+      "updated": "2026-11-28T15:18:09.166Z"
+    },
+    {
+      "id": 3723524507,
+      "name": "Bow",
+      "description": "Unlocks the Bow forever.",
+      "price": 19,
+      "forSale": true,
+      "icon": 112305783816892,
+      "created": "2026-10-29T11:38:03.296Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3723524664,
+      "name": "Balloon",
+      "description": "Unlocks the Balloon forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 89628780652289,
+      "created": "2026-10-29T11:38:35.097Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3723524868,
+      "name": "Deep Freeze",
+      "description": "One charge of the Deep Freeze event.",
+      "price": 19,
+      "forSale": true,
+      "icon": 106959342851802,
+      "created": "2026-10-29T11:39:22.124Z",
+      "updated": "2026-11-28T15:18:08.58Z"
+    },
+    {
+      "id": 3723524909,
+      "name": "Black Hole",
+      "description": "One charge of the Black Hole event.",
+      "price": 35,
+      "forSale": true,
+      "icon": 111815345495673,
+      "created": "2026-10-29T11:39:30.856Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3723525122,
+      "name": "Bee Swarm",
+      "description": "One charge of the Bee Swarm event.",
+      "price": 19,
+      "forSale": true,
+      "icon": 124665505363782,
+      "created": "2026-10-29T11:40:23.098Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3726723763,
+      "name": "Boiling Water",
+      "description": "Unlocks the Boiling Water forever.",
+      "price": 39,
+      "forSale": true,
+      "icon": 125661419875129,
+      "created": "2026-11-01T17:50:10.829Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3726723788,
+      "name": "C4",
+      "description": "Unlocks the C4 forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 110931765008998,
+      "created": "2026-11-01T17:50:13.645Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3726743540,
+      "name": "Airstrike",
+      "description": "One charge of the Airstrike event.",
+      "price": 35,
+      "forSale": true,
+      "icon": 123072998649462,
+      "created": "2026-11-01T18:28:18.404Z",
+      "updated": "2026-11-28T15:18:09.051Z"
+    },
+    {
+      "id": 3728896331,
+      "name": "Crossbow",
+      "description": "Unlocks the Crossbow forever.",
+      "price": 35,
+      "forSale": true,
+      "icon": 128358066701075,
+      "created": "2026-11-06T15:03:41.097Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3728896355,
+      "name": "Burn Gel",
+      "description": "Unlocks the Burn Gel forever.",
+      "price": 29,
+      "forSale": true,
+      "icon": 81626666863261,
+      "created": "2026-11-06T15:03:46.361Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3728896364,
+      "name": "Antidote",
+      "description": "Unlocks the Antidote forever.",
+      "price": 25,
+      "forSale": true,
+      "icon": 72962387127464,
+      "created": "2026-11-06T15:03:48.376Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3728896372,
+      "name": "Bandage",
+      "description": "Unlocks the Bandage forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 105961098729535,
+      "created": "2026-11-06T15:03:50.395Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3728896377,
+      "name": "Adrenaline",
+      "description": "Unlocks the Adrenaline forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 105591766673224,
+      "created": "2026-11-06T15:03:52.203Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3728896387,
+      "name": "Chainsaw",
+      "description": "Unlocks the Chainsaw forever.",
+      "price": 149,
+      "forSale": true,
+      "icon": 85065357156405,
+      "created": "2026-11-06T15:03:53.843Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3728896394,
+      "name": "Combat Rifle",
+      "description": "Unlocks the Combat Rifle forever.",
+      "price": 69,
+      "forSale": true,
+      "icon": 96594976781277,
+      "created": "2026-11-06T15:03:55.637Z",
+      "updated": "2026-11-28T15:18:08.82Z"
+    },
+    {
+      "id": 3729422175,
+      "name": "Brick",
+      "description": "Unlocks the Brick forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 122704271871076,
+      "created": "2026-11-07T17:53:11.694Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3729422181,
+      "name": "Crowbar",
+      "description": "Unlocks the Crowbar forever.",
+      "price": 39,
+      "forSale": true,
+      "icon": 128728572020781,
+      "created": "2026-11-07T17:53:13.011Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3730457400,
+      "name": "Deep Freeze x3",
+      "description": "Three charges of the Deep Freeze event.",
+      "price": 39,
+      "forSale": true,
+      "icon": 110789372085195,
+      "created": "2026-11-11T19:05:57.034Z",
+      "updated": "2026-11-28T15:18:09.399Z"
+    },
+    {
+      "id": 3730457419,
+      "name": "Bee Swarm x3",
+      "description": "Three charges of the Bee Swarm event.",
+      "price": 39,
+      "forSale": true,
+      "icon": 139512274549164,
+      "created": "2026-11-11T19:06:03.679Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457434,
+      "name": "Bee Swarm x6",
+      "description": "Six charges of the Bee Swarm event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 90500679029054,
+      "created": "2026-11-11T19:06:06.868Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3730457539,
+      "name": "Croc Raid",
+      "description": "One charge of the Croc Raid event.",
+      "price": 25,
+      "forSale": true,
+      "icon": 99257187622321,
+      "created": "2026-11-11T19:06:34.387Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457545,
+      "name": "Croc Raid x3",
+      "description": "Three charges of the Croc Raid event.",
+      "price": 49,
+      "forSale": true,
+      "icon": 108567820115035,
+      "created": "2026-11-11T19:06:35.729Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3730457550,
+      "name": "Croc Raid x6",
+      "description": "Six charges of the Croc Raid event.",
+      "price": 89,
+      "forSale": true,
+      "icon": 123430607204892,
+      "created": "2026-11-11T19:06:37.131Z",
+      "updated": "2026-11-28T15:18:08.82Z"
+    },
+    {
+      "id": 3730457653,
+      "name": "Bear Attack",
+      "description": "One charge of the Bear Attack event.",
+      "price": 29,
+      "forSale": true,
+      "icon": 81624645672878,
+      "created": "2026-11-11T19:07:03.511Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3730457656,
+      "name": "Bear Attack x3",
+      "description": "Three charges of the Bear Attack event.",
+      "price": 59,
+      "forSale": true,
+      "icon": 106500980140902,
+      "created": "2026-11-11T19:07:04.844Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3730457663,
+      "name": "Bear Attack x6",
+      "description": "Six charges of the Bear Attack event.",
+      "price": 99,
+      "forSale": true,
+      "icon": 111099161437588,
+      "created": "2026-11-11T19:07:06.171Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3730457669,
+      "name": "Bull Run",
+      "description": "One charge of the Bull Run event.",
+      "price": 29,
+      "forSale": true,
+      "icon": 80171409816106,
+      "created": "2026-11-11T19:07:07.435Z",
+      "updated": "2026-11-28T15:18:09.051Z"
+    },
+    {
+      "id": 3730457675,
+      "name": "Bull Run x3",
+      "description": "Three charges of the Bull Run event.",
+      "price": 59,
+      "forSale": true,
+      "icon": 80881475247232,
+      "created": "2026-11-11T19:07:08.705Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457680,
+      "name": "Bull Run x6",
+      "description": "Six charges of the Bull Run event.",
+      "price": 99,
+      "forSale": true,
+      "icon": 85200939698189,
+      "created": "2026-11-11T19:07:10.007Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457692,
+      "name": "Black Hole x3",
+      "description": "Three charges of the Black Hole event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 74842926594560,
+      "created": "2026-11-11T19:07:13.336Z",
+      "updated": "2026-11-28T15:18:08.462Z"
+    },
+    {
+      "id": 3730457703,
+      "name": "Black Hole x6",
+      "description": "Six charges of the Black Hole event.",
+      "price": 119,
+      "forSale": true,
+      "icon": 134214273995101,
+      "created": "2026-11-11T19:07:16.768Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457714,
+      "name": "Airstrike x3",
+      "description": "Three charges of the Airstrike event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 102452451724655,
+      "created": "2026-11-11T19:07:20.028Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457725,
+      "name": "Airstrike x6",
+      "description": "Six charges of the Airstrike event.",
+      "price": 119,
+      "forSale": true,
+      "icon": 114423448893334,
+      "created": "2026-11-11T19:07:23.43Z",
+      "updated": "2026-11-28T15:18:09.399Z"
+    },
+    {
+      "id": 3730644195,
+      "name": "Blood Bag",
+      "description": "Unlocks the Blood Bag forever.",
+      "price": 35,
+      "forSale": true,
+      "icon": 97731478146918,
+      "created": "2026-11-12T14:16:22.894Z",
+      "updated": "2026-11-28T15:18:09.166Z"
+    },
+    {
+      "id": 3733035698,
+      "name": "Bottle",
+      "description": "Unlocks the Bottle forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 113438841039866,
+      "created": "2026-11-18T12:31:34.741Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3733035707,
+      "name": "Boomerang",
+      "description": "Unlocks the Boomerang forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 128795793449162,
+      "created": "2026-11-18T12:31:37.817Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3735837988,
+      "name": "Bounce Gun",
+      "description": "Unlocks the Bounce Gun forever.",
+      "price": 15,
+      "forSale": true,
+      "icon": 88962375816887,
+      "created": "2026-11-24T20:02:18.889Z",
+      "updated": "2026-11-28T15:06:28.695Z"
+    },
+    {
+      "id": 3735838010,
+      "name": "Bungee Cord",
+      "description": "Unlocks the Bungee Cord forever.",
+      "price": 19,
+      "forSale": true,
+      "icon": 127654279594063,
+      "created": "2026-11-24T20:02:22.088Z",
+      "updated": "2026-11-28T15:06:29.523Z"
+    },
+    {
+      "id": 3735838206,
+      "name": "Anesthetic",
+      "description": "Unlocks the Anesthetic forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 99562627538190,
+      "created": "2026-11-24T20:03:00.101Z",
+      "updated": "2026-11-28T15:06:38.84Z"
+    },
+    {
+      "id": 3735838266,
+      "name": "Cluster Bomb",
+      "description": "Unlocks the Cluster Bomb forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 76683368670837,
+      "created": "2026-11-24T20:03:12.51Z",
+      "updated": "2026-11-28T15:06:41.934Z"
+    },
+    {
+      "id": 3735838313,
+      "name": "Auto Shotgun",
+      "description": "Unlocks the Auto Shotgun forever.",
+      "price": 69,
+      "forSale": true,
+      "icon": 73200630477861,
+      "created": "2026-11-24T20:03:21.862Z",
+      "updated": "2026-11-28T15:06:45.219Z"
+    },
+    {
+      "id": 3738673710,
+      "name": "Boxing Gloves",
+      "description": "Unlocks the Boxing Gloves forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:44:55.759Z",
+      "updated": "2026-12-02T19:44:55.759Z"
+    },
+    {
+      "id": 3738673739,
+      "name": "Air Horn",
+      "description": "Unlocks the Air Horn forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:00.484Z",
+      "updated": "2026-12-02T19:45:00.484Z"
+    },
+    {
+      "id": 3738673746,
+      "name": "Dart",
+      "description": "Unlocks the Dart forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:01.397Z",
+      "updated": "2026-12-02T19:45:01.397Z"
+    },
+    {
+      "id": 3738673751,
+      "name": "Carry",
+      "description": "Unlocks the Carry forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:02.297Z",
+      "updated": "2026-12-02T19:45:02.297Z"
+    },
+    {
+      "id": 3738673761,
+      "name": "Bowling Ball",
+      "description": "Unlocks the Bowling Ball forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:04.188Z",
+      "updated": "2026-12-02T19:45:04.188Z"
+    },
+    {
+      "id": 3738673784,
+      "name": "Acid Sprayer",
+      "description": "Unlocks the Acid Sprayer forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:10.322Z",
+      "updated": "2026-12-02T19:45:10.322Z"
+    },
+    {
+      "id": 3723524244,
+      "name": "All Tools 30 Min",
+      "description": "Use every tool for 30 minutes of play.",
+      "price": 39,
+      "forSale": true,
+      "icon": 84365265876089,
+      "created": "2026-10-29T11:37:12.362Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3723524427,
+      "name": "Bat",
+      "description": "Unlocks the Bat forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 79458206202594,
+      "created": "2026-10-29T11:37:49.217Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3723524489,
+      "name": "Assault Rifle",
+      "description": "Unlocks the Assault Rifle forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 97908781834285,
+      "created": "2026-10-29T11:37:59.721Z",
+      "updated": "2026-11-28T15:18:09.166Z"
+    },
+    {
+      "id": 3723524507,
+      "name": "Bow",
+      "description": "Unlocks the Bow forever.",
+      "price": 19,
+      "forSale": true,
+      "icon": 112305783816892,
+      "created": "2026-10-29T11:38:03.296Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3723524664,
+      "name": "Balloon",
+      "description": "Unlocks the Balloon forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 89628780652289,
+      "created": "2026-10-29T11:38:35.097Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3723524868,
+      "name": "Deep Freeze",
+      "description": "One charge of the Deep Freeze event.",
+      "price": 19,
+      "forSale": true,
+      "icon": 106959342851802,
+      "created": "2026-10-29T11:39:22.124Z",
+      "updated": "2026-11-28T15:18:08.58Z"
+    },
+    {
+      "id": 3723524909,
+      "name": "Black Hole",
+      "description": "One charge of the Black Hole event.",
+      "price": 35,
+      "forSale": true,
+      "icon": 111815345495673,
+      "created": "2026-10-29T11:39:30.856Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3723525122,
+      "name": "Bee Swarm",
+      "description": "One charge of the Bee Swarm event.",
+      "price": 19,
+      "forSale": true,
+      "icon": 124665505363782,
+      "created": "2026-10-29T11:40:23.098Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3726723763,
+      "name": "Boiling Water",
+      "description": "Unlocks the Boiling Water forever.",
+      "price": 39,
+      "forSale": true,
+      "icon": 125661419875129,
+      "created": "2026-11-01T17:50:10.829Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3726723788,
+      "name": "C4",
+      "description": "Unlocks the C4 forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 110931765008998,
+      "created": "2026-11-01T17:50:13.645Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3726743540,
+      "name": "Airstrike",
+      "description": "One charge of the Airstrike event.",
+      "price": 35,
+      "forSale": true,
+      "icon": 123072998649462,
+      "created": "2026-11-01T18:28:18.404Z",
+      "updated": "2026-11-28T15:18:09.051Z"
+    },
+    {
+      "id": 3728896331,
+      "name": "Crossbow",
+      "description": "Unlocks the Crossbow forever.",
+      "price": 35,
+      "forSale": true,
+      "icon": 128358066701075,
+      "created": "2026-11-06T15:03:41.097Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3728896355,
+      "name": "Burn Gel",
+      "description": "Unlocks the Burn Gel forever.",
+      "price": 29,
+      "forSale": true,
+      "icon": 81626666863261,
+      "created": "2026-11-06T15:03:46.361Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3728896364,
+      "name": "Antidote",
+      "description": "Unlocks the Antidote forever.",
+      "price": 25,
+      "forSale": true,
+      "icon": 72962387127464,
+      "created": "2026-11-06T15:03:48.376Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3728896372,
+      "name": "Bandage",
+      "description": "Unlocks the Bandage forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 105961098729535,
+      "created": "2026-11-06T15:03:50.395Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3728896377,
+      "name": "Adrenaline",
+      "description": "Unlocks the Adrenaline forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 105591766673224,
+      "created": "2026-11-06T15:03:52.203Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3728896387,
+      "name": "Chainsaw",
+      "description": "Unlocks the Chainsaw forever.",
+      "price": 149,
+      "forSale": true,
+      "icon": 85065357156405,
+      "created": "2026-11-06T15:03:53.843Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3728896394,
+      "name": "Combat Rifle",
+      "description": "Unlocks the Combat Rifle forever.",
+      "price": 69,
+      "forSale": true,
+      "icon": 96594976781277,
+      "created": "2026-11-06T15:03:55.637Z",
+      "updated": "2026-11-28T15:18:08.82Z"
+    },
+    {
+      "id": 3729422175,
+      "name": "Brick",
+      "description": "Unlocks the Brick forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 122704271871076,
+      "created": "2026-11-07T17:53:11.694Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3729422181,
+      "name": "Crowbar",
+      "description": "Unlocks the Crowbar forever.",
+      "price": 39,
+      "forSale": true,
+      "icon": 128728572020781,
+      "created": "2026-11-07T17:53:13.011Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3730457400,
+      "name": "Deep Freeze x3",
+      "description": "Three charges of the Deep Freeze event.",
+      "price": 39,
+      "forSale": true,
+      "icon": 110789372085195,
+      "created": "2026-11-11T19:05:57.034Z",
+      "updated": "2026-11-28T15:18:09.399Z"
+    },
+    {
+      "id": 3730457419,
+      "name": "Bee Swarm x3",
+      "description": "Three charges of the Bee Swarm event.",
+      "price": 39,
+      "forSale": true,
+      "icon": 139512274549164,
+      "created": "2026-11-11T19:06:03.679Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457434,
+      "name": "Bee Swarm x6",
+      "description": "Six charges of the Bee Swarm event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 90500679029054,
+      "created": "2026-11-11T19:06:06.868Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3730457539,
+      "name": "Croc Raid",
+      "description": "One charge of the Croc Raid event.",
+      "price": 25,
+      "forSale": true,
+      "icon": 99257187622321,
+      "created": "2026-11-11T19:06:34.387Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457545,
+      "name": "Croc Raid x3",
+      "description": "Three charges of the Croc Raid event.",
+      "price": 49,
+      "forSale": true,
+      "icon": 108567820115035,
+      "created": "2026-11-11T19:06:35.729Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3730457550,
+      "name": "Croc Raid x6",
+      "description": "Six charges of the Croc Raid event.",
+      "price": 89,
+      "forSale": true,
+      "icon": 123430607204892,
+      "created": "2026-11-11T19:06:37.131Z",
+      "updated": "2026-11-28T15:18:08.82Z"
+    },
+    {
+      "id": 3730457653,
+      "name": "Bear Attack",
+      "description": "One charge of the Bear Attack event.",
+      "price": 29,
+      "forSale": true,
+      "icon": 81624645672878,
+      "created": "2026-11-11T19:07:03.511Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3730457656,
+      "name": "Bear Attack x3",
+      "description": "Three charges of the Bear Attack event.",
+      "price": 59,
+      "forSale": true,
+      "icon": 106500980140902,
+      "created": "2026-11-11T19:07:04.844Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3730457663,
+      "name": "Bear Attack x6",
+      "description": "Six charges of the Bear Attack event.",
+      "price": 99,
+      "forSale": true,
+      "icon": 111099161437588,
+      "created": "2026-11-11T19:07:06.171Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3730457669,
+      "name": "Bull Run",
+      "description": "One charge of the Bull Run event.",
+      "price": 29,
+      "forSale": true,
+      "icon": 80171409816106,
+      "created": "2026-11-11T19:07:07.435Z",
+      "updated": "2026-11-28T15:18:09.051Z"
+    },
+    {
+      "id": 3730457675,
+      "name": "Bull Run x3",
+      "description": "Three charges of the Bull Run event.",
+      "price": 59,
+      "forSale": true,
+      "icon": 80881475247232,
+      "created": "2026-11-11T19:07:08.705Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457680,
+      "name": "Bull Run x6",
+      "description": "Six charges of the Bull Run event.",
+      "price": 99,
+      "forSale": true,
+      "icon": 85200939698189,
+      "created": "2026-11-11T19:07:10.007Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457692,
+      "name": "Black Hole x3",
+      "description": "Three charges of the Black Hole event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 74842926594560,
+      "created": "2026-11-11T19:07:13.336Z",
+      "updated": "2026-11-28T15:18:08.462Z"
+    },
+    {
+      "id": 3730457703,
+      "name": "Black Hole x6",
+      "description": "Six charges of the Black Hole event.",
+      "price": 119,
+      "forSale": true,
+      "icon": 134214273995101,
+      "created": "2026-11-11T19:07:16.768Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457714,
+      "name": "Airstrike x3",
+      "description": "Three charges of the Airstrike event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 102452451724655,
+      "created": "2026-11-11T19:07:20.028Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457725,
+      "name": "Airstrike x6",
+      "description": "Six charges of the Airstrike event.",
+      "price": 119,
+      "forSale": true,
+      "icon": 114423448893334,
+      "created": "2026-11-11T19:07:23.43Z",
+      "updated": "2026-11-28T15:18:09.399Z"
+    },
+    {
+      "id": 3730644195,
+      "name": "Blood Bag",
+      "description": "Unlocks the Blood Bag forever.",
+      "price": 35,
+      "forSale": true,
+      "icon": 97731478146918,
+      "created": "2026-11-12T14:16:22.894Z",
+      "updated": "2026-11-28T15:18:09.166Z"
+    },
+    {
+      "id": 3733035698,
+      "name": "Bottle",
+      "description": "Unlocks the Bottle forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 113438841039866,
+      "created": "2026-11-18T12:31:34.741Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3733035707,
+      "name": "Boomerang",
+      "description": "Unlocks the Boomerang forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 128795793449162,
+      "created": "2026-11-18T12:31:37.817Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3735837988,
+      "name": "Bounce Gun",
+      "description": "Unlocks the Bounce Gun forever.",
+      "price": 15,
+      "forSale": true,
+      "icon": 88962375816887,
+      "created": "2026-11-24T20:02:18.889Z",
+      "updated": "2026-11-28T15:06:28.695Z"
+    },
+    {
+      "id": 3735838010,
+      "name": "Bungee Cord",
+      "description": "Unlocks the Bungee Cord forever.",
+      "price": 19,
+      "forSale": true,
+      "icon": 127654279594063,
+      "created": "2026-11-24T20:02:22.088Z",
+      "updated": "2026-11-28T15:06:29.523Z"
+    },
+    {
+      "id": 3735838206,
+      "name": "Anesthetic",
+      "description": "Unlocks the Anesthetic forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 99562627538190,
+      "created": "2026-11-24T20:03:00.101Z",
+      "updated": "2026-11-28T15:06:38.84Z"
+    },
+    {
+      "id": 3735838266,
+      "name": "Cluster Bomb",
+      "description": "Unlocks the Cluster Bomb forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 76683368670837,
+      "created": "2026-11-24T20:03:12.51Z",
+      "updated": "2026-11-28T15:06:41.934Z"
+    },
+    {
+      "id": 3735838313,
+      "name": "Auto Shotgun",
+      "description": "Unlocks the Auto Shotgun forever.",
+      "price": 69,
+      "forSale": true,
+      "icon": 73200630477861,
+      "created": "2026-11-24T20:03:21.862Z",
+      "updated": "2026-11-28T15:06:45.219Z"
+    },
+    {
+      "id": 3738673710,
+      "name": "Boxing Gloves",
+      "description": "Unlocks the Boxing Gloves forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:44:55.759Z",
+      "updated": "2026-12-02T19:44:55.759Z"
+    },
+    {
+      "id": 3738673739,
+      "name": "Air Horn",
+      "description": "Unlocks the Air Horn forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:00.484Z",
+      "updated": "2026-12-02T19:45:00.484Z"
+    },
+    {
+      "id": 3738673746,
+      "name": "Dart",
+      "description": "Unlocks the Dart forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:01.397Z",
+      "updated": "2026-12-02T19:45:01.397Z"
+    },
+    {
+      "id": 3738673751,
+      "name": "Carry",
+      "description": "Unlocks the Carry forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:02.297Z",
+      "updated": "2026-12-02T19:45:02.297Z"
+    },
+    {
+      "id": 3738673761,
+      "name": "Bowling Ball",
+      "description": "Unlocks the Bowling Ball forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:04.188Z",
+      "updated": "2026-12-02T19:45:04.188Z"
+    },
+    {
+      "id": 3738673784,
+      "name": "Acid Sprayer",
+      "description": "Unlocks the Acid Sprayer forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:10.322Z",
+      "updated": "2026-12-02T19:45:10.322Z"
+    },
+    {
+      "id": 3723524244,
+      "name": "All Tools 30 Min",
+      "description": "Use every tool for 30 minutes of play.",
+      "price": 39,
+      "forSale": true,
+      "icon": 84365265876089,
+      "created": "2026-10-29T11:37:12.362Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3723524427,
+      "name": "Bat",
+      "description": "Unlocks the Bat forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 79458206202594,
+      "created": "2026-10-29T11:37:49.217Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3723524489,
+      "name": "Assault Rifle",
+      "description": "Unlocks the Assault Rifle forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 97908781834285,
+      "created": "2026-10-29T11:37:59.721Z",
+      "updated": "2026-11-28T15:18:09.166Z"
+    },
+    {
+      "id": 3723524507,
+      "name": "Bow",
+      "description": "Unlocks the Bow forever.",
+      "price": 19,
+      "forSale": true,
+      "icon": 112305783816892,
+      "created": "2026-10-29T11:38:03.296Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3723524664,
+      "name": "Balloon",
+      "description": "Unlocks the Balloon forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 89628780652289,
+      "created": "2026-10-29T11:38:35.097Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3723524868,
+      "name": "Deep Freeze",
+      "description": "One charge of the Deep Freeze event.",
+      "price": 19,
+      "forSale": true,
+      "icon": 106959342851802,
+      "created": "2026-10-29T11:39:22.124Z",
+      "updated": "2026-11-28T15:18:08.58Z"
+    },
+    {
+      "id": 3723524909,
+      "name": "Black Hole",
+      "description": "One charge of the Black Hole event.",
+      "price": 35,
+      "forSale": true,
+      "icon": 111815345495673,
+      "created": "2026-10-29T11:39:30.856Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3723525122,
+      "name": "Bee Swarm",
+      "description": "One charge of the Bee Swarm event.",
+      "price": 19,
+      "forSale": true,
+      "icon": 124665505363782,
+      "created": "2026-10-29T11:40:23.098Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3726723763,
+      "name": "Boiling Water",
+      "description": "Unlocks the Boiling Water forever.",
+      "price": 39,
+      "forSale": true,
+      "icon": 125661419875129,
+      "created": "2026-11-01T17:50:10.829Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3726723788,
+      "name": "C4",
+      "description": "Unlocks the C4 forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 110931765008998,
+      "created": "2026-11-01T17:50:13.645Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3726743540,
+      "name": "Airstrike",
+      "description": "One charge of the Airstrike event.",
+      "price": 35,
+      "forSale": true,
+      "icon": 123072998649462,
+      "created": "2026-11-01T18:28:18.404Z",
+      "updated": "2026-11-28T15:18:09.051Z"
+    },
+    {
+      "id": 3728896331,
+      "name": "Crossbow",
+      "description": "Unlocks the Crossbow forever.",
+      "price": 35,
+      "forSale": true,
+      "icon": 128358066701075,
+      "created": "2026-11-06T15:03:41.097Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3728896355,
+      "name": "Burn Gel",
+      "description": "Unlocks the Burn Gel forever.",
+      "price": 29,
+      "forSale": true,
+      "icon": 81626666863261,
+      "created": "2026-11-06T15:03:46.361Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3728896364,
+      "name": "Antidote",
+      "description": "Unlocks the Antidote forever.",
+      "price": 25,
+      "forSale": true,
+      "icon": 72962387127464,
+      "created": "2026-11-06T15:03:48.376Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3728896372,
+      "name": "Bandage",
+      "description": "Unlocks the Bandage forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 105961098729535,
+      "created": "2026-11-06T15:03:50.395Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3728896377,
+      "name": "Adrenaline",
+      "description": "Unlocks the Adrenaline forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 105591766673224,
+      "created": "2026-11-06T15:03:52.203Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3728896387,
+      "name": "Chainsaw",
+      "description": "Unlocks the Chainsaw forever.",
+      "price": 149,
+      "forSale": true,
+      "icon": 85065357156405,
+      "created": "2026-11-06T15:03:53.843Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3728896394,
+      "name": "Combat Rifle",
+      "description": "Unlocks the Combat Rifle forever.",
+      "price": 69,
+      "forSale": true,
+      "icon": 96594976781277,
+      "created": "2026-11-06T15:03:55.637Z",
+      "updated": "2026-11-28T15:18:08.82Z"
+    },
+    {
+      "id": 3729422175,
+      "name": "Brick",
+      "description": "Unlocks the Brick forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 122704271871076,
+      "created": "2026-11-07T17:53:11.694Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3729422181,
+      "name": "Crowbar",
+      "description": "Unlocks the Crowbar forever.",
+      "price": 39,
+      "forSale": true,
+      "icon": 128728572020781,
+      "created": "2026-11-07T17:53:13.011Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3730457400,
+      "name": "Deep Freeze x3",
+      "description": "Three charges of the Deep Freeze event.",
+      "price": 39,
+      "forSale": true,
+      "icon": 110789372085195,
+      "created": "2026-11-11T19:05:57.034Z",
+      "updated": "2026-11-28T15:18:09.399Z"
+    },
+    {
+      "id": 3730457419,
+      "name": "Bee Swarm x3",
+      "description": "Three charges of the Bee Swarm event.",
+      "price": 39,
+      "forSale": true,
+      "icon": 139512274549164,
+      "created": "2026-11-11T19:06:03.679Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457434,
+      "name": "Bee Swarm x6",
+      "description": "Six charges of the Bee Swarm event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 90500679029054,
+      "created": "2026-11-11T19:06:06.868Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3730457539,
+      "name": "Croc Raid",
+      "description": "One charge of the Croc Raid event.",
+      "price": 25,
+      "forSale": true,
+      "icon": 99257187622321,
+      "created": "2026-11-11T19:06:34.387Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457545,
+      "name": "Croc Raid x3",
+      "description": "Three charges of the Croc Raid event.",
+      "price": 49,
+      "forSale": true,
+      "icon": 108567820115035,
+      "created": "2026-11-11T19:06:35.729Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3730457550,
+      "name": "Croc Raid x6",
+      "description": "Six charges of the Croc Raid event.",
+      "price": 89,
+      "forSale": true,
+      "icon": 123430607204892,
+      "created": "2026-11-11T19:06:37.131Z",
+      "updated": "2026-11-28T15:18:08.82Z"
+    },
+    {
+      "id": 3730457653,
+      "name": "Bear Attack",
+      "description": "One charge of the Bear Attack event.",
+      "price": 29,
+      "forSale": true,
+      "icon": 81624645672878,
+      "created": "2026-11-11T19:07:03.511Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3730457656,
+      "name": "Bear Attack x3",
+      "description": "Three charges of the Bear Attack event.",
+      "price": 59,
+      "forSale": true,
+      "icon": 106500980140902,
+      "created": "2026-11-11T19:07:04.844Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3730457663,
+      "name": "Bear Attack x6",
+      "description": "Six charges of the Bear Attack event.",
+      "price": 99,
+      "forSale": true,
+      "icon": 111099161437588,
+      "created": "2026-11-11T19:07:06.171Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3730457669,
+      "name": "Bull Run",
+      "description": "One charge of the Bull Run event.",
+      "price": 29,
+      "forSale": true,
+      "icon": 80171409816106,
+      "created": "2026-11-11T19:07:07.435Z",
+      "updated": "2026-11-28T15:18:09.051Z"
+    },
+    {
+      "id": 3730457675,
+      "name": "Bull Run x3",
+      "description": "Three charges of the Bull Run event.",
+      "price": 59,
+      "forSale": true,
+      "icon": 80881475247232,
+      "created": "2026-11-11T19:07:08.705Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457680,
+      "name": "Bull Run x6",
+      "description": "Six charges of the Bull Run event.",
+      "price": 99,
+      "forSale": true,
+      "icon": 85200939698189,
+      "created": "2026-11-11T19:07:10.007Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457692,
+      "name": "Black Hole x3",
+      "description": "Three charges of the Black Hole event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 74842926594560,
+      "created": "2026-11-11T19:07:13.336Z",
+      "updated": "2026-11-28T15:18:08.462Z"
+    },
+    {
+      "id": 3730457703,
+      "name": "Black Hole x6",
+      "description": "Six charges of the Black Hole event.",
+      "price": 119,
+      "forSale": true,
+      "icon": 134214273995101,
+      "created": "2026-11-11T19:07:16.768Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457714,
+      "name": "Airstrike x3",
+      "description": "Three charges of the Airstrike event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 102452451724655,
+      "created": "2026-11-11T19:07:20.028Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457725,
+      "name": "Airstrike x6",
+      "description": "Six charges of the Airstrike event.",
+      "price": 119,
+      "forSale": true,
+      "icon": 114423448893334,
+      "created": "2026-11-11T19:07:23.43Z",
+      "updated": "2026-11-28T15:18:09.399Z"
+    },
+    {
+      "id": 3730644195,
+      "name": "Blood Bag",
+      "description": "Unlocks the Blood Bag forever.",
+      "price": 35,
+      "forSale": true,
+      "icon": 97731478146918,
+      "created": "2026-11-12T14:16:22.894Z",
+      "updated": "2026-11-28T15:18:09.166Z"
+    },
+    {
+      "id": 3733035698,
+      "name": "Bottle",
+      "description": "Unlocks the Bottle forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 113438841039866,
+      "created": "2026-11-18T12:31:34.741Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3733035707,
+      "name": "Boomerang",
+      "description": "Unlocks the Boomerang forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 128795793449162,
+      "created": "2026-11-18T12:31:37.817Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3735837988,
+      "name": "Bounce Gun",
+      "description": "Unlocks the Bounce Gun forever.",
+      "price": 15,
+      "forSale": true,
+      "icon": 88962375816887,
+      "created": "2026-11-24T20:02:18.889Z",
+      "updated": "2026-11-28T15:06:28.695Z"
+    },
+    {
+      "id": 3735838010,
+      "name": "Bungee Cord",
+      "description": "Unlocks the Bungee Cord forever.",
+      "price": 19,
+      "forSale": true,
+      "icon": 127654279594063,
+      "created": "2026-11-24T20:02:22.088Z",
+      "updated": "2026-11-28T15:06:29.523Z"
+    },
+    {
+      "id": 3735838206,
+      "name": "Anesthetic",
+      "description": "Unlocks the Anesthetic forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 99562627538190,
+      "created": "2026-11-24T20:03:00.101Z",
+      "updated": "2026-11-28T15:06:38.84Z"
+    },
+    {
+      "id": 3735838266,
+      "name": "Cluster Bomb",
+      "description": "Unlocks the Cluster Bomb forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 76683368670837,
+      "created": "2026-11-24T20:03:12.51Z",
+      "updated": "2026-11-28T15:06:41.934Z"
+    },
+    {
+      "id": 3735838313,
+      "name": "Auto Shotgun",
+      "description": "Unlocks the Auto Shotgun forever.",
+      "price": 69,
+      "forSale": true,
+      "icon": 73200630477861,
+      "created": "2026-11-24T20:03:21.862Z",
+      "updated": "2026-11-28T15:06:45.219Z"
+    },
+    {
+      "id": 3738673710,
+      "name": "Boxing Gloves",
+      "description": "Unlocks the Boxing Gloves forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:44:55.759Z",
+      "updated": "2026-12-02T19:44:55.759Z"
+    },
+    {
+      "id": 3738673739,
+      "name": "Air Horn",
+      "description": "Unlocks the Air Horn forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:00.484Z",
+      "updated": "2026-12-02T19:45:00.484Z"
+    },
+    {
+      "id": 3738673746,
+      "name": "Dart",
+      "description": "Unlocks the Dart forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:01.397Z",
+      "updated": "2026-12-02T19:45:01.397Z"
+    },
+    {
+      "id": 3738673751,
+      "name": "Carry",
+      "description": "Unlocks the Carry forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:02.297Z",
+      "updated": "2026-12-02T19:45:02.297Z"
+    },
+    {
+      "id": 3738673761,
+      "name": "Bowling Ball",
+      "description": "Unlocks the Bowling Ball forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:04.188Z",
+      "updated": "2026-12-02T19:45:04.188Z"
+    },
+    {
+      "id": 3738673784,
+      "name": "Acid Sprayer",
+      "description": "Unlocks the Acid Sprayer forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:10.322Z",
+      "updated": "2026-12-02T19:45:10.322Z"
+    },
+    {
+      "id": 3723524244,
+      "name": "All Tools 30 Min",
+      "description": "Use every tool for 30 minutes of play.",
+      "price": 39,
+      "forSale": true,
+      "icon": 84365265876089,
+      "created": "2026-10-29T11:37:12.362Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3723524427,
+      "name": "Bat",
+      "description": "Unlocks the Bat forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 79458206202594,
+      "created": "2026-10-29T11:37:49.217Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3723524489,
+      "name": "Assault Rifle",
+      "description": "Unlocks the Assault Rifle forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 97908781834285,
+      "created": "2026-10-29T11:37:59.721Z",
+      "updated": "2026-11-28T15:18:09.166Z"
+    },
+    {
+      "id": 3723524507,
+      "name": "Bow",
+      "description": "Unlocks the Bow forever.",
+      "price": 19,
+      "forSale": true,
+      "icon": 112305783816892,
+      "created": "2026-10-29T11:38:03.296Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3723524664,
+      "name": "Balloon",
+      "description": "Unlocks the Balloon forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 89628780652289,
+      "created": "2026-10-29T11:38:35.097Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3723524868,
+      "name": "Deep Freeze",
+      "description": "One charge of the Deep Freeze event.",
+      "price": 19,
+      "forSale": true,
+      "icon": 106959342851802,
+      "created": "2026-10-29T11:39:22.124Z",
+      "updated": "2026-11-28T15:18:08.58Z"
+    },
+    {
+      "id": 3723524909,
+      "name": "Black Hole",
+      "description": "One charge of the Black Hole event.",
+      "price": 35,
+      "forSale": true,
+      "icon": 111815345495673,
+      "created": "2026-10-29T11:39:30.856Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3723525122,
+      "name": "Bee Swarm",
+      "description": "One charge of the Bee Swarm event.",
+      "price": 19,
+      "forSale": true,
+      "icon": 124665505363782,
+      "created": "2026-10-29T11:40:23.098Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3726723763,
+      "name": "Boiling Water",
+      "description": "Unlocks the Boiling Water forever.",
+      "price": 39,
+      "forSale": true,
+      "icon": 125661419875129,
+      "created": "2026-11-01T17:50:10.829Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3726723788,
+      "name": "C4",
+      "description": "Unlocks the C4 forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 110931765008998,
+      "created": "2026-11-01T17:50:13.645Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3726743540,
+      "name": "Airstrike",
+      "description": "One charge of the Airstrike event.",
+      "price": 35,
+      "forSale": true,
+      "icon": 123072998649462,
+      "created": "2026-11-01T18:28:18.404Z",
+      "updated": "2026-11-28T15:18:09.051Z"
+    },
+    {
+      "id": 3728896331,
+      "name": "Crossbow",
+      "description": "Unlocks the Crossbow forever.",
+      "price": 35,
+      "forSale": true,
+      "icon": 128358066701075,
+      "created": "2026-11-06T15:03:41.097Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3728896355,
+      "name": "Burn Gel",
+      "description": "Unlocks the Burn Gel forever.",
+      "price": 29,
+      "forSale": true,
+      "icon": 81626666863261,
+      "created": "2026-11-06T15:03:46.361Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3728896364,
+      "name": "Antidote",
+      "description": "Unlocks the Antidote forever.",
+      "price": 25,
+      "forSale": true,
+      "icon": 72962387127464,
+      "created": "2026-11-06T15:03:48.376Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3728896372,
+      "name": "Bandage",
+      "description": "Unlocks the Bandage forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 105961098729535,
+      "created": "2026-11-06T15:03:50.395Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3728896377,
+      "name": "Adrenaline",
+      "description": "Unlocks the Adrenaline forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 105591766673224,
+      "created": "2026-11-06T15:03:52.203Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3728896387,
+      "name": "Chainsaw",
+      "description": "Unlocks the Chainsaw forever.",
+      "price": 149,
+      "forSale": true,
+      "icon": 85065357156405,
+      "created": "2026-11-06T15:03:53.843Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3728896394,
+      "name": "Combat Rifle",
+      "description": "Unlocks the Combat Rifle forever.",
+      "price": 69,
+      "forSale": true,
+      "icon": 96594976781277,
+      "created": "2026-11-06T15:03:55.637Z",
+      "updated": "2026-11-28T15:18:08.82Z"
+    },
+    {
+      "id": 3729422175,
+      "name": "Brick",
+      "description": "Unlocks the Brick forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 122704271871076,
+      "created": "2026-11-07T17:53:11.694Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3729422181,
+      "name": "Crowbar",
+      "description": "Unlocks the Crowbar forever.",
+      "price": 39,
+      "forSale": true,
+      "icon": 128728572020781,
+      "created": "2026-11-07T17:53:13.011Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3730457400,
+      "name": "Deep Freeze x3",
+      "description": "Three charges of the Deep Freeze event.",
+      "price": 39,
+      "forSale": true,
+      "icon": 110789372085195,
+      "created": "2026-11-11T19:05:57.034Z",
+      "updated": "2026-11-28T15:18:09.399Z"
+    },
+    {
+      "id": 3730457419,
+      "name": "Bee Swarm x3",
+      "description": "Three charges of the Bee Swarm event.",
+      "price": 39,
+      "forSale": true,
+      "icon": 139512274549164,
+      "created": "2026-11-11T19:06:03.679Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457434,
+      "name": "Bee Swarm x6",
+      "description": "Six charges of the Bee Swarm event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 90500679029054,
+      "created": "2026-11-11T19:06:06.868Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3730457539,
+      "name": "Croc Raid",
+      "description": "One charge of the Croc Raid event.",
+      "price": 25,
+      "forSale": true,
+      "icon": 99257187622321,
+      "created": "2026-11-11T19:06:34.387Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457545,
+      "name": "Croc Raid x3",
+      "description": "Three charges of the Croc Raid event.",
+      "price": 49,
+      "forSale": true,
+      "icon": 108567820115035,
+      "created": "2026-11-11T19:06:35.729Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3730457550,
+      "name": "Croc Raid x6",
+      "description": "Six charges of the Croc Raid event.",
+      "price": 89,
+      "forSale": true,
+      "icon": 123430607204892,
+      "created": "2026-11-11T19:06:37.131Z",
+      "updated": "2026-11-28T15:18:08.82Z"
+    },
+    {
+      "id": 3730457653,
+      "name": "Bear Attack",
+      "description": "One charge of the Bear Attack event.",
+      "price": 29,
+      "forSale": true,
+      "icon": 81624645672878,
+      "created": "2026-11-11T19:07:03.511Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3730457656,
+      "name": "Bear Attack x3",
+      "description": "Three charges of the Bear Attack event.",
+      "price": 59,
+      "forSale": true,
+      "icon": 106500980140902,
+      "created": "2026-11-11T19:07:04.844Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3730457663,
+      "name": "Bear Attack x6",
+      "description": "Six charges of the Bear Attack event.",
+      "price": 99,
+      "forSale": true,
+      "icon": 111099161437588,
+      "created": "2026-11-11T19:07:06.171Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3730457669,
+      "name": "Bull Run",
+      "description": "One charge of the Bull Run event.",
+      "price": 29,
+      "forSale": true,
+      "icon": 80171409816106,
+      "created": "2026-11-11T19:07:07.435Z",
+      "updated": "2026-11-28T15:18:09.051Z"
+    },
+    {
+      "id": 3730457675,
+      "name": "Bull Run x3",
+      "description": "Three charges of the Bull Run event.",
+      "price": 59,
+      "forSale": true,
+      "icon": 80881475247232,
+      "created": "2026-11-11T19:07:08.705Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457680,
+      "name": "Bull Run x6",
+      "description": "Six charges of the Bull Run event.",
+      "price": 99,
+      "forSale": true,
+      "icon": 85200939698189,
+      "created": "2026-11-11T19:07:10.007Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457692,
+      "name": "Black Hole x3",
+      "description": "Three charges of the Black Hole event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 74842926594560,
+      "created": "2026-11-11T19:07:13.336Z",
+      "updated": "2026-11-28T15:18:08.462Z"
+    },
+    {
+      "id": 3730457703,
+      "name": "Black Hole x6",
+      "description": "Six charges of the Black Hole event.",
+      "price": 119,
+      "forSale": true,
+      "icon": 134214273995101,
+      "created": "2026-11-11T19:07:16.768Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457714,
+      "name": "Airstrike x3",
+      "description": "Three charges of the Airstrike event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 102452451724655,
+      "created": "2026-11-11T19:07:20.028Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457725,
+      "name": "Airstrike x6",
+      "description": "Six charges of the Airstrike event.",
+      "price": 119,
+      "forSale": true,
+      "icon": 114423448893334,
+      "created": "2026-11-11T19:07:23.43Z",
+      "updated": "2026-11-28T15:18:09.399Z"
+    },
+    {
+      "id": 3730644195,
+      "name": "Blood Bag",
+      "description": "Unlocks the Blood Bag forever.",
+      "price": 35,
+      "forSale": true,
+      "icon": 97731478146918,
+      "created": "2026-11-12T14:16:22.894Z",
+      "updated": "2026-11-28T15:18:09.166Z"
+    },
+    {
+      "id": 3733035698,
+      "name": "Bottle",
+      "description": "Unlocks the Bottle forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 113438841039866,
+      "created": "2026-11-18T12:31:34.741Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3733035707,
+      "name": "Boomerang",
+      "description": "Unlocks the Boomerang forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 128795793449162,
+      "created": "2026-11-18T12:31:37.817Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3735837988,
+      "name": "Bounce Gun",
+      "description": "Unlocks the Bounce Gun forever.",
+      "price": 15,
+      "forSale": true,
+      "icon": 88962375816887,
+      "created": "2026-11-24T20:02:18.889Z",
+      "updated": "2026-11-28T15:06:28.695Z"
+    },
+    {
+      "id": 3735838010,
+      "name": "Bungee Cord",
+      "description": "Unlocks the Bungee Cord forever.",
+      "price": 19,
+      "forSale": true,
+      "icon": 127654279594063,
+      "created": "2026-11-24T20:02:22.088Z",
+      "updated": "2026-11-28T15:06:29.523Z"
+    },
+    {
+      "id": 3735838206,
+      "name": "Anesthetic",
+      "description": "Unlocks the Anesthetic forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 99562627538190,
+      "created": "2026-11-24T20:03:00.101Z",
+      "updated": "2026-11-28T15:06:38.84Z"
+    },
+    {
+      "id": 3735838266,
+      "name": "Cluster Bomb",
+      "description": "Unlocks the Cluster Bomb forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 76683368670837,
+      "created": "2026-11-24T20:03:12.51Z",
+      "updated": "2026-11-28T15:06:41.934Z"
+    },
+    {
+      "id": 3735838313,
+      "name": "Auto Shotgun",
+      "description": "Unlocks the Auto Shotgun forever.",
+      "price": 69,
+      "forSale": true,
+      "icon": 73200630477861,
+      "created": "2026-11-24T20:03:21.862Z",
+      "updated": "2026-11-28T15:06:45.219Z"
+    },
+    {
+      "id": 3738673710,
+      "name": "Boxing Gloves",
+      "description": "Unlocks the Boxing Gloves forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:44:55.759Z",
+      "updated": "2026-12-02T19:44:55.759Z"
+    },
+    {
+      "id": 3738673739,
+      "name": "Air Horn",
+      "description": "Unlocks the Air Horn forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:00.484Z",
+      "updated": "2026-12-02T19:45:00.484Z"
+    },
+    {
+      "id": 3738673746,
+      "name": "Dart",
+      "description": "Unlocks the Dart forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:01.397Z",
+      "updated": "2026-12-02T19:45:01.397Z"
+    },
+    {
+      "id": 3738673751,
+      "name": "Carry",
+      "description": "Unlocks the Carry forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:02.297Z",
+      "updated": "2026-12-02T19:45:02.297Z"
+    },
+    {
+      "id": 3738673761,
+      "name": "Bowling Ball",
+      "description": "Unlocks the Bowling Ball forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:04.188Z",
+      "updated": "2026-12-02T19:45:04.188Z"
+    },
+    {
+      "id": 3738673784,
+      "name": "Acid Sprayer",
+      "description": "Unlocks the Acid Sprayer forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:10.322Z",
+      "updated": "2026-12-02T19:45:10.322Z"
+    },
+    {
+      "id": 3723524244,
+      "name": "All Tools 30 Min",
+      "description": "Use every tool for 30 minutes of play.",
+      "price": 39,
+      "forSale": true,
+      "icon": 84365265876089,
+      "created": "2026-10-29T11:37:12.362Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3723524427,
+      "name": "Bat",
+      "description": "Unlocks the Bat forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 79458206202594,
+      "created": "2026-10-29T11:37:49.217Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3723524489,
+      "name": "Assault Rifle",
+      "description": "Unlocks the Assault Rifle forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 97908781834285,
+      "created": "2026-10-29T11:37:59.721Z",
+      "updated": "2026-11-28T15:18:09.166Z"
+    },
+    {
+      "id": 3723524507,
+      "name": "Bow",
+      "description": "Unlocks the Bow forever.",
+      "price": 19,
+      "forSale": true,
+      "icon": 112305783816892,
+      "created": "2026-10-29T11:38:03.296Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3723524664,
+      "name": "Balloon",
+      "description": "Unlocks the Balloon forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 89628780652289,
+      "created": "2026-10-29T11:38:35.097Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3723524868,
+      "name": "Deep Freeze",
+      "description": "One charge of the Deep Freeze event.",
+      "price": 19,
+      "forSale": true,
+      "icon": 106959342851802,
+      "created": "2026-10-29T11:39:22.124Z",
+      "updated": "2026-11-28T15:18:08.58Z"
+    },
+    {
+      "id": 3723524909,
+      "name": "Black Hole",
+      "description": "One charge of the Black Hole event.",
+      "price": 35,
+      "forSale": true,
+      "icon": 111815345495673,
+      "created": "2026-10-29T11:39:30.856Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3723525122,
+      "name": "Bee Swarm",
+      "description": "One charge of the Bee Swarm event.",
+      "price": 19,
+      "forSale": true,
+      "icon": 124665505363782,
+      "created": "2026-10-29T11:40:23.098Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3726723763,
+      "name": "Boiling Water",
+      "description": "Unlocks the Boiling Water forever.",
+      "price": 39,
+      "forSale": true,
+      "icon": 125661419875129,
+      "created": "2026-11-01T17:50:10.829Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3726723788,
+      "name": "C4",
+      "description": "Unlocks the C4 forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 110931765008998,
+      "created": "2026-11-01T17:50:13.645Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3726743540,
+      "name": "Airstrike",
+      "description": "One charge of the Airstrike event.",
+      "price": 35,
+      "forSale": true,
+      "icon": 123072998649462,
+      "created": "2026-11-01T18:28:18.404Z",
+      "updated": "2026-11-28T15:18:09.051Z"
+    },
+    {
+      "id": 3728896331,
+      "name": "Crossbow",
+      "description": "Unlocks the Crossbow forever.",
+      "price": 35,
+      "forSale": true,
+      "icon": 128358066701075,
+      "created": "2026-11-06T15:03:41.097Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3728896355,
+      "name": "Burn Gel",
+      "description": "Unlocks the Burn Gel forever.",
+      "price": 29,
+      "forSale": true,
+      "icon": 81626666863261,
+      "created": "2026-11-06T15:03:46.361Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3728896364,
+      "name": "Antidote",
+      "description": "Unlocks the Antidote forever.",
+      "price": 25,
+      "forSale": true,
+      "icon": 72962387127464,
+      "created": "2026-11-06T15:03:48.376Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3728896372,
+      "name": "Bandage",
+      "description": "Unlocks the Bandage forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 105961098729535,
+      "created": "2026-11-06T15:03:50.395Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3728896377,
+      "name": "Adrenaline",
+      "description": "Unlocks the Adrenaline forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 105591766673224,
+      "created": "2026-11-06T15:03:52.203Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3728896387,
+      "name": "Chainsaw",
+      "description": "Unlocks the Chainsaw forever.",
+      "price": 149,
+      "forSale": true,
+      "icon": 85065357156405,
+      "created": "2026-11-06T15:03:53.843Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3728896394,
+      "name": "Combat Rifle",
+      "description": "Unlocks the Combat Rifle forever.",
+      "price": 69,
+      "forSale": true,
+      "icon": 96594976781277,
+      "created": "2026-11-06T15:03:55.637Z",
+      "updated": "2026-11-28T15:18:08.82Z"
+    },
+    {
+      "id": 3729422175,
+      "name": "Brick",
+      "description": "Unlocks the Brick forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 122704271871076,
+      "created": "2026-11-07T17:53:11.694Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3729422181,
+      "name": "Crowbar",
+      "description": "Unlocks the Crowbar forever.",
+      "price": 39,
+      "forSale": true,
+      "icon": 128728572020781,
+      "created": "2026-11-07T17:53:13.011Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3730457400,
+      "name": "Deep Freeze x3",
+      "description": "Three charges of the Deep Freeze event.",
+      "price": 39,
+      "forSale": true,
+      "icon": 110789372085195,
+      "created": "2026-11-11T19:05:57.034Z",
+      "updated": "2026-11-28T15:18:09.399Z"
+    },
+    {
+      "id": 3730457419,
+      "name": "Bee Swarm x3",
+      "description": "Three charges of the Bee Swarm event.",
+      "price": 39,
+      "forSale": true,
+      "icon": 139512274549164,
+      "created": "2026-11-11T19:06:03.679Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457434,
+      "name": "Bee Swarm x6",
+      "description": "Six charges of the Bee Swarm event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 90500679029054,
+      "created": "2026-11-11T19:06:06.868Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3730457539,
+      "name": "Croc Raid",
+      "description": "One charge of the Croc Raid event.",
+      "price": 25,
+      "forSale": true,
+      "icon": 99257187622321,
+      "created": "2026-11-11T19:06:34.387Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457545,
+      "name": "Croc Raid x3",
+      "description": "Three charges of the Croc Raid event.",
+      "price": 49,
+      "forSale": true,
+      "icon": 108567820115035,
+      "created": "2026-11-11T19:06:35.729Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3730457550,
+      "name": "Croc Raid x6",
+      "description": "Six charges of the Croc Raid event.",
+      "price": 89,
+      "forSale": true,
+      "icon": 123430607204892,
+      "created": "2026-11-11T19:06:37.131Z",
+      "updated": "2026-11-28T15:18:08.82Z"
+    },
+    {
+      "id": 3730457653,
+      "name": "Bear Attack",
+      "description": "One charge of the Bear Attack event.",
+      "price": 29,
+      "forSale": true,
+      "icon": 81624645672878,
+      "created": "2026-11-11T19:07:03.511Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3730457656,
+      "name": "Bear Attack x3",
+      "description": "Three charges of the Bear Attack event.",
+      "price": 59,
+      "forSale": true,
+      "icon": 106500980140902,
+      "created": "2026-11-11T19:07:04.844Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3730457663,
+      "name": "Bear Attack x6",
+      "description": "Six charges of the Bear Attack event.",
+      "price": 99,
+      "forSale": true,
+      "icon": 111099161437588,
+      "created": "2026-11-11T19:07:06.171Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3730457669,
+      "name": "Bull Run",
+      "description": "One charge of the Bull Run event.",
+      "price": 29,
+      "forSale": true,
+      "icon": 80171409816106,
+      "created": "2026-11-11T19:07:07.435Z",
+      "updated": "2026-11-28T15:18:09.051Z"
+    },
+    {
+      "id": 3730457675,
+      "name": "Bull Run x3",
+      "description": "Three charges of the Bull Run event.",
+      "price": 59,
+      "forSale": true,
+      "icon": 80881475247232,
+      "created": "2026-11-11T19:07:08.705Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457680,
+      "name": "Bull Run x6",
+      "description": "Six charges of the Bull Run event.",
+      "price": 99,
+      "forSale": true,
+      "icon": 85200939698189,
+      "created": "2026-11-11T19:07:10.007Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457692,
+      "name": "Black Hole x3",
+      "description": "Three charges of the Black Hole event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 74842926594560,
+      "created": "2026-11-11T19:07:13.336Z",
+      "updated": "2026-11-28T15:18:08.462Z"
+    },
+    {
+      "id": 3730457703,
+      "name": "Black Hole x6",
+      "description": "Six charges of the Black Hole event.",
+      "price": 119,
+      "forSale": true,
+      "icon": 134214273995101,
+      "created": "2026-11-11T19:07:16.768Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457714,
+      "name": "Airstrike x3",
+      "description": "Three charges of the Airstrike event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 102452451724655,
+      "created": "2026-11-11T19:07:20.028Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457725,
+      "name": "Airstrike x6",
+      "description": "Six charges of the Airstrike event.",
+      "price": 119,
+      "forSale": true,
+      "icon": 114423448893334,
+      "created": "2026-11-11T19:07:23.43Z",
+      "updated": "2026-11-28T15:18:09.399Z"
+    },
+    {
+      "id": 3730644195,
+      "name": "Blood Bag",
+      "description": "Unlocks the Blood Bag forever.",
+      "price": 35,
+      "forSale": true,
+      "icon": 97731478146918,
+      "created": "2026-11-12T14:16:22.894Z",
+      "updated": "2026-11-28T15:18:09.166Z"
+    },
+    {
+      "id": 3733035698,
+      "name": "Bottle",
+      "description": "Unlocks the Bottle forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 113438841039866,
+      "created": "2026-11-18T12:31:34.741Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3733035707,
+      "name": "Boomerang",
+      "description": "Unlocks the Boomerang forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 128795793449162,
+      "created": "2026-11-18T12:31:37.817Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3735837988,
+      "name": "Bounce Gun",
+      "description": "Unlocks the Bounce Gun forever.",
+      "price": 15,
+      "forSale": true,
+      "icon": 88962375816887,
+      "created": "2026-11-24T20:02:18.889Z",
+      "updated": "2026-11-28T15:06:28.695Z"
+    },
+    {
+      "id": 3735838010,
+      "name": "Bungee Cord",
+      "description": "Unlocks the Bungee Cord forever.",
+      "price": 19,
+      "forSale": true,
+      "icon": 127654279594063,
+      "created": "2026-11-24T20:02:22.088Z",
+      "updated": "2026-11-28T15:06:29.523Z"
+    },
+    {
+      "id": 3735838206,
+      "name": "Anesthetic",
+      "description": "Unlocks the Anesthetic forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 99562627538190,
+      "created": "2026-11-24T20:03:00.101Z",
+      "updated": "2026-11-28T15:06:38.84Z"
+    },
+    {
+      "id": 3735838266,
+      "name": "Cluster Bomb",
+      "description": "Unlocks the Cluster Bomb forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 76683368670837,
+      "created": "2026-11-24T20:03:12.51Z",
+      "updated": "2026-11-28T15:06:41.934Z"
+    },
+    {
+      "id": 3735838313,
+      "name": "Auto Shotgun",
+      "description": "Unlocks the Auto Shotgun forever.",
+      "price": 69,
+      "forSale": true,
+      "icon": 73200630477861,
+      "created": "2026-11-24T20:03:21.862Z",
+      "updated": "2026-11-28T15:06:45.219Z"
+    },
+    {
+      "id": 3738673710,
+      "name": "Boxing Gloves",
+      "description": "Unlocks the Boxing Gloves forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:44:55.759Z",
+      "updated": "2026-12-02T19:44:55.759Z"
+    },
+    {
+      "id": 3738673739,
+      "name": "Air Horn",
+      "description": "Unlocks the Air Horn forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:00.484Z",
+      "updated": "2026-12-02T19:45:00.484Z"
+    },
+    {
+      "id": 3738673746,
+      "name": "Dart",
+      "description": "Unlocks the Dart forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:01.397Z",
+      "updated": "2026-12-02T19:45:01.397Z"
+    },
+    {
+      "id": 3738673751,
+      "name": "Carry",
+      "description": "Unlocks the Carry forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:02.297Z",
+      "updated": "2026-12-02T19:45:02.297Z"
+    },
+    {
+      "id": 3738673761,
+      "name": "Bowling Ball",
+      "description": "Unlocks the Bowling Ball forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:04.188Z",
+      "updated": "2026-12-02T19:45:04.188Z"
+    },
+    {
+      "id": 3738673784,
+      "name": "Acid Sprayer",
+      "description": "Unlocks the Acid Sprayer forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:10.322Z",
+      "updated": "2026-12-02T19:45:10.322Z"
+    },
+    {
+      "id": 3723524244,
+      "name": "All Tools 30 Min",
+      "description": "Use every tool for 30 minutes of play.",
+      "price": 39,
+      "forSale": true,
+      "icon": 84365265876089,
+      "created": "2026-10-29T11:37:12.362Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3723524427,
+      "name": "Bat",
+      "description": "Unlocks the Bat forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 79458206202594,
+      "created": "2026-10-29T11:37:49.217Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3723524489,
+      "name": "Assault Rifle",
+      "description": "Unlocks the Assault Rifle forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 97908781834285,
+      "created": "2026-10-29T11:37:59.721Z",
+      "updated": "2026-11-28T15:18:09.166Z"
+    },
+    {
+      "id": 3723524507,
+      "name": "Bow",
+      "description": "Unlocks the Bow forever.",
+      "price": 19,
+      "forSale": true,
+      "icon": 112305783816892,
+      "created": "2026-10-29T11:38:03.296Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3723524664,
+      "name": "Balloon",
+      "description": "Unlocks the Balloon forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 89628780652289,
+      "created": "2026-10-29T11:38:35.097Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3723524868,
+      "name": "Deep Freeze",
+      "description": "One charge of the Deep Freeze event.",
+      "price": 19,
+      "forSale": true,
+      "icon": 106959342851802,
+      "created": "2026-10-29T11:39:22.124Z",
+      "updated": "2026-11-28T15:18:08.58Z"
+    },
+    {
+      "id": 3723524909,
+      "name": "Black Hole",
+      "description": "One charge of the Black Hole event.",
+      "price": 35,
+      "forSale": true,
+      "icon": 111815345495673,
+      "created": "2026-10-29T11:39:30.856Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3723525122,
+      "name": "Bee Swarm",
+      "description": "One charge of the Bee Swarm event.",
+      "price": 19,
+      "forSale": true,
+      "icon": 124665505363782,
+      "created": "2026-10-29T11:40:23.098Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3726723763,
+      "name": "Boiling Water",
+      "description": "Unlocks the Boiling Water forever.",
+      "price": 39,
+      "forSale": true,
+      "icon": 125661419875129,
+      "created": "2026-11-01T17:50:10.829Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3726723788,
+      "name": "C4",
+      "description": "Unlocks the C4 forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 110931765008998,
+      "created": "2026-11-01T17:50:13.645Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3726743540,
+      "name": "Airstrike",
+      "description": "One charge of the Airstrike event.",
+      "price": 35,
+      "forSale": true,
+      "icon": 123072998649462,
+      "created": "2026-11-01T18:28:18.404Z",
+      "updated": "2026-11-28T15:18:09.051Z"
+    },
+    {
+      "id": 3728896331,
+      "name": "Crossbow",
+      "description": "Unlocks the Crossbow forever.",
+      "price": 35,
+      "forSale": true,
+      "icon": 128358066701075,
+      "created": "2026-11-06T15:03:41.097Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3728896355,
+      "name": "Burn Gel",
+      "description": "Unlocks the Burn Gel forever.",
+      "price": 29,
+      "forSale": true,
+      "icon": 81626666863261,
+      "created": "2026-11-06T15:03:46.361Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3728896364,
+      "name": "Antidote",
+      "description": "Unlocks the Antidote forever.",
+      "price": 25,
+      "forSale": true,
+      "icon": 72962387127464,
+      "created": "2026-11-06T15:03:48.376Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3728896372,
+      "name": "Bandage",
+      "description": "Unlocks the Bandage forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 105961098729535,
+      "created": "2026-11-06T15:03:50.395Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3728896377,
+      "name": "Adrenaline",
+      "description": "Unlocks the Adrenaline forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 105591766673224,
+      "created": "2026-11-06T15:03:52.203Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3728896387,
+      "name": "Chainsaw",
+      "description": "Unlocks the Chainsaw forever.",
+      "price": 149,
+      "forSale": true,
+      "icon": 85065357156405,
+      "created": "2026-11-06T15:03:53.843Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3728896394,
+      "name": "Combat Rifle",
+      "description": "Unlocks the Combat Rifle forever.",
+      "price": 69,
+      "forSale": true,
+      "icon": 96594976781277,
+      "created": "2026-11-06T15:03:55.637Z",
+      "updated": "2026-11-28T15:18:08.82Z"
+    },
+    {
+      "id": 3729422175,
+      "name": "Brick",
+      "description": "Unlocks the Brick forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 122704271871076,
+      "created": "2026-11-07T17:53:11.694Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3729422181,
+      "name": "Crowbar",
+      "description": "Unlocks the Crowbar forever.",
+      "price": 39,
+      "forSale": true,
+      "icon": 128728572020781,
+      "created": "2026-11-07T17:53:13.011Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3730457400,
+      "name": "Deep Freeze x3",
+      "description": "Three charges of the Deep Freeze event.",
+      "price": 39,
+      "forSale": true,
+      "icon": 110789372085195,
+      "created": "2026-11-11T19:05:57.034Z",
+      "updated": "2026-11-28T15:18:09.399Z"
+    },
+    {
+      "id": 3730457419,
+      "name": "Bee Swarm x3",
+      "description": "Three charges of the Bee Swarm event.",
+      "price": 39,
+      "forSale": true,
+      "icon": 139512274549164,
+      "created": "2026-11-11T19:06:03.679Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457434,
+      "name": "Bee Swarm x6",
+      "description": "Six charges of the Bee Swarm event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 90500679029054,
+      "created": "2026-11-11T19:06:06.868Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3730457539,
+      "name": "Croc Raid",
+      "description": "One charge of the Croc Raid event.",
+      "price": 25,
+      "forSale": true,
+      "icon": 99257187622321,
+      "created": "2026-11-11T19:06:34.387Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457545,
+      "name": "Croc Raid x3",
+      "description": "Three charges of the Croc Raid event.",
+      "price": 49,
+      "forSale": true,
+      "icon": 108567820115035,
+      "created": "2026-11-11T19:06:35.729Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3730457550,
+      "name": "Croc Raid x6",
+      "description": "Six charges of the Croc Raid event.",
+      "price": 89,
+      "forSale": true,
+      "icon": 123430607204892,
+      "created": "2026-11-11T19:06:37.131Z",
+      "updated": "2026-11-28T15:18:08.82Z"
+    },
+    {
+      "id": 3730457653,
+      "name": "Bear Attack",
+      "description": "One charge of the Bear Attack event.",
+      "price": 29,
+      "forSale": true,
+      "icon": 81624645672878,
+      "created": "2026-11-11T19:07:03.511Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3730457656,
+      "name": "Bear Attack x3",
+      "description": "Three charges of the Bear Attack event.",
+      "price": 59,
+      "forSale": true,
+      "icon": 106500980140902,
+      "created": "2026-11-11T19:07:04.844Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3730457663,
+      "name": "Bear Attack x6",
+      "description": "Six charges of the Bear Attack event.",
+      "price": 99,
+      "forSale": true,
+      "icon": 111099161437588,
+      "created": "2026-11-11T19:07:06.171Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3730457669,
+      "name": "Bull Run",
+      "description": "One charge of the Bull Run event.",
+      "price": 29,
+      "forSale": true,
+      "icon": 80171409816106,
+      "created": "2026-11-11T19:07:07.435Z",
+      "updated": "2026-11-28T15:18:09.051Z"
+    },
+    {
+      "id": 3730457675,
+      "name": "Bull Run x3",
+      "description": "Three charges of the Bull Run event.",
+      "price": 59,
+      "forSale": true,
+      "icon": 80881475247232,
+      "created": "2026-11-11T19:07:08.705Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457680,
+      "name": "Bull Run x6",
+      "description": "Six charges of the Bull Run event.",
+      "price": 99,
+      "forSale": true,
+      "icon": 85200939698189,
+      "created": "2026-11-11T19:07:10.007Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457692,
+      "name": "Black Hole x3",
+      "description": "Three charges of the Black Hole event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 74842926594560,
+      "created": "2026-11-11T19:07:13.336Z",
+      "updated": "2026-11-28T15:18:08.462Z"
+    },
+    {
+      "id": 3730457703,
+      "name": "Black Hole x6",
+      "description": "Six charges of the Black Hole event.",
+      "price": 119,
+      "forSale": true,
+      "icon": 134214273995101,
+      "created": "2026-11-11T19:07:16.768Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457714,
+      "name": "Airstrike x3",
+      "description": "Three charges of the Airstrike event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 102452451724655,
+      "created": "2026-11-11T19:07:20.028Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457725,
+      "name": "Airstrike x6",
+      "description": "Six charges of the Airstrike event.",
+      "price": 119,
+      "forSale": true,
+      "icon": 114423448893334,
+      "created": "2026-11-11T19:07:23.43Z",
+      "updated": "2026-11-28T15:18:09.399Z"
+    },
+    {
+      "id": 3730644195,
+      "name": "Blood Bag",
+      "description": "Unlocks the Blood Bag forever.",
+      "price": 35,
+      "forSale": true,
+      "icon": 97731478146918,
+      "created": "2026-11-12T14:16:22.894Z",
+      "updated": "2026-11-28T15:18:09.166Z"
+    },
+    {
+      "id": 3733035698,
+      "name": "Bottle",
+      "description": "Unlocks the Bottle forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 113438841039866,
+      "created": "2026-11-18T12:31:34.741Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3733035707,
+      "name": "Boomerang",
+      "description": "Unlocks the Boomerang forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 128795793449162,
+      "created": "2026-11-18T12:31:37.817Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3735837988,
+      "name": "Bounce Gun",
+      "description": "Unlocks the Bounce Gun forever.",
+      "price": 15,
+      "forSale": true,
+      "icon": 88962375816887,
+      "created": "2026-11-24T20:02:18.889Z",
+      "updated": "2026-11-28T15:06:28.695Z"
+    },
+    {
+      "id": 3735838010,
+      "name": "Bungee Cord",
+      "description": "Unlocks the Bungee Cord forever.",
+      "price": 19,
+      "forSale": true,
+      "icon": 127654279594063,
+      "created": "2026-11-24T20:02:22.088Z",
+      "updated": "2026-11-28T15:06:29.523Z"
+    },
+    {
+      "id": 3735838206,
+      "name": "Anesthetic",
+      "description": "Unlocks the Anesthetic forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 99562627538190,
+      "created": "2026-11-24T20:03:00.101Z",
+      "updated": "2026-11-28T15:06:38.84Z"
+    },
+    {
+      "id": 3735838266,
+      "name": "Cluster Bomb",
+      "description": "Unlocks the Cluster Bomb forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 76683368670837,
+      "created": "2026-11-24T20:03:12.51Z",
+      "updated": "2026-11-28T15:06:41.934Z"
+    },
+    {
+      "id": 3735838313,
+      "name": "Auto Shotgun",
+      "description": "Unlocks the Auto Shotgun forever.",
+      "price": 69,
+      "forSale": true,
+      "icon": 73200630477861,
+      "created": "2026-11-24T20:03:21.862Z",
+      "updated": "2026-11-28T15:06:45.219Z"
+    },
+    {
+      "id": 3738673710,
+      "name": "Boxing Gloves",
+      "description": "Unlocks the Boxing Gloves forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:44:55.759Z",
+      "updated": "2026-12-02T19:44:55.759Z"
+    },
+    {
+      "id": 3738673739,
+      "name": "Air Horn",
+      "description": "Unlocks the Air Horn forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:00.484Z",
+      "updated": "2026-12-02T19:45:00.484Z"
+    },
+    {
+      "id": 3738673746,
+      "name": "Dart",
+      "description": "Unlocks the Dart forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:01.397Z",
+      "updated": "2026-12-02T19:45:01.397Z"
+    },
+    {
+      "id": 3738673751,
+      "name": "Carry",
+      "description": "Unlocks the Carry forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:02.297Z",
+      "updated": "2026-12-02T19:45:02.297Z"
+    },
+    {
+      "id": 3738673761,
+      "name": "Bowling Ball",
+      "description": "Unlocks the Bowling Ball forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:04.188Z",
+      "updated": "2026-12-02T19:45:04.188Z"
+    },
+    {
+      "id": 3738673784,
+      "name": "Acid Sprayer",
+      "description": "Unlocks the Acid Sprayer forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:10.322Z",
+      "updated": "2026-12-02T19:45:10.322Z"
+    },
+    {
+      "id": 3723524244,
+      "name": "All Tools 30 Min",
+      "description": "Use every tool for 30 minutes of play.",
+      "price": 39,
+      "forSale": true,
+      "icon": 84365265876089,
+      "created": "2026-10-29T11:37:12.362Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3723524427,
+      "name": "Bat",
+      "description": "Unlocks the Bat forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 79458206202594,
+      "created": "2026-10-29T11:37:49.217Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3723524489,
+      "name": "Assault Rifle",
+      "description": "Unlocks the Assault Rifle forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 97908781834285,
+      "created": "2026-10-29T11:37:59.721Z",
+      "updated": "2026-11-28T15:18:09.166Z"
+    },
+    {
+      "id": 3723524507,
+      "name": "Bow",
+      "description": "Unlocks the Bow forever.",
+      "price": 19,
+      "forSale": true,
+      "icon": 112305783816892,
+      "created": "2026-10-29T11:38:03.296Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3723524664,
+      "name": "Balloon",
+      "description": "Unlocks the Balloon forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 89628780652289,
+      "created": "2026-10-29T11:38:35.097Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3723524868,
+      "name": "Deep Freeze",
+      "description": "One charge of the Deep Freeze event.",
+      "price": 19,
+      "forSale": true,
+      "icon": 106959342851802,
+      "created": "2026-10-29T11:39:22.124Z",
+      "updated": "2026-11-28T15:18:08.58Z"
+    },
+    {
+      "id": 3723524909,
+      "name": "Black Hole",
+      "description": "One charge of the Black Hole event.",
+      "price": 35,
+      "forSale": true,
+      "icon": 111815345495673,
+      "created": "2026-10-29T11:39:30.856Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3723525122,
+      "name": "Bee Swarm",
+      "description": "One charge of the Bee Swarm event.",
+      "price": 19,
+      "forSale": true,
+      "icon": 124665505363782,
+      "created": "2026-10-29T11:40:23.098Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3726723763,
+      "name": "Boiling Water",
+      "description": "Unlocks the Boiling Water forever.",
+      "price": 39,
+      "forSale": true,
+      "icon": 125661419875129,
+      "created": "2026-11-01T17:50:10.829Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3726723788,
+      "name": "C4",
+      "description": "Unlocks the C4 forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 110931765008998,
+      "created": "2026-11-01T17:50:13.645Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3726743540,
+      "name": "Airstrike",
+      "description": "One charge of the Airstrike event.",
+      "price": 35,
+      "forSale": true,
+      "icon": 123072998649462,
+      "created": "2026-11-01T18:28:18.404Z",
+      "updated": "2026-11-28T15:18:09.051Z"
+    },
+    {
+      "id": 3728896331,
+      "name": "Crossbow",
+      "description": "Unlocks the Crossbow forever.",
+      "price": 35,
+      "forSale": true,
+      "icon": 128358066701075,
+      "created": "2026-11-06T15:03:41.097Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3728896355,
+      "name": "Burn Gel",
+      "description": "Unlocks the Burn Gel forever.",
+      "price": 29,
+      "forSale": true,
+      "icon": 81626666863261,
+      "created": "2026-11-06T15:03:46.361Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3728896364,
+      "name": "Antidote",
+      "description": "Unlocks the Antidote forever.",
+      "price": 25,
+      "forSale": true,
+      "icon": 72962387127464,
+      "created": "2026-11-06T15:03:48.376Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3728896372,
+      "name": "Bandage",
+      "description": "Unlocks the Bandage forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 105961098729535,
+      "created": "2026-11-06T15:03:50.395Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3728896377,
+      "name": "Adrenaline",
+      "description": "Unlocks the Adrenaline forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 105591766673224,
+      "created": "2026-11-06T15:03:52.203Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3728896387,
+      "name": "Chainsaw",
+      "description": "Unlocks the Chainsaw forever.",
+      "price": 149,
+      "forSale": true,
+      "icon": 85065357156405,
+      "created": "2026-11-06T15:03:53.843Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3728896394,
+      "name": "Combat Rifle",
+      "description": "Unlocks the Combat Rifle forever.",
+      "price": 69,
+      "forSale": true,
+      "icon": 96594976781277,
+      "created": "2026-11-06T15:03:55.637Z",
+      "updated": "2026-11-28T15:18:08.82Z"
+    },
+    {
+      "id": 3729422175,
+      "name": "Brick",
+      "description": "Unlocks the Brick forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 122704271871076,
+      "created": "2026-11-07T17:53:11.694Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3729422181,
+      "name": "Crowbar",
+      "description": "Unlocks the Crowbar forever.",
+      "price": 39,
+      "forSale": true,
+      "icon": 128728572020781,
+      "created": "2026-11-07T17:53:13.011Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3730457400,
+      "name": "Deep Freeze x3",
+      "description": "Three charges of the Deep Freeze event.",
+      "price": 39,
+      "forSale": true,
+      "icon": 110789372085195,
+      "created": "2026-11-11T19:05:57.034Z",
+      "updated": "2026-11-28T15:18:09.399Z"
+    },
+    {
+      "id": 3730457419,
+      "name": "Bee Swarm x3",
+      "description": "Three charges of the Bee Swarm event.",
+      "price": 39,
+      "forSale": true,
+      "icon": 139512274549164,
+      "created": "2026-11-11T19:06:03.679Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457434,
+      "name": "Bee Swarm x6",
+      "description": "Six charges of the Bee Swarm event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 90500679029054,
+      "created": "2026-11-11T19:06:06.868Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3730457539,
+      "name": "Croc Raid",
+      "description": "One charge of the Croc Raid event.",
+      "price": 25,
+      "forSale": true,
+      "icon": 99257187622321,
+      "created": "2026-11-11T19:06:34.387Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457545,
+      "name": "Croc Raid x3",
+      "description": "Three charges of the Croc Raid event.",
+      "price": 49,
+      "forSale": true,
+      "icon": 108567820115035,
+      "created": "2026-11-11T19:06:35.729Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3730457550,
+      "name": "Croc Raid x6",
+      "description": "Six charges of the Croc Raid event.",
+      "price": 89,
+      "forSale": true,
+      "icon": 123430607204892,
+      "created": "2026-11-11T19:06:37.131Z",
+      "updated": "2026-11-28T15:18:08.82Z"
+    },
+    {
+      "id": 3730457653,
+      "name": "Bear Attack",
+      "description": "One charge of the Bear Attack event.",
+      "price": 29,
+      "forSale": true,
+      "icon": 81624645672878,
+      "created": "2026-11-11T19:07:03.511Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3730457656,
+      "name": "Bear Attack x3",
+      "description": "Three charges of the Bear Attack event.",
+      "price": 59,
+      "forSale": true,
+      "icon": 106500980140902,
+      "created": "2026-11-11T19:07:04.844Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3730457663,
+      "name": "Bear Attack x6",
+      "description": "Six charges of the Bear Attack event.",
+      "price": 99,
+      "forSale": true,
+      "icon": 111099161437588,
+      "created": "2026-11-11T19:07:06.171Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3730457669,
+      "name": "Bull Run",
+      "description": "One charge of the Bull Run event.",
+      "price": 29,
+      "forSale": true,
+      "icon": 80171409816106,
+      "created": "2026-11-11T19:07:07.435Z",
+      "updated": "2026-11-28T15:18:09.051Z"
+    },
+    {
+      "id": 3730457675,
+      "name": "Bull Run x3",
+      "description": "Three charges of the Bull Run event.",
+      "price": 59,
+      "forSale": true,
+      "icon": 80881475247232,
+      "created": "2026-11-11T19:07:08.705Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457680,
+      "name": "Bull Run x6",
+      "description": "Six charges of the Bull Run event.",
+      "price": 99,
+      "forSale": true,
+      "icon": 85200939698189,
+      "created": "2026-11-11T19:07:10.007Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457692,
+      "name": "Black Hole x3",
+      "description": "Three charges of the Black Hole event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 74842926594560,
+      "created": "2026-11-11T19:07:13.336Z",
+      "updated": "2026-11-28T15:18:08.462Z"
+    },
+    {
+      "id": 3730457703,
+      "name": "Black Hole x6",
+      "description": "Six charges of the Black Hole event.",
+      "price": 119,
+      "forSale": true,
+      "icon": 134214273995101,
+      "created": "2026-11-11T19:07:16.768Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457714,
+      "name": "Airstrike x3",
+      "description": "Three charges of the Airstrike event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 102452451724655,
+      "created": "2026-11-11T19:07:20.028Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457725,
+      "name": "Airstrike x6",
+      "description": "Six charges of the Airstrike event.",
+      "price": 119,
+      "forSale": true,
+      "icon": 114423448893334,
+      "created": "2026-11-11T19:07:23.43Z",
+      "updated": "2026-11-28T15:18:09.399Z"
+    },
+    {
+      "id": 3730644195,
+      "name": "Blood Bag",
+      "description": "Unlocks the Blood Bag forever.",
+      "price": 35,
+      "forSale": true,
+      "icon": 97731478146918,
+      "created": "2026-11-12T14:16:22.894Z",
+      "updated": "2026-11-28T15:18:09.166Z"
+    },
+    {
+      "id": 3733035698,
+      "name": "Bottle",
+      "description": "Unlocks the Bottle forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 113438841039866,
+      "created": "2026-11-18T12:31:34.741Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3733035707,
+      "name": "Boomerang",
+      "description": "Unlocks the Boomerang forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 128795793449162,
+      "created": "2026-11-18T12:31:37.817Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3735837988,
+      "name": "Bounce Gun",
+      "description": "Unlocks the Bounce Gun forever.",
+      "price": 15,
+      "forSale": true,
+      "icon": 88962375816887,
+      "created": "2026-11-24T20:02:18.889Z",
+      "updated": "2026-11-28T15:06:28.695Z"
+    },
+    {
+      "id": 3735838010,
+      "name": "Bungee Cord",
+      "description": "Unlocks the Bungee Cord forever.",
+      "price": 19,
+      "forSale": true,
+      "icon": 127654279594063,
+      "created": "2026-11-24T20:02:22.088Z",
+      "updated": "2026-11-28T15:06:29.523Z"
+    },
+    {
+      "id": 3735838206,
+      "name": "Anesthetic",
+      "description": "Unlocks the Anesthetic forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 99562627538190,
+      "created": "2026-11-24T20:03:00.101Z",
+      "updated": "2026-11-28T15:06:38.84Z"
+    },
+    {
+      "id": 3735838266,
+      "name": "Cluster Bomb",
+      "description": "Unlocks the Cluster Bomb forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 76683368670837,
+      "created": "2026-11-24T20:03:12.51Z",
+      "updated": "2026-11-28T15:06:41.934Z"
+    },
+    {
+      "id": 3735838313,
+      "name": "Auto Shotgun",
+      "description": "Unlocks the Auto Shotgun forever.",
+      "price": 69,
+      "forSale": true,
+      "icon": 73200630477861,
+      "created": "2026-11-24T20:03:21.862Z",
+      "updated": "2026-11-28T15:06:45.219Z"
+    },
+    {
+      "id": 3738673710,
+      "name": "Boxing Gloves",
+      "description": "Unlocks the Boxing Gloves forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:44:55.759Z",
+      "updated": "2026-12-02T19:44:55.759Z"
+    },
+    {
+      "id": 3738673739,
+      "name": "Air Horn",
+      "description": "Unlocks the Air Horn forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:00.484Z",
+      "updated": "2026-12-02T19:45:00.484Z"
+    },
+    {
+      "id": 3738673746,
+      "name": "Dart",
+      "description": "Unlocks the Dart forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:01.397Z",
+      "updated": "2026-12-02T19:45:01.397Z"
+    },
+    {
+      "id": 3738673751,
+      "name": "Carry",
+      "description": "Unlocks the Carry forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:02.297Z",
+      "updated": "2026-12-02T19:45:02.297Z"
+    },
+    {
+      "id": 3738673761,
+      "name": "Bowling Ball",
+      "description": "Unlocks the Bowling Ball forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:04.188Z",
+      "updated": "2026-12-02T19:45:04.188Z"
+    },
+    {
+      "id": 3738673784,
+      "name": "Acid Sprayer",
+      "description": "Unlocks the Acid Sprayer forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:10.322Z",
+      "updated": "2026-12-02T19:45:10.322Z"
+    },
+    {
+      "id": 3723524244,
+      "name": "All Tools 30 Min",
+      "description": "Use every tool for 30 minutes of play.",
+      "price": 39,
+      "forSale": true,
+      "icon": 84365265876089,
+      "created": "2026-10-29T11:37:12.362Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3723524427,
+      "name": "Bat",
+      "description": "Unlocks the Bat forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 79458206202594,
+      "created": "2026-10-29T11:37:49.217Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3723524489,
+      "name": "Assault Rifle",
+      "description": "Unlocks the Assault Rifle forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 97908781834285,
+      "created": "2026-10-29T11:37:59.721Z",
+      "updated": "2026-11-28T15:18:09.166Z"
+    },
+    {
+      "id": 3723524507,
+      "name": "Bow",
+      "description": "Unlocks the Bow forever.",
+      "price": 19,
+      "forSale": true,
+      "icon": 112305783816892,
+      "created": "2026-10-29T11:38:03.296Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3723524664,
+      "name": "Balloon",
+      "description": "Unlocks the Balloon forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 89628780652289,
+      "created": "2026-10-29T11:38:35.097Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3723524868,
+      "name": "Deep Freeze",
+      "description": "One charge of the Deep Freeze event.",
+      "price": 19,
+      "forSale": true,
+      "icon": 106959342851802,
+      "created": "2026-10-29T11:39:22.124Z",
+      "updated": "2026-11-28T15:18:08.58Z"
+    },
+    {
+      "id": 3723524909,
+      "name": "Black Hole",
+      "description": "One charge of the Black Hole event.",
+      "price": 35,
+      "forSale": true,
+      "icon": 111815345495673,
+      "created": "2026-10-29T11:39:30.856Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3723525122,
+      "name": "Bee Swarm",
+      "description": "One charge of the Bee Swarm event.",
+      "price": 19,
+      "forSale": true,
+      "icon": 124665505363782,
+      "created": "2026-10-29T11:40:23.098Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3726723763,
+      "name": "Boiling Water",
+      "description": "Unlocks the Boiling Water forever.",
+      "price": 39,
+      "forSale": true,
+      "icon": 125661419875129,
+      "created": "2026-11-01T17:50:10.829Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3726723788,
+      "name": "C4",
+      "description": "Unlocks the C4 forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 110931765008998,
+      "created": "2026-11-01T17:50:13.645Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3726743540,
+      "name": "Airstrike",
+      "description": "One charge of the Airstrike event.",
+      "price": 35,
+      "forSale": true,
+      "icon": 123072998649462,
+      "created": "2026-11-01T18:28:18.404Z",
+      "updated": "2026-11-28T15:18:09.051Z"
+    },
+    {
+      "id": 3728896331,
+      "name": "Crossbow",
+      "description": "Unlocks the Crossbow forever.",
+      "price": 35,
+      "forSale": true,
+      "icon": 128358066701075,
+      "created": "2026-11-06T15:03:41.097Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3728896355,
+      "name": "Burn Gel",
+      "description": "Unlocks the Burn Gel forever.",
+      "price": 29,
+      "forSale": true,
+      "icon": 81626666863261,
+      "created": "2026-11-06T15:03:46.361Z",
+      "updated": "2026-11-28T15:18:08.937Z"
+    },
+    {
+      "id": 3728896364,
+      "name": "Antidote",
+      "description": "Unlocks the Antidote forever.",
+      "price": 25,
+      "forSale": true,
+      "icon": 72962387127464,
+      "created": "2026-11-06T15:03:48.376Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3728896372,
+      "name": "Bandage",
+      "description": "Unlocks the Bandage forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 105961098729535,
+      "created": "2026-11-06T15:03:50.395Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3728896377,
+      "name": "Adrenaline",
+      "description": "Unlocks the Adrenaline forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 105591766673224,
+      "created": "2026-11-06T15:03:52.203Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3728896387,
+      "name": "Chainsaw",
+      "description": "Unlocks the Chainsaw forever.",
+      "price": 149,
+      "forSale": true,
+      "icon": 85065357156405,
+      "created": "2026-11-06T15:03:53.843Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3728896394,
+      "name": "Combat Rifle",
+      "description": "Unlocks the Combat Rifle forever.",
+      "price": 69,
+      "forSale": true,
+      "icon": 96594976781277,
+      "created": "2026-11-06T15:03:55.637Z",
+      "updated": "2026-11-28T15:18:08.82Z"
+    },
+    {
+      "id": 3729422175,
+      "name": "Brick",
+      "description": "Unlocks the Brick forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 122704271871076,
+      "created": "2026-11-07T17:53:11.694Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3729422181,
+      "name": "Crowbar",
+      "description": "Unlocks the Crowbar forever.",
+      "price": 39,
+      "forSale": true,
+      "icon": 128728572020781,
+      "created": "2026-11-07T17:53:13.011Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3730457400,
+      "name": "Deep Freeze x3",
+      "description": "Three charges of the Deep Freeze event.",
+      "price": 39,
+      "forSale": true,
+      "icon": 110789372085195,
+      "created": "2026-11-11T19:05:57.034Z",
+      "updated": "2026-11-28T15:18:09.399Z"
+    },
+    {
+      "id": 3730457419,
+      "name": "Bee Swarm x3",
+      "description": "Three charges of the Bee Swarm event.",
+      "price": 39,
+      "forSale": true,
+      "icon": 139512274549164,
+      "created": "2026-11-11T19:06:03.679Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457434,
+      "name": "Bee Swarm x6",
+      "description": "Six charges of the Bee Swarm event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 90500679029054,
+      "created": "2026-11-11T19:06:06.868Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3730457539,
+      "name": "Croc Raid",
+      "description": "One charge of the Croc Raid event.",
+      "price": 25,
+      "forSale": true,
+      "icon": 99257187622321,
+      "created": "2026-11-11T19:06:34.387Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457545,
+      "name": "Croc Raid x3",
+      "description": "Three charges of the Croc Raid event.",
+      "price": 49,
+      "forSale": true,
+      "icon": 108567820115035,
+      "created": "2026-11-11T19:06:35.729Z",
+      "updated": "2026-11-28T15:18:09.281Z"
+    },
+    {
+      "id": 3730457550,
+      "name": "Croc Raid x6",
+      "description": "Six charges of the Croc Raid event.",
+      "price": 89,
+      "forSale": true,
+      "icon": 123430607204892,
+      "created": "2026-11-11T19:06:37.131Z",
+      "updated": "2026-11-28T15:18:08.82Z"
+    },
+    {
+      "id": 3730457653,
+      "name": "Bear Attack",
+      "description": "One charge of the Bear Attack event.",
+      "price": 29,
+      "forSale": true,
+      "icon": 81624645672878,
+      "created": "2026-11-11T19:07:03.511Z",
+      "updated": "2026-11-28T15:18:08.701Z"
+    },
+    {
+      "id": 3730457656,
+      "name": "Bear Attack x3",
+      "description": "Three charges of the Bear Attack event.",
+      "price": 59,
+      "forSale": true,
+      "icon": 106500980140902,
+      "created": "2026-11-11T19:07:04.844Z",
+      "updated": "2026-11-28T15:18:09.644Z"
+    },
+    {
+      "id": 3730457663,
+      "name": "Bear Attack x6",
+      "description": "Six charges of the Bear Attack event.",
+      "price": 99,
+      "forSale": true,
+      "icon": 111099161437588,
+      "created": "2026-11-11T19:07:06.171Z",
+      "updated": "2026-11-28T15:18:10.305Z"
+    },
+    {
+      "id": 3730457669,
+      "name": "Bull Run",
+      "description": "One charge of the Bull Run event.",
+      "price": 29,
+      "forSale": true,
+      "icon": 80171409816106,
+      "created": "2026-11-11T19:07:07.435Z",
+      "updated": "2026-11-28T15:18:09.051Z"
+    },
+    {
+      "id": 3730457675,
+      "name": "Bull Run x3",
+      "description": "Three charges of the Bull Run event.",
+      "price": 59,
+      "forSale": true,
+      "icon": 80881475247232,
+      "created": "2026-11-11T19:07:08.705Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457680,
+      "name": "Bull Run x6",
+      "description": "Six charges of the Bull Run event.",
+      "price": 99,
+      "forSale": true,
+      "icon": 85200939698189,
+      "created": "2026-11-11T19:07:10.007Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457692,
+      "name": "Black Hole x3",
+      "description": "Three charges of the Black Hole event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 74842926594560,
+      "created": "2026-11-11T19:07:13.336Z",
+      "updated": "2026-11-28T15:18:08.462Z"
+    },
+    {
+      "id": 3730457703,
+      "name": "Black Hole x6",
+      "description": "Six charges of the Black Hole event.",
+      "price": 119,
+      "forSale": true,
+      "icon": 134214273995101,
+      "created": "2026-11-11T19:07:16.768Z",
+      "updated": "2026-11-28T15:18:10.202Z"
+    },
+    {
+      "id": 3730457714,
+      "name": "Airstrike x3",
+      "description": "Three charges of the Airstrike event.",
+      "price": 69,
+      "forSale": true,
+      "icon": 102452451724655,
+      "created": "2026-11-11T19:07:20.028Z",
+      "updated": "2026-11-28T15:18:09.52Z"
+    },
+    {
+      "id": 3730457725,
+      "name": "Airstrike x6",
+      "description": "Six charges of the Airstrike event.",
+      "price": 119,
+      "forSale": true,
+      "icon": 114423448893334,
+      "created": "2026-11-11T19:07:23.43Z",
+      "updated": "2026-11-28T15:18:09.399Z"
+    },
+    {
+      "id": 3730644195,
+      "name": "Blood Bag",
+      "description": "Unlocks the Blood Bag forever.",
+      "price": 35,
+      "forSale": true,
+      "icon": 97731478146918,
+      "created": "2026-11-12T14:16:22.894Z",
+      "updated": "2026-11-28T15:18:09.166Z"
+    },
+    {
+      "id": 3733035698,
+      "name": "Bottle",
+      "description": "Unlocks the Bottle forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 113438841039866,
+      "created": "2026-11-18T12:31:34.741Z",
+      "updated": "2026-11-28T15:18:09.756Z"
+    },
+    {
+      "id": 3733035707,
+      "name": "Boomerang",
+      "description": "Unlocks the Boomerang forever.",
+      "price": 9,
+      "forSale": true,
+      "icon": 128795793449162,
+      "created": "2026-11-18T12:31:37.817Z",
+      "updated": "2026-11-28T15:18:09.987Z"
+    },
+    {
+      "id": 3735837988,
+      "name": "Bounce Gun",
+      "description": "Unlocks the Bounce Gun forever.",
+      "price": 15,
+      "forSale": true,
+      "icon": 88962375816887,
+      "created": "2026-11-24T20:02:18.889Z",
+      "updated": "2026-11-28T15:06:28.695Z"
+    },
+    {
+      "id": 3735838010,
+      "name": "Bungee Cord",
+      "description": "Unlocks the Bungee Cord forever.",
+      "price": 19,
+      "forSale": true,
+      "icon": 127654279594063,
+      "created": "2026-11-24T20:02:22.088Z",
+      "updated": "2026-11-28T15:06:29.523Z"
+    },
+    {
+      "id": 3735838206,
+      "name": "Anesthetic",
+      "description": "Unlocks the Anesthetic forever.",
+      "price": 49,
+      "forSale": true,
+      "icon": 99562627538190,
+      "created": "2026-11-24T20:03:00.101Z",
+      "updated": "2026-11-28T15:06:38.84Z"
+    },
+    {
+      "id": 3735838266,
+      "name": "Cluster Bomb",
+      "description": "Unlocks the Cluster Bomb forever.",
+      "price": 59,
+      "forSale": true,
+      "icon": 76683368670837,
+      "created": "2026-11-24T20:03:12.51Z",
+      "updated": "2026-11-28T15:06:41.934Z"
+    },
+    {
+      "id": 3735838313,
+      "name": "Auto Shotgun",
+      "description": "Unlocks the Auto Shotgun forever.",
+      "price": 69,
+      "forSale": true,
+      "icon": 73200630477861,
+      "created": "2026-11-24T20:03:21.862Z",
+      "updated": "2026-11-28T15:06:45.219Z"
+    },
+    {
+      "id": 3738673710,
+      "name": "Boxing Gloves",
+      "description": "Unlocks the Boxing Gloves forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:44:55.759Z",
+      "updated": "2026-12-02T19:44:55.759Z"
+    },
+    {
+      "id": 3738673739,
+      "name": "Air Horn",
+      "description": "Unlocks the Air Horn forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:00.484Z",
+      "updated": "2026-12-02T19:45:00.484Z"
+    },
+    {
+      "id": 3738673746,
+      "name": "Dart",
+      "description": "Unlocks the Dart forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:01.397Z",
+      "updated": "2026-12-02T19:45:01.397Z"
+    },
+    {
+      "id": 3738673751,
+      "name": "Carry",
+      "description": "Unlocks the Carry forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:02.297Z",
+      "updated": "2026-12-02T19:45:02.297Z"
+    },
+    {
+      "id": 3738673761,
+      "name": "Bowling Ball",
+      "description": "Unlocks the Bowling Ball forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:04.188Z",
+      "updated": "2026-12-02T19:45:04.188Z"
+    },
+    {
+      "id": 3738673784,
+      "name": "Acid Sprayer",
+      "description": "Unlocks the Acid Sprayer forever.",
+      "price": null,
+      "forSale": false,
+      "icon": 88963008124478,
+      "created": "2026-12-02T19:45:10.322Z",
+      "updated": "2026-12-02T19:45:10.322Z"
+    }
+  ],
+  "badges": [
+    {
+      "id": 4345589436693173,
+      "name": "Welcome",
+      "description": "Welcome to Hyper Realistic Ragdoll!",
+      "enabled": true,
+      "created": "2026-11-01T17:13:42.86+00:00",
+      "updated": "2026-12-09T13:53:21.849+00:00",
+      "awarded": 48519309,
+      "winRate": 0.801,
+      "icon": 113680465345213
+    }
+  ],
+  "media": {
+    "screenshots": [
+      "https://tr.rbxcdn.com/180DAY-bf5a4f4843329351a933dea1dec1031f/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-0b2bba3dd60f1bebd75dceb4fd61b007/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-044ef6f4d2f8691d4b132970944a9ae4/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-bf307cb0f57212b34dc13f8195db68a5/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-15ca7613891960a5696cd3a8648305cb/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-6c67560d4b137fd20823c2b6296ed19c/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-5f4069edd2c5297cc1e39aab2ee5328e/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-4de8e9cb944695e50397a56cd05b5c7c/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-845049659a95ab8e6dcd3f5f37074cc0/768/432/Image/Png/noFilter"
+    ],
+    "icon": "https://tr.rbxcdn.com/180DAY-34d9c5d1f40e1305c1fe78adb07a9b01/512/512/Image/Png/noFilter"
+  }
+}

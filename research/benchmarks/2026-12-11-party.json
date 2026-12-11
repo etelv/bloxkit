@@ -1,0 +1,2552 @@
+{
+ "date": "2026-12-11",
+ "sorts": [
+  "top-playing-now",
+  "top-revisited",
+  "top-trending",
+  "up-and-coming"
+ ],
+ "per": 15,
+ "genre": "party",
+ "games": [
+  {
+   "universeId": 7628118889,
+   "name": "Draw Me! 🎨",
+   "charts": [
+    "top-playing-now#1",
+    "top-trending#2"
+   ],
+   "genre": "Party & Casual / Coloring & Drawing",
+   "playing": 28981,
+   "visits": 331615051,
+   "favorites": 1488231,
+   "likeRatio": 0.8655518239453367,
+   "maxPlayers": 12,
+   "ageDays": 589,
+   "updatedDaysAgo": 3,
+   "passes": [
+    {
+     "name": "Palettes+",
+     "price": 379
+    },
+    {
+     "name": "Tools Plus",
+     "price": 329
+    },
+    {
+     "name": "More React Slots",
+     "price": 150
+    },
+    {
+     "name": "2x Drawing Chance",
+     "price": 150
+    },
+    {
+     "name": "More Layers",
+     "price": 129
+    },
+    {
+     "name": "Stamp Tool",
+     "price": 429
+    },
+    {
+     "name": "More Pose Slots",
+     "price": 150
+    },
+    {
+     "name": "VIP",
+     "price": 320
+    },
+    {
+     "name": "Double Coins",
+     "price": 100
+    },
+    {
+     "name": "Supporter",
+     "price": 20
+    }
+   ],
+   "products": [
+    {
+     "name": "10,000 Coins",
+     "price": 1299
+    },
+    {
+     "name": "1,500 Coins",
+     "price": 499
+    },
+    {
+     "name": "500 Coins",
+     "price": 99
+    },
+    {
+     "name": "250 Coins",
+     "price": 60
+    },
+    {
+     "name": "50 Coins",
+     "price": 35
+    },
+    {
+     "name": "+45 Seconds",
+     "price": 30
+    },
+    {
+     "name": "-30 Seconds",
+     "price": 50
+    },
+    {
+     "name": "Be Drawn NEXT",
+     "price": 75
+    },
+    {
+     "name": "Expand Storage",
+     "price": 75
+    }
+   ],
+   "badges": [
+    {
+     "name": "Welcome to Draw Me! 🎨",
+     "winRate": 100,
+     "awarded": 66952510
+    },
+    {
+     "name": "Invite a Friend!👋",
+     "winRate": 0.4,
+     "awarded": 60357
+    },
+    {
+     "name": "First Drawing! 🖼️",
+     "winRate": 57,
+     "awarded": 43520268
+    },
+    {
+     "name": "5-Star Artist! 🖌️",
+     "winRate": 0,
+     "awarded": 161
+    },
+    {
+     "name": "First Place! 🏆",
+     "winRate": 0.1,
+     "awarded": 213412
+    },
+    {
+     "name": "Met DuoBlock! 🤝",
+     "winRate": 0,
+     "awarded": 5121
+    },
+    {
+     "name": "10 Likes! 🌟",
+     "winRate": 47.5,
+     "awarded": 37832594
+    },
+    {
+     "name": "50 Likes! 🌟",
+     "winRate": 20,
+     "awarded": 18616376
+    },
+    {
+     "name": "100 Likes! 🌟",
+     "winRate": 10.8,
+     "awarded": 10869081
+    },
+    {
+     "name": "150 Likes! 🌟",
+     "winRate": 7,
+     "awarded": 7453946
+    },
+    {
+     "name": "300 Likes! 🌟",
+     "winRate": 2.8,
+     "awarded": 3505044
+    },
+    {
+     "name": "750 Likes! 🌟",
+     "winRate": 0.6,
+     "awarded": 1052701
+    },
+    {
+     "name": "1000 Likes! 🌟",
+     "winRate": 0.4,
+     "awarded": 692442
+    },
+    {
+     "name": "1500 Likes! 🌟",
+     "winRate": 0.2,
+     "awarded": 371557
+    },
+    {
+     "name": "2500 Likes! 🌟",
+     "winRate": 0.1,
+     "awarded": 151462
+    },
+    {
+     "name": "5000 Likes! 🌟",
+     "winRate": 0,
+     "awarded": 32700
+    }
+   ]
+  },
+  {
+   "universeId": 10777508357,
+   "name": "Survive the Liminal Train",
+   "charts": [
+    "top-playing-now#2",
+    "top-trending#1",
+    "up-and-coming#1"
+   ],
+   "genre": "Party & Casual",
+   "playing": 21735,
+   "visits": 6717217,
+   "favorites": 275017,
+   "likeRatio": 0.9322751322751323,
+   "maxPlayers": 20,
+   "ageDays": 23,
+   "updatedDaysAgo": 0,
+   "passes": [
+    {
+     "name": "Driver's Seat",
+     "price": 99
+    },
+    {
+     "name": "Angel Pack",
+     "price": 1399
+    },
+    {
+     "name": "Dream Pack",
+     "price": 999
+    },
+    {
+     "name": "Moonlight Pass",
+     "price": 299
+    },
+    {
+     "name": "heart pack",
+     "price": 777
+    },
+    {
+     "name": "Starter Pack",
+     "price": 35
+    },
+    {
+     "name": "Slap pet & toy",
+     "price": 39
+    },
+    {
+     "name": "Boombox Radio",
+     "price": 109
+    },
+    {
+     "name": "Drama Pack",
+     "price": 49
+    },
+    {
+     "name": "Private Carriage",
+     "price": 199
+    },
+    {
+     "name": "2X Coins",
+     "price": 49
+    },
+    {
+     "name": "Fast Travel",
+     "price": 29
+    },
+    {
+     "name": "+1 Gear Slot",
+     "price": 39
+    }
+   ],
+   "products": [
+    {
+     "name": "Dream Catcher play",
+     "price": 49
+    },
+    {
+     "name": "Skip the Minigame",
+     "price": 19
+    },
+    {
+     "name": "Streak Save",
+     "price": 19
+    },
+    {
+     "name": "Pick the next stop",
+     "price": 15
+    },
+    {
+     "name": "Coins 2,500",
+     "price": 25
+    },
+    {
+     "name": "Coins 11,000",
+     "price": 99
+    },
+    {
+     "name": "Coins 25,000",
+     "price": 199
+    },
+    {
+     "name": "Coins 60,000",
+     "price": 399
+    },
+    {
+     "name": "Donate 5 R$",
+     "price": 5
+    },
+    {
+     "name": "Donate 10 R$",
+     "price": 10
+    },
+    {
+     "name": "Donate 25 R$",
+     "price": 25
+    },
+    {
+     "name": "Donate 50 R$",
+     "price": 50
+    },
+    {
+     "name": "Donate 100 R$",
+     "price": 100
+    },
+    {
+     "name": "Donate 250 R$",
+     "price": 250
+    },
+    {
+     "name": "Donate 500 R$",
+     "price": 500
+    },
+    {
+     "name": "Donate 1,000 R$",
+     "price": 1000
+    },
+    {
+     "name": "Donate 2,500 R$",
+     "price": 2500
+    },
+    {
+     "name": "Donate 5,000 R$",
+     "price": 5000
+    },
+    {
+     "name": "Donate 10,000 R$",
+     "price": 10000
+    },
+    {
+     "name": "Donate 25,000 R$",
+     "price": 25000
+    },
+    {
+     "name": "Donate 50,000 R$ - The whole dream",
+     "price": 50000
+    },
+    {
+     "name": "revive",
+     "price": 15
+    }
+   ],
+   "badges": [
+    {
+     "name": "Welcome Aboard",
+     "winRate": 100,
+     "awarded": 3582513
+    },
+    {
+     "name": "Escaped the Backrooms",
+     "winRate": 4.4,
+     "awarded": 80956
+    },
+    {
+     "name": "Survivor",
+     "winRate": 100,
+     "awarded": 2525247
+    },
+    {
+     "name": "???",
+     "winRate": 76.9,
+     "awarded": 1421956
+    },
+    {
+     "name": "Untouchable",
+     "winRate": 37.4,
+     "awarded": 691686
+    }
+   ]
+  },
+  {
+   "universeId": 10771015863,
+   "name": "Bro Vs Bro [1-8 Players]🎄",
+   "charts": [
+    "top-trending#3"
+   ],
+   "genre": "Party & Casual / Minigame",
+   "playing": 2933,
+   "visits": 7223324,
+   "favorites": 39039,
+   "likeRatio": 0.7864240941752025,
+   "maxPlayers": 40,
+   "ageDays": 57,
+   "updatedDaysAgo": 0,
+   "passes": [
+    {
+     "name": "1 Pick Every Match",
+     "price": 599
+    },
+    {
+     "name": "Pick Your Rounds (Permanent)",
+     "price": 99
+    },
+    {
+     "name": "2x Coins",
+     "price": 79
+    }
+   ],
+   "products": [
+    {
+     "name": "100 Gems",
+     "price": 10
+    },
+    {
+     "name": "250 Gems",
+     "price": 25
+    },
+    {
+     "name": "800 Gems",
+     "price": 79
+    },
+    {
+     "name": "1700 Gems",
+     "price": 149
+    },
+    {
+     "name": "3600 Gems",
+     "price": 299
+    },
+    {
+     "name": "9000 Gems",
+     "price": 699
+    },
+    {
+     "name": "Bro Pass Premium",
+     "price": 99
+    },
+    {
+     "name": "Bro Pass +10 Tiers",
+     "price": 39
+    },
+    {
+     "name": "Bro Pass +1 Tier",
+     "price": 5
+    },
+    {
+     "name": "Legendary Item",
+     "price": 79
+    },
+    {
+     "name": "Epic Item",
+     "price": 25
+    },
+    {
+     "name": "Featured Bundle",
+     "price": 249
+    },
+    {
+     "name": "2x Coins (1 hour)",
+     "price": 19
+    },
+    {
+     "name": "Common Item",
+     "price": 5
+    },
+    {
+     "name": "Gear Pack",
+     "price": 25
+    },
+    {
+     "name": "Flex Pack",
+     "price": 25
+    },
+    {
+     "name": "Coin Server Boost",
+     "price": 49
+    },
+    {
+     "name": "Emote Pack",
+     "price": 59
+    },
+    {
+     "name": "Gift Flex Pack",
+     "price": 25
+    },
+    {
+     "name": "Gift Emote Pack",
+     "price": 59
+    },
+    {
+     "name": "Gift Mythic Pack",
+     "price": 79
+    },
+    {
+     "name": "Emote Bundle",
+     "price": 219
+    },
+    {
+     "name": "10,000 Coins",
+     "price": 10
+    },
+    {
+     "name": "30,000 Coins",
+     "price": 25
+    },
+    {
+     "name": "Gift Rare Item",
+     "price": 9
+    },
+    {
+     "name": "Gift Epic Item",
+     "price": 25
+    },
+    {
+     "name": "Gift Legendary Item",
+     "price": 79
+    },
+    {
+     "name": "Gift Mythic Item",
+     "price": 149
+    },
+    {
+     "name": "Bro Vault Rookie Deal",
+     "price": 79
+    },
+    {
+     "name": "Bro Pass + 10 Tiers",
+     "price": 119
+    },
+    {
+     "name": "Cyber Bundle",
+     "price": 399
+    },
+    {
+     "name": "Galaxy Bundle",
+     "price": 399
+    },
+    {
+     "name": "Bro Pass + 20 Tiers",
+     "price": 149
+    },
+    {
+     "name": "Gift Bro Pass Premium",
+     "price": 99
+    },
+    {
+     "name": "Gift Pool Day Bundle",
+     "price": 399
+    },
+    {
+     "name": "Gift Magic Show Set",
+     "price": 149
+    },
+    {
+     "name": "Gift Skate Park Set",
+     "price": 199
+    },
+    {
+     "name": "Gift Galaxy Bundle",
+     "price": 399
+    },
+    {
+     "name": "Emote Collector",
+     "price": 299
+    },
+    {
+     "name": "Coin Pouch",
+     "price": 2
+    },
+    {
+     "name": "Game Pick",
+     "price": 9
+    },
+    {
+     "name": "Game Pick 2",
+     "price": 15
+    },
+    {
+     "name": "Game Pick 3",
+     "price": 12
+    },
+    {
+     "name": "5 Game Picks",
+     "price": 30
+    },
+    {
+     "name": "3 Game Picks + Pack",
+     "price": 30
+    },
+    {
+     "name": "3 Game Picks + Epic Emote",
+     "price": 30
+    },
+    {
+     "name": "100 Gems",
+     "price": 10
+    },
+    {
+     "name": "250 Gems",
+     "price": 25
+    },
+    {
+     "name": "800 Gems",
+     "price": 79
+    },
+    {
+     "name": "1700 Gems",
+     "price": 149
+    },
+    {
+     "name": "3600 Gems",
+     "price": 299
+    },
+    {
+     "name": "9000 Gems",
+     "price": 699
+    },
+    {
+     "name": "Bro Pass Premium",
+     "price": 99
+    },
+    {
+     "name": "Bro Pass +10 Tiers",
+     "price": 39
+    },
+    {
+     "name": "Bro Pass +1 Tier",
+     "price": 5
+    },
+    {
+     "name": "Legendary Item",
+     "price": 79
+    },
+    {
+     "name": "Epic Item",
+     "price": 25
+    },
+    {
+     "name": "Featured Bundle",
+     "price": 249
+    },
+    {
+     "name": "2x Coins (1 hour)",
+     "price": 19
+    },
+    {
+     "name": "Common Item",
+     "price": 5
+    },
+    {
+     "name": "Gear Pack",
+     "price": 25
+    },
+    {
+     "name": "Flex Pack",
+     "price": 25
+    },
+    {
+     "name": "Coin Server Boost",
+     "price": 49
+    },
+    {
+     "name": "Emote Pack",
+     "price": 59
+    },
+    {
+     "name": "Gift Flex Pack",
+     "price": 25
+    },
+    {
+     "name": "Gift Emote Pack",
+     "price": 59
+    },
+    {
+     "name": "Gift Mythic Pack",
+     "price": 79
+    },
+    {
+     "name": "Emote Bundle",
+     "price": 219
+    },
+    {
+     "name": "10,000 Coins",
+     "price": 10
+    },
+    {
+     "name": "30,000 Coins",
+     "price": 25
+    },
+    {
+     "name": "Gift Rare Item",
+     "price": 9
+    },
+    {
+     "name": "Gift Epic Item",
+     "price": 25
+    },
+    {
+     "name": "Gift Legendary Item",
+     "price": 79
+    },
+    {
+     "name": "Gift Mythic Item",
+     "price": 149
+    },
+    {
+     "name": "Bro Vault Rookie Deal",
+     "price": 79
+    },
+    {
+     "name": "Bro Pass + 10 Tiers",
+     "price": 119
+    },
+    {
+     "name": "Cyber Bundle",
+     "price": 399
+    },
+    {
+     "name": "Galaxy Bundle",
+     "price": 399
+    },
+    {
+     "name": "Bro Pass + 20 Tiers",
+     "price": 149
+    },
+    {
+     "name": "Gift Bro Pass Premium",
+     "price": 99
+    },
+    {
+     "name": "Gift Pool Day Bundle",
+     "price": 399
+    },
+    {
+     "name": "Gift Magic Show Set",
+     "price": 149
+    },
+    {
+     "name": "Gift Skate Park Set",
+     "price": 199
+    },
+    {
+     "name": "Gift Galaxy Bundle",
+     "price": 399
+    },
+    {
+     "name": "Emote Collector",
+     "price": 299
+    },
+    {
+     "name": "Coin Pouch",
+     "price": 2
+    },
+    {
+     "name": "Game Pick",
+     "price": 9
+    },
+    {
+     "name": "Game Pick 2",
+     "price": 15
+    },
+    {
+     "name": "Game Pick 3",
+     "price": 12
+    },
+    {
+     "name": "5 Game Picks",
+     "price": 30
+    },
+    {
+     "name": "3 Game Picks + Pack",
+     "price": 30
+    },
+    {
+     "name": "3 Game Picks + Epic Emote",
+     "price": 30
+    },
+    {
+     "name": "100 Gems",
+     "price": 10
+    },
+    {
+     "name": "250 Gems",
+     "price": 25
+    },
+    {
+     "name": "800 Gems",
+     "price": 79
+    },
+    {
+     "name": "1700 Gems",
+     "price": 149
+    },
+    {
+     "name": "3600 Gems",
+     "price": 299
+    },
+    {
+     "name": "9000 Gems",
+     "price": 699
+    },
+    {
+     "name": "Bro Pass Premium",
+     "price": 99
+    },
+    {
+     "name": "Bro Pass +10 Tiers",
+     "price": 39
+    },
+    {
+     "name": "Bro Pass +1 Tier",
+     "price": 5
+    },
+    {
+     "name": "Legendary Item",
+     "price": 79
+    },
+    {
+     "name": "Epic Item",
+     "price": 25
+    },
+    {
+     "name": "Featured Bundle",
+     "price": 249
+    },
+    {
+     "name": "2x Coins (1 hour)",
+     "price": 19
+    },
+    {
+     "name": "Common Item",
+     "price": 5
+    },
+    {
+     "name": "Gear Pack",
+     "price": 25
+    },
+    {
+     "name": "Flex Pack",
+     "price": 25
+    },
+    {
+     "name": "Coin Server Boost",
+     "price": 49
+    },
+    {
+     "name": "Emote Pack",
+     "price": 59
+    },
+    {
+     "name": "Gift Flex Pack",
+     "price": 25
+    },
+    {
+     "name": "Gift Emote Pack",
+     "price": 59
+    },
+    {
+     "name": "Gift Mythic Pack",
+     "price": 79
+    },
+    {
+     "name": "Emote Bundle",
+     "price": 219
+    },
+    {
+     "name": "10,000 Coins",
+     "price": 10
+    },
+    {
+     "name": "30,000 Coins",
+     "price": 25
+    },
+    {
+     "name": "Gift Rare Item",
+     "price": 9
+    },
+    {
+     "name": "Gift Epic Item",
+     "price": 25
+    },
+    {
+     "name": "Gift Legendary Item",
+     "price": 79
+    },
+    {
+     "name": "Gift Mythic Item",
+     "price": 149
+    },
+    {
+     "name": "Bro Vault Rookie Deal",
+     "price": 79
+    },
+    {
+     "name": "Bro Pass + 10 Tiers",
+     "price": 119
+    },
+    {
+     "name": "Cyber Bundle",
+     "price": 399
+    },
+    {
+     "name": "Galaxy Bundle",
+     "price": 399
+    },
+    {
+     "name": "Bro Pass + 20 Tiers",
+     "price": 149
+    },
+    {
+     "name": "Gift Bro Pass Premium",
+     "price": 99
+    },
+    {
+     "name": "Gift Pool Day Bundle",
+     "price": 399
+    },
+    {
+     "name": "Gift Magic Show Set",
+     "price": 149
+    },
+    {
+     "name": "Gift Skate Park Set",
+     "price": 199
+    },
+    {
+     "name": "Gift Galaxy Bundle",
+     "price": 399
+    },
+    {
+     "name": "Emote Collector",
+     "price": 299
+    },
+    {
+     "name": "Coin Pouch",
+     "price": 2
+    },
+    {
+     "name": "Game Pick",
+     "price": 9
+    },
+    {
+     "name": "Game Pick 2",
+     "price": 15
+    },
+    {
+     "name": "Game Pick 3",
+     "price": 12
+    },
+    {
+     "name": "5 Game Picks",
+     "price": 30
+    },
+    {
+     "name": "3 Game Picks + Pack",
+     "price": 30
+    },
+    {
+     "name": "3 Game Picks + Epic Emote",
+     "price": 30
+    },
+    {
+     "name": "100 Gems",
+     "price": 10
+    },
+    {
+     "name": "250 Gems",
+     "price": 25
+    },
+    {
+     "name": "800 Gems",
+     "price": 79
+    },
+    {
+     "name": "1700 Gems",
+     "price": 149
+    },
+    {
+     "name": "3600 Gems",
+     "price": 299
+    },
+    {
+     "name": "9000 Gems",
+     "price": 699
+    },
+    {
+     "name": "Bro Pass Premium",
+     "price": 99
+    },
+    {
+     "name": "Bro Pass +10 Tiers",
+     "price": 39
+    },
+    {
+     "name": "Bro Pass +1 Tier",
+     "price": 5
+    },
+    {
+     "name": "Legendary Item",
+     "price": 79
+    },
+    {
+     "name": "Epic Item",
+     "price": 25
+    },
+    {
+     "name": "Featured Bundle",
+     "price": 249
+    },
+    {
+     "name": "2x Coins (1 hour)",
+     "price": 19
+    },
+    {
+     "name": "Common Item",
+     "price": 5
+    },
+    {
+     "name": "Gear Pack",
+     "price": 25
+    },
+    {
+     "name": "Flex Pack",
+     "price": 25
+    },
+    {
+     "name": "Coin Server Boost",
+     "price": 49
+    },
+    {
+     "name": "Emote Pack",
+     "price": 59
+    },
+    {
+     "name": "Gift Flex Pack",
+     "price": 25
+    },
+    {
+     "name": "Gift Emote Pack",
+     "price": 59
+    },
+    {
+     "name": "Gift Mythic Pack",
+     "price": 79
+    },
+    {
+     "name": "Emote Bundle",
+     "price": 219
+    },
+    {
+     "name": "10,000 Coins",
+     "price": 10
+    },
+    {
+     "name": "30,000 Coins",
+     "price": 25
+    },
+    {
+     "name": "Gift Rare Item",
+     "price": 9
+    },
+    {
+     "name": "Gift Epic Item",
+     "price": 25
+    },
+    {
+     "name": "Gift Legendary Item",
+     "price": 79
+    },
+    {
+     "name": "Gift Mythic Item",
+     "price": 149
+    },
+    {
+     "name": "Bro Vault Rookie Deal",
+     "price": 79
+    },
+    {
+     "name": "Bro Pass + 10 Tiers",
+     "price": 119
+    },
+    {
+     "name": "Cyber Bundle",
+     "price": 399
+    },
+    {
+     "name": "Galaxy Bundle",
+     "price": 399
+    },
+    {
+     "name": "Bro Pass + 20 Tiers",
+     "price": 149
+    },
+    {
+     "name": "Gift Bro Pass Premium",
+     "price": 99
+    },
+    {
+     "name": "Gift Pool Day Bundle",
+     "price": 399
+    },
+    {
+     "name": "Gift Magic Show Set",
+     "price": 149
+    },
+    {
+     "name": "Gift Skate Park Set",
+     "price": 199
+    },
+    {
+     "name": "Gift Galaxy Bundle",
+     "price": 399
+    },
+    {
+     "name": "Emote Collector",
+     "price": 299
+    },
+    {
+     "name": "Coin Pouch",
+     "price": 2
+    },
+    {
+     "name": "Game Pick",
+     "price": 9
+    },
+    {
+     "name": "Game Pick 2",
+     "price": 15
+    },
+    {
+     "name": "Game Pick 3",
+     "price": 12
+    },
+    {
+     "name": "5 Game Picks",
+     "price": 30
+    },
+    {
+     "name": "3 Game Picks + Pack",
+     "price": 30
+    },
+    {
+     "name": "3 Game Picks + Epic Emote",
+     "price": 30
+    },
+    {
+     "name": "100 Gems",
+     "price": 10
+    },
+    {
+     "name": "250 Gems",
+     "price": 25
+    },
+    {
+     "name": "800 Gems",
+     "price": 79
+    },
+    {
+     "name": "1700 Gems",
+     "price": 149
+    },
+    {
+     "name": "3600 Gems",
+     "price": 299
+    },
+    {
+     "name": "9000 Gems",
+     "price": 699
+    },
+    {
+     "name": "Bro Pass Premium",
+     "price": 99
+    },
+    {
+     "name": "Bro Pass +10 Tiers",
+     "price": 39
+    },
+    {
+     "name": "Bro Pass +1 Tier",
+     "price": 5
+    },
+    {
+     "name": "Legendary Item",
+     "price": 79
+    },
+    {
+     "name": "Epic Item",
+     "price": 25
+    },
+    {
+     "name": "Featured Bundle",
+     "price": 249
+    },
+    {
+     "name": "2x Coins (1 hour)",
+     "price": 19
+    },
+    {
+     "name": "Common Item",
+     "price": 5
+    },
+    {
+     "name": "Gear Pack",
+     "price": 25
+    },
+    {
+     "name": "Flex Pack",
+     "price": 25
+    },
+    {
+     "name": "Coin Server Boost",
+     "price": 49
+    },
+    {
+     "name": "Emote Pack",
+     "price": 59
+    },
+    {
+     "name": "Gift Flex Pack",
+     "price": 25
+    },
+    {
+     "name": "Gift Emote Pack",
+     "price": 59
+    },
+    {
+     "name": "Gift Mythic Pack",
+     "price": 79
+    },
+    {
+     "name": "Emote Bundle",
+     "price": 219
+    },
+    {
+     "name": "10,000 Coins",
+     "price": 10
+    },
+    {
+     "name": "30,000 Coins",
+     "price": 25
+    },
+    {
+     "name": "Gift Rare Item",
+     "price": 9
+    },
+    {
+     "name": "Gift Epic Item",
+     "price": 25
+    },
+    {
+     "name": "Gift Legendary Item",
+     "price": 79
+    },
+    {
+     "name": "Gift Mythic Item",
+     "price": 149
+    },
+    {
+     "name": "Bro Vault Rookie Deal",
+     "price": 79
+    },
+    {
+     "name": "Bro Pass + 10 Tiers",
+     "price": 119
+    },
+    {
+     "name": "Cyber Bundle",
+     "price": 399
+    },
+    {
+     "name": "Galaxy Bundle",
+     "price": 399
+    },
+    {
+     "name": "Bro Pass + 20 Tiers",
+     "price": 149
+    },
+    {
+     "name": "Gift Bro Pass Premium",
+     "price": 99
+    },
+    {
+     "name": "Gift Pool Day Bundle",
+     "price": 399
+    },
+    {
+     "name": "Gift Magic Show Set",
+     "price": 149
+    },
+    {
+     "name": "Gift Skate Park Set",
+     "price": 199
+    },
+    {
+     "name": "Gift Galaxy Bundle",
+     "price": 399
+    },
+    {
+     "name": "Emote Collector",
+     "price": 299
+    },
+    {
+     "name": "Coin Pouch",
+     "price": 2
+    },
+    {
+     "name": "Game Pick",
+     "price": 9
+    },
+    {
+     "name": "Game Pick 2",
+     "price": 15
+    },
+    {
+     "name": "Game Pick 3",
+     "price": 12
+    },
+    {
+     "name": "5 Game Picks",
+     "price": 30
+    },
+    {
+     "name": "3 Game Picks + Pack",
+     "price": 30
+    },
+    {
+     "name": "3 Game Picks + Epic Emote",
+     "price": 30
+    },
+    {
+     "name": "100 Gems",
+     "price": 10
+    },
+    {
+     "name": "250 Gems",
+     "price": 25
+    },
+    {
+     "name": "800 Gems",
+     "price": 79
+    },
+    {
+     "name": "1700 Gems",
+     "price": 149
+    },
+    {
+     "name": "3600 Gems",
+     "price": 299
+    },
+    {
+     "name": "9000 Gems",
+     "price": 699
+    },
+    {
+     "name": "Bro Pass Premium",
+     "price": 99
+    },
+    {
+     "name": "Bro Pass +10 Tiers",
+     "price": 39
+    },
+    {
+     "name": "Bro Pass +1 Tier",
+     "price": 5
+    },
+    {
+     "name": "Legendary Item",
+     "price": 79
+    },
+    {
+     "name": "Epic Item",
+     "price": 25
+    },
+    {
+     "name": "Featured Bundle",
+     "price": 249
+    },
+    {
+     "name": "2x Coins (1 hour)",
+     "price": 19
+    },
+    {
+     "name": "Common Item",
+     "price": 5
+    },
+    {
+     "name": "Gear Pack",
+     "price": 25
+    },
+    {
+     "name": "Flex Pack",
+     "price": 25
+    },
+    {
+     "name": "Coin Server Boost",
+     "price": 49
+    },
+    {
+     "name": "Emote Pack",
+     "price": 59
+    },
+    {
+     "name": "Gift Flex Pack",
+     "price": 25
+    },
+    {
+     "name": "Gift Emote Pack",
+     "price": 59
+    },
+    {
+     "name": "Gift Mythic Pack",
+     "price": 79
+    },
+    {
+     "name": "Emote Bundle",
+     "price": 219
+    },
+    {
+     "name": "10,000 Coins",
+     "price": 10
+    },
+    {
+     "name": "30,000 Coins",
+     "price": 25
+    },
+    {
+     "name": "Gift Rare Item",
+     "price": 9
+    },
+    {
+     "name": "Gift Epic Item",
+     "price": 25
+    },
+    {
+     "name": "Gift Legendary Item",
+     "price": 79
+    },
+    {
+     "name": "Gift Mythic Item",
+     "price": 149
+    },
+    {
+     "name": "Bro Vault Rookie Deal",
+     "price": 79
+    },
+    {
+     "name": "Bro Pass + 10 Tiers",
+     "price": 119
+    },
+    {
+     "name": "Cyber Bundle",
+     "price": 399
+    },
+    {
+     "name": "Galaxy Bundle",
+     "price": 399
+    },
+    {
+     "name": "Bro Pass + 20 Tiers",
+     "price": 149
+    },
+    {
+     "name": "Gift Bro Pass Premium",
+     "price": 99
+    },
+    {
+     "name": "Gift Pool Day Bundle",
+     "price": 399
+    },
+    {
+     "name": "Gift Magic Show Set",
+     "price": 149
+    },
+    {
+     "name": "Gift Skate Park Set",
+     "price": 199
+    },
+    {
+     "name": "Gift Galaxy Bundle",
+     "price": 399
+    },
+    {
+     "name": "Emote Collector",
+     "price": 299
+    },
+    {
+     "name": "Coin Pouch",
+     "price": 2
+    },
+    {
+     "name": "Game Pick",
+     "price": 9
+    },
+    {
+     "name": "Game Pick 2",
+     "price": 15
+    },
+    {
+     "name": "Game Pick 3",
+     "price": 12
+    },
+    {
+     "name": "5 Game Picks",
+     "price": 30
+    },
+    {
+     "name": "3 Game Picks + Pack",
+     "price": 30
+    },
+    {
+     "name": "3 Game Picks + Epic Emote",
+     "price": 30
+    },
+    {
+     "name": "100 Gems",
+     "price": 10
+    },
+    {
+     "name": "250 Gems",
+     "price": 25
+    },
+    {
+     "name": "800 Gems",
+     "price": 79
+    },
+    {
+     "name": "1700 Gems",
+     "price": 149
+    },
+    {
+     "name": "3600 Gems",
+     "price": 299
+    },
+    {
+     "name": "9000 Gems",
+     "price": 699
+    },
+    {
+     "name": "Bro Pass Premium",
+     "price": 99
+    },
+    {
+     "name": "Bro Pass +10 Tiers",
+     "price": 39
+    },
+    {
+     "name": "Bro Pass +1 Tier",
+     "price": 5
+    },
+    {
+     "name": "Legendary Item",
+     "price": 79
+    },
+    {
+     "name": "Epic Item",
+     "price": 25
+    },
+    {
+     "name": "Featured Bundle",
+     "price": 249
+    },
+    {
+     "name": "2x Coins (1 hour)",
+     "price": 19
+    },
+    {
+     "name": "Common Item",
+     "price": 5
+    },
+    {
+     "name": "Gear Pack",
+     "price": 25
+    },
+    {
+     "name": "Flex Pack",
+     "price": 25
+    },
+    {
+     "name": "Coin Server Boost",
+     "price": 49
+    },
+    {
+     "name": "Emote Pack",
+     "price": 59
+    },
+    {
+     "name": "Gift Flex Pack",
+     "price": 25
+    },
+    {
+     "name": "Gift Emote Pack",
+     "price": 59
+    },
+    {
+     "name": "Gift Mythic Pack",
+     "price": 79
+    },
+    {
+     "name": "Emote Bundle",
+     "price": 219
+    },
+    {
+     "name": "10,000 Coins",
+     "price": 10
+    },
+    {
+     "name": "30,000 Coins",
+     "price": 25
+    },
+    {
+     "name": "Gift Rare Item",
+     "price": 9
+    },
+    {
+     "name": "Gift Epic Item",
+     "price": 25
+    },
+    {
+     "name": "Gift Legendary Item",
+     "price": 79
+    },
+    {
+     "name": "Gift Mythic Item",
+     "price": 149
+    },
+    {
+     "name": "Bro Vault Rookie Deal",
+     "price": 79
+    },
+    {
+     "name": "Bro Pass + 10 Tiers",
+     "price": 119
+    },
+    {
+     "name": "Cyber Bundle",
+     "price": 399
+    },
+    {
+     "name": "Galaxy Bundle",
+     "price": 399
+    },
+    {
+     "name": "Bro Pass + 20 Tiers",
+     "price": 149
+    },
+    {
+     "name": "Gift Bro Pass Premium",
+     "price": 99
+    },
+    {
+     "name": "Gift Pool Day Bundle",
+     "price": 399
+    },
+    {
+     "name": "Gift Magic Show Set",
+     "price": 149
+    },
+    {
+     "name": "Gift Skate Park Set",
+     "price": 199
+    },
+    {
+     "name": "Gift Galaxy Bundle",
+     "price": 399
+    },
+    {
+     "name": "Emote Collector",
+     "price": 299
+    },
+    {
+     "name": "Coin Pouch",
+     "price": 2
+    },
+    {
+     "name": "Game Pick",
+     "price": 9
+    },
+    {
+     "name": "Game Pick 2",
+     "price": 15
+    },
+    {
+     "name": "Game Pick 3",
+     "price": 12
+    },
+    {
+     "name": "5 Game Picks",
+     "price": 30
+    },
+    {
+     "name": "3 Game Picks + Pack",
+     "price": 30
+    },
+    {
+     "name": "3 Game Picks + Epic Emote",
+     "price": 30
+    },
+    {
+     "name": "100 Gems",
+     "price": 10
+    },
+    {
+     "name": "250 Gems",
+     "price": 25
+    },
+    {
+     "name": "800 Gems",
+     "price": 79
+    },
+    {
+     "name": "1700 Gems",
+     "price": 149
+    },
+    {
+     "name": "3600 Gems",
+     "price": 299
+    },
+    {
+     "name": "9000 Gems",
+     "price": 699
+    },
+    {
+     "name": "Bro Pass Premium",
+     "price": 99
+    },
+    {
+     "name": "Bro Pass +10 Tiers",
+     "price": 39
+    },
+    {
+     "name": "Bro Pass +1 Tier",
+     "price": 5
+    },
+    {
+     "name": "Legendary Item",
+     "price": 79
+    },
+    {
+     "name": "Epic Item",
+     "price": 25
+    },
+    {
+     "name": "Featured Bundle",
+     "price": 249
+    },
+    {
+     "name": "2x Coins (1 hour)",
+     "price": 19
+    },
+    {
+     "name": "Common Item",
+     "price": 5
+    },
+    {
+     "name": "Gear Pack",
+     "price": 25
+    },
+    {
+     "name": "Flex Pack",
+     "price": 25
+    },
+    {
+     "name": "Coin Server Boost",
+     "price": 49
+    },
+    {
+     "name": "Emote Pack",
+     "price": 59
+    },
+    {
+     "name": "Gift Flex Pack",
+     "price": 25
+    },
+    {
+     "name": "Gift Emote Pack",
+     "price": 59
+    },
+    {
+     "name": "Gift Mythic Pack",
+     "price": 79
+    },
+    {
+     "name": "Emote Bundle",
+     "price": 219
+    },
+    {
+     "name": "10,000 Coins",
+     "price": 10
+    },
+    {
+     "name": "30,000 Coins",
+     "price": 25
+    },
+    {
+     "name": "Gift Rare Item",
+     "price": 9
+    },
+    {
+     "name": "Gift Epic Item",
+     "price": 25
+    },
+    {
+     "name": "Gift Legendary Item",
+     "price": 79
+    },
+    {
+     "name": "Gift Mythic Item",
+     "price": 149
+    },
+    {
+     "name": "Bro Vault Rookie Deal",
+     "price": 79
+    },
+    {
+     "name": "Bro Pass + 10 Tiers",
+     "price": 119
+    },
+    {
+     "name": "Cyber Bundle",
+     "price": 399
+    },
+    {
+     "name": "Galaxy Bundle",
+     "price": 399
+    },
+    {
+     "name": "Bro Pass + 20 Tiers",
+     "price": 149
+    },
+    {
+     "name": "Gift Bro Pass Premium",
+     "price": 99
+    },
+    {
+     "name": "Gift Pool Day Bundle",
+     "price": 399
+    },
+    {
+     "name": "Gift Magic Show Set",
+     "price": 149
+    },
+    {
+     "name": "Gift Skate Park Set",
+     "price": 199
+    },
+    {
+     "name": "Gift Galaxy Bundle",
+     "price": 399
+    },
+    {
+     "name": "Emote Collector",
+     "price": 299
+    },
+    {
+     "name": "Coin Pouch",
+     "price": 2
+    },
+    {
+     "name": "Game Pick",
+     "price": 9
+    },
+    {
+     "name": "Game Pick 2",
+     "price": 15
+    },
+    {
+     "name": "Game Pick 3",
+     "price": 12
+    },
+    {
+     "name": "5 Game Picks",
+     "price": 30
+    },
+    {
+     "name": "3 Game Picks + Pack",
+     "price": 30
+    },
+    {
+     "name": "3 Game Picks + Epic Emote",
+     "price": 30
+    },
+    {
+     "name": "100 Gems",
+     "price": 10
+    },
+    {
+     "name": "250 Gems",
+     "price": 25
+    },
+    {
+     "name": "800 Gems",
+     "price": 79
+    },
+    {
+     "name": "1700 Gems",
+     "price": 149
+    },
+    {
+     "name": "3600 Gems",
+     "price": 299
+    },
+    {
+     "name": "9000 Gems",
+     "price": 699
+    },
+    {
+     "name": "Bro Pass Premium",
+     "price": 99
+    },
+    {
+     "name": "Bro Pass +10 Tiers",
+     "price": 39
+    },
+    {
+     "name": "Bro Pass +1 Tier",
+     "price": 5
+    },
+    {
+     "name": "Legendary Item",
+     "price": 79
+    },
+    {
+     "name": "Epic Item",
+     "price": 25
+    },
+    {
+     "name": "Featured Bundle",
+     "price": 249
+    },
+    {
+     "name": "2x Coins (1 hour)",
+     "price": 19
+    },
+    {
+     "name": "Common Item",
+     "price": 5
+    },
+    {
+     "name": "Gear Pack",
+     "price": 25
+    },
+    {
+     "name": "Flex Pack",
+     "price": 25
+    },
+    {
+     "name": "Coin Server Boost",
+     "price": 49
+    },
+    {
+     "name": "Emote Pack",
+     "price": 59
+    },
+    {
+     "name": "Gift Flex Pack",
+     "price": 25
+    },
+    {
+     "name": "Gift Emote Pack",
+     "price": 59
+    },
+    {
+     "name": "Gift Mythic Pack",
+     "price": 79
+    },
+    {
+     "name": "Emote Bundle",
+     "price": 219
+    },
+    {
+     "name": "10,000 Coins",
+     "price": 10
+    },
+    {
+     "name": "30,000 Coins",
+     "price": 25
+    },
+    {
+     "name": "Gift Rare Item",
+     "price": 9
+    },
+    {
+     "name": "Gift Epic Item",
+     "price": 25
+    },
+    {
+     "name": "Gift Legendary Item",
+     "price": 79
+    },
+    {
+     "name": "Gift Mythic Item",
+     "price": 149
+    },
+    {
+     "name": "Bro Vault Rookie Deal",
+     "price": 79
+    },
+    {
+     "name": "Bro Pass + 10 Tiers",
+     "price": 119
+    },
+    {
+     "name": "Cyber Bundle",
+     "price": 399
+    },
+    {
+     "name": "Galaxy Bundle",
+     "price": 399
+    },
+    {
+     "name": "Bro Pass + 20 Tiers",
+     "price": 149
+    },
+    {
+     "name": "Gift Bro Pass Premium",
+     "price": 99
+    },
+    {
+     "name": "Gift Pool Day Bundle",
+     "price": 399
+    },
+    {
+     "name": "Gift Magic Show Set",
+     "price": 149
+    },
+    {
+     "name": "Gift Skate Park Set",
+     "price": 199
+    },
+    {
+     "name": "Gift Galaxy Bundle",
+     "price": 399
+    },
+    {
+     "name": "Emote Collector",
+     "price": 299
+    },
+    {
+     "name": "Coin Pouch",
+     "price": 2
+    },
+    {
+     "name": "Game Pick",
+     "price": 9
+    },
+    {
+     "name": "Game Pick 2",
+     "price": 15
+    },
+    {
+     "name": "Game Pick 3",
+     "price": 12
+    },
+    {
+     "name": "5 Game Picks",
+     "price": 30
+    },
+    {
+     "name": "3 Game Picks + Pack",
+     "price": 30
+    },
+    {
+     "name": "3 Game Picks + Epic Emote",
+     "price": 30
+    },
+    {
+     "name": "100 Gems",
+     "price": 10
+    },
+    {
+     "name": "250 Gems",
+     "price": 25
+    },
+    {
+     "name": "800 Gems",
+     "price": 79
+    },
+    {
+     "name": "1700 Gems",
+     "price": 149
+    },
+    {
+     "name": "3600 Gems",
+     "price": 299
+    },
+    {
+     "name": "9000 Gems",
+     "price": 699
+    },
+    {
+     "name": "Bro Pass Premium",
+     "price": 99
+    },
+    {
+     "name": "Bro Pass +10 Tiers",
+     "price": 39
+    },
+    {
+     "name": "Bro Pass +1 Tier",
+     "price": 5
+    },
+    {
+     "name": "Legendary Item",
+     "price": 79
+    },
+    {
+     "name": "Epic Item",
+     "price": 25
+    },
+    {
+     "name": "Featured Bundle",
+     "price": 249
+    },
+    {
+     "name": "2x Coins (1 hour)",
+     "price": 19
+    },
+    {
+     "name": "Common Item",
+     "price": 5
+    },
+    {
+     "name": "Gear Pack",
+     "price": 25
+    },
+    {
+     "name": "Flex Pack",
+     "price": 25
+    },
+    {
+     "name": "Coin Server Boost",
+     "price": 49
+    },
+    {
+     "name": "Emote Pack",
+     "price": 59
+    },
+    {
+     "name": "Gift Flex Pack",
+     "price": 25
+    },
+    {
+     "name": "Gift Emote Pack",
+     "price": 59
+    },
+    {
+     "name": "Gift Mythic Pack",
+     "price": 79
+    },
+    {
+     "name": "Emote Bundle",
+     "price": 219
+    },
+    {
+     "name": "10,000 Coins",
+     "price": 10
+    },
+    {
+     "name": "30,000 Coins",
+     "price": 25
+    },
+    {
+     "name": "Gift Rare Item",
+     "price": 9
+    },
+    {
+     "name": "Gift Epic Item",
+     "price": 25
+    },
+    {
+     "name": "Gift Legendary Item",
+     "price": 79
+    },
+    {
+     "name": "Gift Mythic Item",
+     "price": 149
+    },
+    {
+     "name": "Bro Vault Rookie Deal",
+     "price": 79
+    },
+    {
+     "name": "Bro Pass + 10 Tiers",
+     "price": 119
+    },
+    {
+     "name": "Cyber Bundle",
+     "price": 399
+    },
+    {
+     "name": "Galaxy Bundle",
+     "price": 399
+    },
+    {
+     "name": "Bro Pass + 20 Tiers",
+     "price": 149
+    },
+    {
+     "name": "Gift Bro Pass Premium",
+     "price": 99
+    },
+    {
+     "name": "Gift Pool Day Bundle",
+     "price": 399
+    },
+    {
+     "name": "Gift Magic Show Set",
+     "price": 149
+    },
+    {
+     "name": "Gift Skate Park Set",
+     "price": 199
+    },
+    {
+     "name": "Gift Galaxy Bundle",
+     "price": 399
+    },
+    {
+     "name": "Emote Collector",
+     "price": 299
+    },
+    {
+     "name": "Coin Pouch",
+     "price": 2
+    },
+    {
+     "name": "Game Pick",
+     "price": 9
+    },
+    {
+     "name": "Game Pick 2",
+     "price": 15
+    },
+    {
+     "name": "Game Pick 3",
+     "price": 12
+    },
+    {
+     "name": "5 Game Picks",
+     "price": 30
+    },
+    {
+     "name": "3 Game Picks + Pack",
+     "price": 30
+    },
+    {
+     "name": "3 Game Picks + Epic Emote",
+     "price": 30
+    }
+   ],
+   "badges": []
+  },
+  {
+   "universeId": 10778025805,
+   "name": "[ONE BLOCK] Cubeyard Minigames",
+   "charts": [
+    "top-trending#4",
+    "up-and-coming#2"
+   ],
+   "genre": "Party & Casual / Minigame",
+   "playing": 4529,
+   "visits": 2454825,
+   "favorites": 39419,
+   "likeRatio": 0.6852540272614622,
+   "maxPlayers": 24,
+   "ageDays": 21,
+   "updatedDaysAgo": 1,
+   "passes": [
+    {
+     "name": "Command Access",
+     "price": 249
+    },
+    {
+     "name": "Creative Mode",
+     "price": 199
+    },
+    {
+     "name": "All Games",
+     "price": 499
+    },
+    {
+     "name": "VIP",
+     "price": 399
+    }
+   ],
+   "products": [
+    {
+     "name": "500 Coins",
+     "price": 49
+    },
+    {
+     "name": "1,200 Coins",
+     "price": 99
+    },
+    {
+     "name": "3,000 Coins",
+     "price": 199
+    },
+    {
+     "name": "8,000 Coins",
+     "price": 449
+    },
+    {
+     "name": "Starter Bundle",
+     "price": 99
+    },
+    {
+     "name": "Aurora Cape",
+     "price": 149
+    },
+    {
+     "name": "Inferno Cape",
+     "price": 149
+    },
+    {
+     "name": "Flame Trail",
+     "price": 99
+    },
+    {
+     "name": "Enchant Trail",
+     "price": 99
+    },
+    {
+     "name": "Rainbow Trail",
+     "price": 99
+    },
+    {
+     "name": "Rainbow Name",
+     "price": 79
+    },
+    {
+     "name": "Lightning Strike Win Effect",
+     "price": 99
+    },
+    {
+     "name": "Totem Burst Kill Effect",
+     "price": 99
+    },
+    {
+     "name": "Mini Void Dragon",
+     "price": 149
+    },
+    {
+     "name": "Pocket Ghast",
+     "price": 99
+    },
+    {
+     "name": "Baby Warden",
+     "price": 149
+    },
+    {
+     "name": "Emberforge Tools",
+     "price": 99
+    },
+    {
+     "name": "Void Dragon Tools",
+     "price": 149
+    },
+    {
+     "name": "Prismatic Tools",
+     "price": 149
+    },
+    {
+     "name": "Blazing Flame Name Icon",
+     "price": 49
+    },
+    {
+     "name": "Rainbow Star Name Icon",
+     "price": 75
+    },
+    {
+     "name": "Ender Eye Name Icon",
+     "price": 75
+    },
+    {
+     "name": "Nether Portal Pack",
+     "price": 25
+    },
+    {
+     "name": "Iron Pack",
+     "price": 25
+    },
+    {
+     "name": "Diamond Pack",
+     "price": 49
+    },
+    {
+     "name": "End Portal Pack",
+     "price": 49
+    },
+    {
+     "name": "Netherite Pack",
+     "price": 99
+    },
+    {
+     "name": "Bedrock Tools",
+     "price": 75
+    },
+    {
+     "name": "Shatter Crystals",
+     "price": 99
+    },
+    {
+     "name": "Slay the Dragon",
+     "price": 129
+    },
+    {
+     "name": "Pirate Parrot",
+     "price": 99
+    },
+    {
+     "name": "Sleepy Fox",
+     "price": 99
+    },
+    {
+     "name": "Baby Panda",
+     "price": 149
+    },
+    {
+     "name": "Hop Frog",
+     "price": 79
+    },
+    {
+     "name": "Armadillo",
+     "price": 79
+    }
+   ],
+   "badges": []
+  },
+  {
+   "universeId": 10774963532,
+   "name": "50 Player Musical Chairs",
+   "charts": [
+    "up-and-coming#3"
+   ],
+   "genre": "Party & Casual / Childhood Game",
+   "playing": 6486,
+   "visits": 2955543,
+   "favorites": 177313,
+   "likeRatio": 0.6763406940063091,
+   "maxPlayers": 8,
+   "ageDays": 35,
+   "updatedDaysAgo": 0,
+   "passes": [
+    {
+     "name": "VIP",
+     "price": 84
+    },
+    {
+     "name": "2x Coins",
+     "price": 67
+    }
+   ],
+   "products": [
+    {
+     "name": "Choose Map",
+     "price": 17
+    },
+    {
+     "name": "Kraken Chair",
+     "price": 50
+    },
+    {
+     "name": "Angelic Chair",
+     "price": 71
+    },
+    {
+     "name": "Devourer Chair",
+     "price": 60
+    },
+    {
+     "name": "Stars Trail",
+     "price": 25
+    },
+    {
+     "name": "Lightning Trail",
+     "price": 38
+    },
+    {
+     "name": "Galaxy Trail",
+     "price": 50
+    },
+    {
+     "name": "Tiny Coin Pack",
+     "price": 17
+    },
+    {
+     "name": "Big Coin Pack",
+     "price": 50
+    },
+    {
+     "name": "Huge Coin Pack",
+     "price": 167
+    },
+    {
+     "name": "Gift: VIP",
+     "price": 84
+    },
+    {
+     "name": "Gift: 2x Coins",
+     "price": 67
+    },
+    {
+     "name": "Disaster: Banana Rain",
+     "price": 13
+    },
+    {
+     "name": "Disaster: Tsunami",
+     "price": 41
+    },
+    {
+     "name": "Disaster: Meteor Shower",
+     "price": 27
+    },
+    {
+     "name": "Disaster: Tornado",
+     "price": 34
+    },
+    {
+     "name": "Disaster: Nuke",
+     "price": 99
+    },
+    {
+     "name": "Revive",
+     "price": 39
+    },
+    {
+     "name": "Disaster: Big Freeze",
+     "price": 20
+    },
+    {
+     "name": "Disaster: Moon Gravity",
+     "price": 24
+    }
+   ],
+   "badges": [
+    {
+     "name": "Welcome to Musical Chairs!",
+     "winRate": 100,
+     "awarded": 1969237
+    },
+    {
+     "name": "Obby Champion",
+     "winRate": 100,
+     "awarded": 1205344
+    },
+    {
+     "name": "First Win!",
+     "winRate": 80.3,
+     "awarded": 578785
+    }
+   ]
+  }
+ ]
+}

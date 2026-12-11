@@ -1,0 +1,616 @@
+{
+  "takenAt": "2026-12-11T12:47:28.510Z",
+  "game": {
+    "universeId": 10777305926,
+    "placeId": 78203199643918,
+    "name": "untitled monkey game",
+    "description": "escape the monster. you're an ape with no legs, just arms. push off the floor and walls to run, climb and leap.\n\nhow to play\n⏳ survive for as long as you can \n🐒 run, climb and hide. avoid being caught\n🔨 stun the monster with weapons and save your friends\n👹 or play as the monster and catch every monkey\n\ncontrols\n[wasd] move  [shift] sprint  [space] leap\n[e] pick up  [click] attack  [g] drop\n[q] hand talk  [mash space] break free\n\nmonster\n[click] to attack \n\n💬 join our community! link in the socials below\n\nTags: Horror, Scary, Monster, Lab, Backrooms, Experiment, Survival, Escape, Gorilla Tag, Monkey, Ape, Gorilla, Chase, Multiplayer",
+    "creator": "The Real Verity",
+    "creatorType": "Group",
+    "genre": "All",
+    "genreL1": "Survival",
+    "genreL2": "",
+    "playing": 34913,
+    "visits": 73957796,
+    "favorites": 174508,
+    "maxPlayers": 10,
+    "created": "2026-11-17T07:09:48.36Z",
+    "updated": "2026-12-11T12:41:14.809Z",
+    "price": null,
+    "copyable": false,
+    "upVotes": 52687,
+    "downVotes": 10443,
+    "likeRatio": 0.8345794392523365
+  },
+  "passes": [
+    {
+      "id": 2092615621,
+      "name": "Monkey Color",
+      "description": "",
+      "price": 29,
+      "forSale": true,
+      "icon": 126777295470772,
+      "created": "2026-11-23T22:26:53.78Z",
+      "updated": "2026-12-01T18:14:51.415Z"
+    },
+    {
+      "id": 2093797656,
+      "name": "VIP",
+      "description": "",
+      "price": 249,
+      "forSale": true,
+      "icon": 89632203129025,
+      "created": "2026-11-23T18:41:55.304Z",
+      "updated": "2026-11-24T00:08:16.472Z"
+    },
+    {
+      "id": 2097043391,
+      "name": "2x Monster Chance",
+      "description": "",
+      "price": 199,
+      "forSale": true,
+      "icon": 84269677374103,
+      "created": "2026-11-23T20:29:01.144Z",
+      "updated": "2026-11-24T00:08:16.473Z"
+    },
+    {
+      "id": 2093335600,
+      "name": "Radio",
+      "description": "",
+      "price": 79,
+      "forSale": true,
+      "icon": 109399565032565,
+      "created": "2026-11-23T20:28:52.802Z",
+      "updated": "2026-11-24T00:08:16.472Z"
+    },
+    {
+      "id": 2096803484,
+      "name": "2x Coins",
+      "description": "",
+      "price": 349,
+      "forSale": true,
+      "icon": 77772787530264,
+      "created": "2026-11-23T20:28:46.995Z",
+      "updated": "2026-11-24T00:08:16.472Z"
+    }
+  ],
+  "products": [
+    {
+      "id": 3733005949,
+      "name": "Revive",
+      "description": "Come back to life in the round with the Ultra Instinct aura. Everyone watches your transformation.",
+      "price": 19,
+      "forSale": true,
+      "icon": 105260785747243,
+      "created": "2026-11-18T08:38:12.818Z",
+      "updated": "2026-11-26T19:23:20.031Z"
+    },
+    {
+      "id": 3733907208,
+      "name": "HANDFUL - 250 Coins",
+      "description": "250 coins.",
+      "price": 49,
+      "forSale": true,
+      "icon": 79209590955024,
+      "created": "2026-11-20T12:23:24.93Z",
+      "updated": "2026-11-24T00:08:16.611Z"
+    },
+    {
+      "id": 3733907276,
+      "name": "STACK - 550 Coins",
+      "description": "550 coins (+10% bonus).",
+      "price": 99,
+      "forSale": true,
+      "icon": 78840050445417,
+      "created": "2026-11-20T12:23:42.791Z",
+      "updated": "2026-11-24T00:08:16.611Z"
+    },
+    {
+      "id": 3733907285,
+      "name": "PILE - 1,200 Coins",
+      "description": "1,200 coins (+20% bonus).",
+      "price": 199,
+      "forSale": true,
+      "icon": 97807015263694,
+      "created": "2026-11-20T12:23:45.606Z",
+      "updated": "2026-11-24T00:08:16.611Z"
+    },
+    {
+      "id": 3733907292,
+      "name": "SACK - 2,600 Coins",
+      "description": "2,600 coins (+30% bonus).",
+      "price": 399,
+      "forSale": true,
+      "icon": 124842858948624,
+      "created": "2026-11-20T12:23:49.822Z",
+      "updated": "2026-11-24T00:08:16.611Z"
+    },
+    {
+      "id": 3733907300,
+      "name": "CHEST - 5,500 Coins",
+      "description": "5,500 coins (+38% bonus).",
+      "price": 799,
+      "forSale": true,
+      "icon": 138137982399220,
+      "created": "2026-11-20T12:23:52.803Z",
+      "updated": "2026-11-24T00:08:16.611Z"
+    },
+    {
+      "id": 3733907312,
+      "name": "VAULT - 12,000 Coins",
+      "description": "12,000 coins (+50% bonus). Best value.",
+      "price": 1599,
+      "forSale": true,
+      "icon": 90137780502716,
+      "created": "2026-11-20T12:23:56.257Z",
+      "updated": "2026-11-24T00:08:16.611Z"
+    },
+    {
+      "id": 3735299740,
+      "name": "500 Coins",
+      "description": "500 coins.",
+      "price": 25,
+      "forSale": true,
+      "icon": 89088563854881,
+      "created": "2026-11-23T18:15:31.816Z",
+      "updated": "2026-11-24T00:08:16.611Z"
+    },
+    {
+      "id": 3735299749,
+      "name": "1,080 Coins",
+      "description": "1,080 coins (+10% bonus).",
+      "price": 49,
+      "forSale": true,
+      "icon": 99882172065525,
+      "created": "2026-11-23T18:15:32.573Z",
+      "updated": "2026-11-24T00:08:16.611Z"
+    },
+    {
+      "id": 3735299755,
+      "name": "2,400 Coins",
+      "description": "2,400 coins (+20% bonus).",
+      "price": 99,
+      "forSale": true,
+      "icon": 140233326514883,
+      "created": "2026-11-23T18:15:33.28Z",
+      "updated": "2026-11-24T00:08:16.611Z"
+    },
+    {
+      "id": 3735299759,
+      "name": "6,500 Coins",
+      "description": "6,500 coins (+30% bonus). Most popular!",
+      "price": 249,
+      "forSale": true,
+      "icon": 135833690664147,
+      "created": "2026-11-23T18:15:33.955Z",
+      "updated": "2026-11-24T00:08:16.611Z"
+    },
+    {
+      "id": 3735299765,
+      "name": "14,000 Coins",
+      "description": "14,000 coins (+40% bonus).",
+      "price": 499,
+      "forSale": true,
+      "icon": 78617942320103,
+      "created": "2026-11-23T18:15:34.63Z",
+      "updated": "2026-11-24T00:08:16.611Z"
+    },
+    {
+      "id": 3735299771,
+      "name": "30,000 Coins",
+      "description": "30,000 coins (+50% bonus). Best value!",
+      "price": 999,
+      "forSale": true,
+      "icon": 133858198511430,
+      "created": "2026-11-23T18:15:35.312Z",
+      "updated": "2026-11-24T00:08:16.611Z"
+    },
+    {
+      "id": 3735316108,
+      "name": "Chainsaw Monkey",
+      "description": "The Chainsaw Monkey.",
+      "price": 199,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-23T19:01:36.849Z",
+      "updated": "2026-11-24T00:08:16.611Z"
+    },
+    {
+      "id": 3735356404,
+      "name": "Spiddy Pack",
+      "description": "",
+      "price": 99,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-23T20:43:39.496Z",
+      "updated": "2026-11-23T20:43:39.496Z"
+    },
+    {
+      "id": 3736802627,
+      "name": "Next Monster ",
+      "description": "Be the next monster for the upcoming round guaranteed!",
+      "price": 39,
+      "forSale": true,
+      "icon": 119666026519605,
+      "created": "2026-11-27T05:03:23.269Z",
+      "updated": "2026-11-28T16:44:42.695Z"
+    },
+    {
+      "id": 3737037358,
+      "name": "BE NEXT",
+      "description": "Be the next Monster: guaranteed Monster next round.",
+      "price": 19,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-27T17:38:36.758Z",
+      "updated": "2026-11-28T16:44:42.695Z"
+    },
+    {
+      "id": 3737137841,
+      "name": "Butcher Monkey",
+      "description": "The Butcher Monkey.",
+      "price": 349,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-11-28T02:41:28.599Z",
+      "updated": "2026-11-28T16:44:42.695Z"
+    },
+    {
+      "id": 3738175672,
+      "name": "Gift: VIP",
+      "description": "Gift VIP to another player.",
+      "price": 249,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-01T18:47:59.957Z",
+      "updated": "2026-12-01T18:47:59.957Z"
+    },
+    {
+      "id": 3738175680,
+      "name": "Gift: Color Change",
+      "description": "Gift the Monkey Color pass to another player.",
+      "price": 29,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-01T18:48:00.845Z",
+      "updated": "2026-12-01T18:48:00.845Z"
+    },
+    {
+      "id": 3738175683,
+      "name": "Gift: Radio",
+      "description": "Gift the Radio to another player.",
+      "price": 79,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-01T18:48:01.705Z",
+      "updated": "2026-12-01T18:48:01.705Z"
+    },
+    {
+      "id": 3738175687,
+      "name": "Gift: 2x Coins",
+      "description": "Gift 2x Coins to another player.",
+      "price": 349,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-01T18:48:02.569Z",
+      "updated": "2026-12-01T18:48:02.569Z"
+    },
+    {
+      "id": 3738175692,
+      "name": "Gift: 2x Monster Chance",
+      "description": "Gift 2x Monster Chance to another player.",
+      "price": 199,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-01T18:48:03.367Z",
+      "updated": "2026-12-01T18:48:03.367Z"
+    },
+    {
+      "id": 3738175696,
+      "name": "Gift: Butcher Monkey",
+      "description": "Gift the Butcher Monkey to another player.",
+      "price": 349,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-01T18:48:04.13Z",
+      "updated": "2026-12-01T18:48:04.13Z"
+    },
+    {
+      "id": 3738175699,
+      "name": "Gift: Chainsaw Monkey",
+      "description": "Gift the Chainsaw Monkey to another player.",
+      "price": 199,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-01T18:48:04.999Z",
+      "updated": "2026-12-01T18:48:04.999Z"
+    },
+    {
+      "id": 3738175706,
+      "name": "Gift: Hero Pack",
+      "description": "Gift the Hero Pack (Spider Monkey + Spiddy Dance) to another player.",
+      "price": 99,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-01T18:48:05.885Z",
+      "updated": "2026-12-01T18:48:05.885Z"
+    },
+    {
+      "id": 3738175710,
+      "name": "Gift: 500 Coins",
+      "description": "Gift 500 coins to another player.",
+      "price": 25,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-01T18:48:06.665Z",
+      "updated": "2026-12-01T18:48:06.665Z"
+    },
+    {
+      "id": 3738175711,
+      "name": "Gift: 1,080 Coins",
+      "description": "Gift 1,080 coins to another player.",
+      "price": 49,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-01T18:48:07.475Z",
+      "updated": "2026-12-01T18:48:07.475Z"
+    },
+    {
+      "id": 3738175714,
+      "name": "Gift: 2,400 Coins",
+      "description": "Gift 2,400 coins to another player.",
+      "price": 99,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-01T18:48:08.424Z",
+      "updated": "2026-12-01T18:48:08.424Z"
+    },
+    {
+      "id": 3738175717,
+      "name": "Gift: 6,500 Coins",
+      "description": "Gift 6,500 coins to another player.",
+      "price": 249,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-01T18:48:09.124Z",
+      "updated": "2026-12-01T18:48:09.124Z"
+    },
+    {
+      "id": 3738175718,
+      "name": "Gift: 14,000 Coins",
+      "description": "Gift 14,000 coins to another player.",
+      "price": 499,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-01T18:48:09.807Z",
+      "updated": "2026-12-01T18:48:09.807Z"
+    },
+    {
+      "id": 3738175720,
+      "name": "Gift: 30,000 Coins",
+      "description": "Gift 30,000 coins to another player.",
+      "price": 999,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-01T18:48:10.482Z",
+      "updated": "2026-12-01T18:48:10.482Z"
+    },
+    {
+      "id": 3739139749,
+      "name": "+500 Diamond Coins",
+      "description": "",
+      "price": 749,
+      "forSale": true,
+      "icon": 108121866670584,
+      "created": "2026-12-03T17:24:06.212Z",
+      "updated": "2026-12-05T02:03:46.858Z"
+    },
+    {
+      "id": 3739666933,
+      "name": "Brute Monkey",
+      "description": "The Brute Monkey.",
+      "price": 399,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-04T18:37:16.963Z",
+      "updated": "2026-12-04T18:37:17.008Z"
+    },
+    {
+      "id": 3739667655,
+      "name": "Gift: Brute Monkey",
+      "description": "Gift the Brute Monkey to another player.",
+      "price": 399,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-04T18:38:43.541Z",
+      "updated": "2026-12-04T18:38:43.587Z"
+    },
+    {
+      "id": 3739800357,
+      "name": "Brute Monster",
+      "description": "",
+      "price": 399,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-04T23:17:01.089Z",
+      "updated": "2026-12-04T23:17:01.132Z"
+    },
+    {
+      "id": 3739800410,
+      "name": "Gift: Brute Monster",
+      "description": "",
+      "price": 399,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-04T23:17:12.496Z",
+      "updated": "2026-12-04T23:17:12.543Z"
+    },
+    {
+      "id": 3739872812,
+      "name": "+175 Diamond Coins",
+      "description": "",
+      "price": 249,
+      "forSale": true,
+      "icon": 126755510007759,
+      "created": "2026-12-05T02:04:56.814Z",
+      "updated": "2026-12-05T02:05:10.471Z"
+    },
+    {
+      "id": 3739873086,
+      "name": "+35 Diamond Coins",
+      "description": "",
+      "price": 49,
+      "forSale": true,
+      "icon": 128769347237795,
+      "created": "2026-12-05T02:05:39.026Z",
+      "updated": "2026-12-05T02:05:39.07Z"
+    },
+    {
+      "id": 3739875264,
+      "name": "Refresh Daily Quests",
+      "description": "",
+      "price": 19,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-05T02:10:23.759Z",
+      "updated": "2026-12-05T02:10:23.805Z"
+    },
+    {
+      "id": 3739875386,
+      "name": "Refresh Weekly Quests",
+      "description": "",
+      "price": 99,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-05T02:10:35.173Z",
+      "updated": "2026-12-05T02:10:35.218Z"
+    },
+    {
+      "id": 3741237843,
+      "name": "The Weaver",
+      "description": "Limited stock monster: a weaver spider monkey. Only 3,500 ever sold.",
+      "price": 1249,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-07T17:11:11.606Z",
+      "updated": "2026-12-08T20:32:54.215Z"
+    },
+    {
+      "id": 3741281210,
+      "name": "Recover Streak",
+      "description": "",
+      "price": 29,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-07T19:28:10.551Z",
+      "updated": "2026-12-07T19:28:10.597Z"
+    },
+    {
+      "id": 3742593331,
+      "name": "Missed a Day",
+      "description": "",
+      "price": 49,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-10T17:09:04.336Z",
+      "updated": "2026-12-10T17:09:04.38Z"
+    },
+    {
+      "id": 3742593419,
+      "name": "Missed Special Day",
+      "description": "",
+      "price": 99,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-10T17:09:15.821Z",
+      "updated": "2026-12-10T17:09:15.866Z"
+    },
+    {
+      "id": 3742593607,
+      "name": "Full Advent Calendar",
+      "description": "",
+      "price": 649,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-10T17:09:40.337Z",
+      "updated": "2026-12-10T17:09:40.381Z"
+    },
+    {
+      "id": 3742593729,
+      "name": "Gift: Full Advent Calendar",
+      "description": "",
+      "price": 649,
+      "forSale": true,
+      "icon": 88963008124478,
+      "created": "2026-12-10T17:09:57.435Z",
+      "updated": "2026-12-10T17:09:57.481Z"
+    }
+  ],
+  "badges": [
+    {
+      "id": 2339963899885701,
+      "name": "WELCOME!",
+      "description": "You joined untitled monkey game for the first time. Try not to get caught.",
+      "enabled": true,
+      "created": "2026-11-18T14:01:11.244+00:00",
+      "updated": "2026-11-29T06:28:04.189+00:00",
+      "awarded": 28113848,
+      "winRate": 1,
+      "icon": 130415521618544
+    },
+    {
+      "id": 772475118779583,
+      "name": "You Died...",
+      "description": "The Monster got you. It happens to the best apes.",
+      "enabled": true,
+      "created": "2026-11-18T14:01:42.4+00:00",
+      "updated": "2026-11-29T06:28:32.729+00:00",
+      "awarded": 15427928,
+      "winRate": 0.672,
+      "icon": 82812454940242
+    },
+    {
+      "id": 1965818448794295,
+      "name": "You killed someone!",
+      "description": "You were the Monster and you caught a survivor.",
+      "enabled": true,
+      "created": "2026-11-18T14:02:11.398+00:00",
+      "updated": "2026-11-29T06:28:56.182+00:00",
+      "awarded": 11195981,
+      "winRate": 0.525,
+      "icon": 108268440907089
+    },
+    {
+      "id": 1326272972508808,
+      "name": "You escaped in one shape! (hopefully)",
+      "description": "You were still alive when the survivors won.",
+      "enabled": true,
+      "created": "2026-11-18T14:02:42.806+00:00",
+      "updated": "2026-11-29T06:29:35.457+00:00",
+      "awarded": 16143725,
+      "winRate": 0.728,
+      "icon": 106698215050232
+    },
+    {
+      "id": 276797398461055,
+      "name": "You found the Pirate Token.",
+      "description": "A shiny pirate token. Nobody has found it yet.",
+      "enabled": true,
+      "created": "2026-11-19T01:47:38.515+00:00",
+      "updated": "2026-11-19T01:47:38.515+00:00",
+      "awarded": 1900088,
+      "winRate": 0.095,
+      "icon": 82561643903730
+    }
+  ],
+  "media": {
+    "screenshots": [
+      "https://tr.rbxcdn.com/180DAY-f5bc37dea5274d415d568f1247903184/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-1f87f4f23b1fd5d43e6d22a66ed84428/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-9898e1964f26b68e87c9ff9bb734f36d/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-7d08d07e55ed95fcf917cd7b4832af26/768/432/Image/Png/noFilter",
+      "https://tr.rbxcdn.com/180DAY-c8f6fe4bcbd016ee9808133208fd2d3b/768/432/Image/Png/noFilter"
+    ],
+    "icon": "https://tr.rbxcdn.com/180DAY-2106d6541ceff7281515e8b57fd72055/512/512/Image/Png/noFilter"
+  }
+}
