@@ -1,0 +1,1004 @@
+{
+  "balloon": {
+    "request": {
+      "prompt": "hot air balloon with a striped purple and gold envelope and a wicker basket, stylized chunky cartoon Roblox game style, bright saturated colours, clean shapes",
+      "size": [
+        10,
+        16,
+        10
+      ]
+    },
+    "parts": [
+      {
+        "name": "body_geom",
+        "textureId": "rbxassetid://107669146860090",
+        "meshId": "rbxassetid://79481520493145",
+        "class": "MeshPart",
+        "cframe": [
+          0.027189701795578003,
+          -0.017666339874267578,
+          0.012117385864257812,
+          1,
+          0,
+          -1.8666597156880016e-09,
+          0,
+          1,
+          0,
+          -1.8666597156880016e-09,
+          0,
+          1
+        ],
+        "size": [
+          10,
+          15.588536262512207,
+          9.98793888092041
+        ]
+      }
+    ],
+    "size": [
+      10,
+      15.588417053222656,
+      9.987449645996094
+    ]
+  },
+  "chest": {
+    "request": {
+      "prompt": "open wooden treasure chest overflowing with gold coins, stylized chunky cartoon Roblox game style, bright saturated colours, clean shapes",
+      "size": [
+        5,
+        4,
+        4
+      ]
+    },
+    "parts": [
+      {
+        "name": "body_geom",
+        "textureId": "rbxassetid://78964878359317",
+        "meshId": "rbxassetid://100953761459442",
+        "class": "MeshPart",
+        "cframe": [
+          0.007122635841369629,
+          -7.43865966796875e-05,
+          0.001674652099609375,
+          1,
+          0,
+          -1.8666597156880016e-09,
+          0,
+          1,
+          0,
+          -1.8666597156880016e-09,
+          0,
+          1
+        ],
+        "size": [
+          3.058563232421875,
+          4,
+          3.118690013885498
+        ]
+      }
+    ],
+    "size": [
+      3.058413505554199,
+      4,
+      3.1184163093566895
+    ]
+  },
+  "cloud": {
+    "request": {
+      "prompt": "single fluffy white puffy cartoon cloud made only of round puffs, nothing underneath it, no lightning, no rain, stylized chunky cartoon Roblox game style, clean shapes",
+      "size": [
+        14,
+        6,
+        9
+      ]
+    },
+    "parts": [
+      {
+        "name": "body_geom",
+        "textureId": "rbxassetid://133666127817737",
+        "meshId": "rbxassetid://106879045673154",
+        "class": "MeshPart",
+        "cframe": [
+          0.00592041015625,
+          -0.02923583984375,
+          0.015716552734375,
+          1.000000238418579,
+          0,
+          -1.2137846283621911e-11,
+          0,
+          1.000000238418579,
+          0,
+          -1.2137846283621911e-11,
+          0,
+          0.9999999403953552
+        ],
+        "size": [
+          8.322300910949707,
+          5.5719804763793945,
+          9
+        ]
+      }
+    ],
+    "size": [
+      8.322099685668945,
+      5.571695804595947,
+      8.999778747558594
+    ]
+  },
+  "coin": {
+    "request": {
+      "prompt": "shiny bright yellow gold coin with a raised star in the centre and a thick rim, polished gold metal, stylized chunky cartoon Roblox game style, clean shapes",
+      "size": [
+        2.4,
+        2.4,
+        0.5
+      ],
+      "triangles": 300
+    },
+    "parts": [
+      {
+        "name": "body_geom",
+        "textureId": "rbxassetid://88502409682399",
+        "meshId": "rbxassetid://79146051865602",
+        "class": "MeshPart",
+        "cframe": [
+          0.000244140625,
+          -0.000762939453125,
+          0.000518798828125,
+          1.0000001192092896,
+          0,
+          -5.299909844325157e-09,
+          0,
+          1.000000238418579,
+          0,
+          -5.299909844325157e-09,
+          0,
+          1.0000001192092896
+        ],
+        "size": [
+          0.5016186237335205,
+          0.11003439873456955,
+          0.5
+        ]
+      }
+    ],
+    "size": [
+      0.5016186833381653,
+      0.11002503335475922,
+      0.4999878406524658
+    ]
+  },
+  "crystals": {
+    "request": {
+      "prompt": "cluster of glowing purple and pink crystals on a small rock, stylized chunky cartoon Roblox game style, bright saturated colours, clean shapes",
+      "size": [
+        4,
+        6,
+        4
+      ]
+    },
+    "parts": [
+      {
+        "name": "body_geom",
+        "textureId": "rbxassetid://113018376596410",
+        "meshId": "rbxassetid://128106511873186",
+        "class": "MeshPart",
+        "cframe": [
+          0.00040161609649658203,
+          -0.003998398780822754,
+          0.002887725830078125,
+          1,
+          0,
+          -1.8666597156880016e-09,
+          0,
+          1,
+          0,
+          -1.8666597156880016e-09,
+          0,
+          1
+        ],
+        "size": [
+          3.895128011703491,
+          3.5083823204040527,
+          4
+        ]
+      }
+    ],
+    "size": [
+      3.895128011703491,
+      3.5083820819854736,
+      4
+    ]
+  },
+  "flag": {
+    "request": {
+      "prompt": "checkpoint flag: one single wooden pole with one bright triangular cloth banner at its top, nothing else, stylized chunky cartoon Roblox game style, clean shapes",
+      "size": [
+        3,
+        8,
+        1
+      ],
+      "triangles": 800
+    },
+    "parts": [
+      {
+        "name": "body_geom",
+        "textureId": "rbxassetid://134207306538742",
+        "meshId": "rbxassetid://118130838894166",
+        "class": "MeshPart",
+        "cframe": [
+          0.007110595703125,
+          -0.00057220458984375,
+          0.00604248046875,
+          1,
+          0,
+          6.646989625380684e-10,
+          0,
+          1,
+          0,
+          6.646989625380684e-10,
+          0,
+          1
+        ],
+        "size": [
+          3,
+          4.305609703063965,
+          0.532736599445343
+        ]
+      }
+    ],
+    "size": [
+      2.999889850616455,
+      4.305609703063965,
+      0.5326322913169861
+    ]
+  },
+  "flowers": {
+    "request": {
+      "prompt": "bush with pink and yellow flowers, stylized chunky cartoon Roblox game style, bright saturated colours, clean shapes",
+      "size": [
+        4,
+        3,
+        4
+      ],
+      "triangles": 800
+    },
+    "parts": [
+      {
+        "name": "body_geom",
+        "textureId": "rbxassetid://134920788631037",
+        "meshId": "rbxassetid://97732205072706",
+        "class": "MeshPart",
+        "cframe": [
+          0.028005599975585938,
+          0.006218075752258301,
+          0.018341064453125,
+          1.0000001192092896,
+          0,
+          -5.299909844325157e-09,
+          0,
+          1.000000238418579,
+          0,
+          -5.299909844325157e-09,
+          0,
+          1.0000001192092896
+        ],
+        "size": [
+          2.619719982147217,
+          3,
+          2.6885628700256348
+        ]
+      }
+    ],
+    "size": [
+      2.619720220565796,
+      2.999927282333374,
+      2.68843150138855
+    ]
+  },
+  "furnace": {
+    "request": {
+      "prompt": "steampunk furnace machine with copper pipes, rivets and a glowing orange core, stylized chunky cartoon Roblox game style, bright saturated colours, clean shapes",
+      "size": [
+        8,
+        10,
+        8
+      ]
+    },
+    "parts": [
+      {
+        "name": "body_geom",
+        "textureId": "rbxassetid://140214188473384",
+        "meshId": "rbxassetid://74466694007483",
+        "class": "MeshPart",
+        "cframe": [
+          0.009845733642578125,
+          -0.01624298095703125,
+          -0.0111083984375,
+          1,
+          0,
+          2.2416184464191247e-09,
+          0,
+          1,
+          0,
+          2.2416184464191247e-09,
+          0,
+          1
+        ],
+        "size": [
+          6.961747169494629,
+          10,
+          5.392362594604492
+        ]
+      }
+    ],
+    "size": [
+      6.961747169494629,
+      9.99951171875,
+      5.392098426818848
+    ]
+  },
+  "guide": {
+    "request": {
+      "kind": "avatar",
+      "prompt": "friendly cheerful explorer guide with a safari hat, backpack, khaki shorts and boots"
+    },
+    "parts": [
+      {
+        "name": "LeftUpperArm",
+        "textureId": "",
+        "meshId": "rbxassetid://98011272121932",
+        "class": "MeshPart",
+        "cframe": [
+          -0.830108642578125,
+          3.335113525390625,
+          0.1514263153076172,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "size": [
+          0.6904438734054565,
+          1.0129314661026,
+          0.43500667810440063
+        ]
+      },
+      {
+        "name": "LeftLowerArm",
+        "textureId": "",
+        "meshId": "rbxassetid://132115560826766",
+        "class": "MeshPart",
+        "cframe": [
+          -1.2484130859375,
+          2.7157516479492188,
+          0.04241752624511719,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "size": [
+          0.633510947227478,
+          0.6606411933898926,
+          0.3957884609699249
+        ]
+      },
+      {
+        "name": "LowerTorso",
+        "textureId": "",
+        "meshId": "rbxassetid://88623978229531",
+        "class": "MeshPart",
+        "cframe": [
+          0.000823974609375,
+          2.2486038208007812,
+          0.0105133056640625,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "size": [
+          1.1996448040008545,
+          0.8238431215286255,
+          0.9644200801849365
+        ]
+      },
+      {
+        "name": "Head",
+        "textureId": "",
+        "meshId": "rbxassetid://101353946085033",
+        "class": "MeshPart",
+        "cframe": [
+          -0.0006103515625,
+          4.5009307861328125,
+          7.62939453125e-06,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "size": [
+          1.2342684268951416,
+          1.2061047554016113,
+          1.2024812698364258
+        ]
+      },
+      {
+        "name": "LeftHand",
+        "textureId": "",
+        "meshId": "rbxassetid://105724486981200",
+        "class": "MeshPart",
+        "cframe": [
+          -1.635406494140625,
+          2.2155914306640625,
+          -0.12720298767089844,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "size": [
+          0.36729657649993896,
+          0.6112368106842041,
+          0.45164209604263306
+        ]
+      },
+      {
+        "name": "RightLowerArm",
+        "textureId": "",
+        "meshId": "rbxassetid://112939641153001",
+        "class": "MeshPart",
+        "cframe": [
+          1.212799072265625,
+          2.7628250122070312,
+          0.0535125732421875,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "size": [
+          0.7316296696662903,
+          0.7490359544754028,
+          0.39941903948783875
+        ]
+      },
+      {
+        "name": "RightUpperArm",
+        "textureId": "",
+        "meshId": "rbxassetid://124304565458411",
+        "class": "MeshPart",
+        "cframe": [
+          0.772186279296875,
+          3.4000701904296875,
+          0.14707183837890625,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "size": [
+          0.5886270999908447,
+          0.9394099116325378,
+          0.44409817457199097
+        ]
+      },
+      {
+        "name": "UpperTorso",
+        "textureId": "",
+        "meshId": "rbxassetid://118798559366849",
+        "class": "MeshPart",
+        "cframe": [
+          -0.023590087890625,
+          3.6604537963867188,
+          -0.016729354858398438,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "size": [
+          1.1673924922943115,
+          2.2238283157348633,
+          0.8637206554412842
+        ]
+      },
+      {
+        "name": "LeftFoot",
+        "textureId": "",
+        "meshId": "rbxassetid://104954748899390",
+        "class": "MeshPart",
+        "cframe": [
+          -0.3358154296875,
+          -0.6474685668945312,
+          -0.1000518798828125,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "size": [
+          0.37563562393188477,
+          0.4976966381072998,
+          0.9152421355247498
+        ]
+      },
+      {
+        "name": "RightHand",
+        "textureId": "",
+        "meshId": "rbxassetid://98673915710654",
+        "class": "MeshPart",
+        "cframe": [
+          1.632049560546875,
+          2.1985931396484375,
+          -0.1273212432861328,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "size": [
+          0.374057412147522,
+          0.5796313285827637,
+          0.45002156496047974
+        ]
+      },
+      {
+        "name": "RightLowerLeg",
+        "textureId": "",
+        "meshId": "rbxassetid://83369567890429",
+        "class": "MeshPart",
+        "cframe": [
+          0.341339111328125,
+          0.1780242919921875,
+          0.10448837280273438,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "size": [
+          0.39982694387435913,
+          1.278335452079773,
+          0.4962589144706726
+        ]
+      },
+      {
+        "name": "RightUpperLeg",
+        "textureId": "",
+        "meshId": "rbxassetid://129210082551567",
+        "class": "MeshPart",
+        "cframe": [
+          0.050140380859375,
+          0.7682113647460938,
+          0.018629074096679688,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "size": [
+          1.2197285890579224,
+          3.2890939712524414,
+          0.7455000877380371
+        ]
+      },
+      {
+        "name": "LeftLowerLeg",
+        "textureId": "",
+        "meshId": "rbxassetid://123327530511769",
+        "class": "MeshPart",
+        "cframe": [
+          -0.32794189453125,
+          0.166534423828125,
+          0.10319328308105469,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "size": [
+          0.4001866579055786,
+          1.2813725471496582,
+          0.49895331263542175
+        ]
+      },
+      {
+        "name": "LeftUpperLeg",
+        "textureId": "",
+        "meshId": "rbxassetid://134453077839450",
+        "class": "MeshPart",
+        "cframe": [
+          -0.337493896484375,
+          1.4863662719726562,
+          0.024042129516601562,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "size": [
+          0.6413407325744629,
+          1.5125869512557983,
+          0.7565891742706299
+        ]
+      },
+      {
+        "name": "RightFoot",
+        "textureId": "",
+        "meshId": "rbxassetid://72866795707116",
+        "class": "MeshPart",
+        "cframe": [
+          0.358551025390625,
+          -0.6455154418945312,
+          -0.10053634643554688,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "size": [
+          0.4020937979221344,
+          0.5013656616210938,
+          0.9109174013137817
+        ]
+      },
+      {
+        "cframe": [
+          0,
+          3.0003128051757812,
+          7.62939453125e-06,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "class": "Part",
+        "name": "HumanoidRootPart",
+        "size": [
+          2,
+          2,
+          1
+        ]
+      }
+    ],
+    "size": [
+      3.6381330490112305,
+      6.000273704528809,
+      1.202466607093811
+    ]
+  },
+  "mushroom": {
+    "request": {
+      "prompt": "giant red toadstool mushroom with white spots and a cream stem, stylized chunky cartoon Roblox game style, bright saturated colours, clean shapes",
+      "size": [
+        6,
+        7,
+        6
+      ]
+    },
+    "parts": [
+      {
+        "name": "body_geom",
+        "textureId": "rbxassetid://140095995204947",
+        "meshId": "rbxassetid://76396756193214",
+        "class": "MeshPart",
+        "cframe": [
+          0.015590667724609375,
+          -0.00440216064453125,
+          0.007293701171875,
+          1,
+          0,
+          2.2416184464191247e-09,
+          0,
+          1,
+          0,
+          2.2416184464191247e-09,
+          0,
+          1
+        ],
+        "size": [
+          5.9722723960876465,
+          6.439815521240234,
+          6
+        ]
+      }
+    ],
+    "size": [
+      5.972271919250488,
+      6.439500331878662,
+      6
+    ]
+  },
+  "rock": {
+    "request": {
+      "prompt": "mossy grey boulder with patches of green moss, stylized chunky cartoon Roblox game style, bright saturated colours, clean shapes",
+      "size": [
+        6,
+        4,
+        5
+      ]
+    },
+    "parts": [
+      {
+        "name": "body_geom",
+        "textureId": "rbxassetid://117088019948102",
+        "meshId": "rbxassetid://71281336790656",
+        "class": "MeshPart",
+        "cframe": [
+          -0.007997721433639526,
+          -0.005675554275512695,
+          0.0018863677978515625,
+          1,
+          0,
+          -1.8666597156880016e-09,
+          0,
+          1,
+          0,
+          -1.8666597156880016e-09,
+          0,
+          1
+        ],
+        "size": [
+          4.110324859619141,
+          4,
+          4.080109596252441
+        ]
+      }
+    ],
+    "size": [
+      4.110324859619141,
+      4,
+      4.080109596252441
+    ]
+  },
+  "spire": {
+    "request": {
+      "prompt": "tall jagged black volcanic basalt rock pillar with glowing orange lava cracks, stylized chunky cartoon Roblox game style, bright saturated colours, clean shapes",
+      "size": [
+        8,
+        24,
+        8
+      ]
+    },
+    "parts": [
+      {
+        "name": "body_geom",
+        "textureId": "rbxassetid://128574148545987",
+        "meshId": "rbxassetid://99622901262392",
+        "class": "MeshPart",
+        "cframe": [
+          0.016723692417144775,
+          -0.007750511169433594,
+          0.022615432739257812,
+          1,
+          0,
+          -1.8666597156880016e-09,
+          0,
+          1,
+          0,
+          -1.8666597156880016e-09,
+          0,
+          1
+        ],
+        "size": [
+          6.542815208435059,
+          24,
+          6.504007339477539
+        ]
+      }
+    ],
+    "size": [
+      6.542815208435059,
+      23.999706268310547,
+      6.504007339477539
+    ]
+  },
+  "stall": {
+    "request": {
+      "prompt": "small wooden market stall with a striped red and white awning, a counter and crates, stylized chunky cartoon Roblox game style, bright saturated colours, clean shapes",
+      "size": [
+        10,
+        10,
+        7
+      ]
+    },
+    "parts": [
+      {
+        "name": "body_geom",
+        "textureId": "rbxassetid://137828070323850",
+        "meshId": "rbxassetid://94104045889474",
+        "class": "MeshPart",
+        "cframe": [
+          -0.0035462677478790283,
+          -0.014980792999267578,
+          0.0001373291015625,
+          1,
+          0,
+          -1.8666597156880016e-09,
+          0,
+          1,
+          0,
+          -1.8666597156880016e-09,
+          0,
+          1
+        ],
+        "size": [
+          9.146358489990234,
+          7.882567882537842,
+          7
+        ]
+      }
+    ],
+    "size": [
+      9.146135330200195,
+      7.882567882537842,
+      6.999546527862549
+    ]
+  },
+  "tree": {
+    "request": {
+      "prompt": "round fluffy green tree with a short curvy brown trunk, stylized chunky cartoon Roblox game style, bright saturated colours, clean shapes",
+      "size": [
+        8,
+        12,
+        8
+      ]
+    },
+    "parts": [
+      {
+        "name": "body_geom",
+        "textureId": "rbxassetid://93857261659665",
+        "meshId": "rbxassetid://102464435119085",
+        "class": "MeshPart",
+        "cframe": [
+          0.0023106634616851807,
+          -0.006718635559082031,
+          0.0144500732421875,
+          1,
+          0,
+          -1.8666597156880016e-09,
+          0,
+          1,
+          0,
+          -1.8666597156880016e-09,
+          0,
+          1
+        ],
+        "size": [
+          7.985456943511963,
+          8.60930347442627,
+          8
+        ]
+      }
+    ],
+    "size": [
+      7.985261917114258,
+      8.609149932861328,
+      8
+    ]
+  },
+  "trophy": {
+    "request": {
+      "prompt": "golden trophy cup with two curved handles on a dark marble base, stylized chunky cartoon Roblox game style, bright saturated colours, clean shapes",
+      "size": [
+        6,
+        9,
+        6
+      ]
+    },
+    "parts": [
+      {
+        "name": "body_geom",
+        "textureId": "rbxassetid://121585722558137",
+        "meshId": "rbxassetid://92289591669129",
+        "class": "MeshPart",
+        "cframe": [
+          0.01080322265625,
+          -0.01227569580078125,
+          0.007846980355679989,
+          1,
+          0,
+          -5.599979147064005e-09,
+          0,
+          1,
+          0,
+          -5.599979147064005e-09,
+          0,
+          1
+        ],
+        "size": [
+          6.772144317626953,
+          9,
+          4.441267967224121
+        ]
+      }
+    ],
+    "size": [
+      6.771812915802002,
+      8.999890327453613,
+      4.441267490386963
+    ]
+  }
+}
