@@ -9,7 +9,7 @@
   "scripts": {
     "setup": "sh tools/setup.sh",
     "check": "node tools/check.mjs",
-    "format": ".tools/stylua lib games tools/checks tools/templates",
+    "format": ".tools/stylua --config-path tools/stylua.toml kit games tools/checks tools/templates",
     "test": "node tools/test.mjs",
     "test:tools": "node --test tools/*.test.mjs",
     "studio": "node tools/studio.mjs",

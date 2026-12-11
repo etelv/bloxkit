@@ -52,7 +52,7 @@ test("the sourcemap puts each game's folders where the project says", () => {
   const map = sourcemap(join(ROOT, "games", "tower"));
   assert.equal(map.className, "DataModel");
   const find = (node, path) => path.reduce((n, name) => n?.children.find((c) => c.name === name), node);
-  assert.equal(find(map, ["ReplicatedStorage", "Kit", "Net"]).filePaths[0], "lib/shared/Net.luau");
+  assert.equal(find(map, ["ReplicatedStorage", "Kit", "Net"]).filePaths[0], "kit/shared/Net.luau");
   assert.equal(find(map, ["ServerScriptService", "Game", "Main"]).className, "Script");
   assert.equal(find(map, ["StarterPlayer", "StarterPlayerScripts", "Game", "Main"]).className, "LocalScript");
 });
@@ -123,13 +123,17 @@ test("the research CLI explains itself when called wrong", () => {
 test("the docs only name skills, npm scripts and files that exist", () => {
   const scripts = JSON.parse(readFileSync(join(ROOT, "package.json"), "utf8")).scripts;
   const skills = readdirSync(join(ROOT, ".claude", "skills")).filter((d) => existsSync(join(ROOT, ".claude", "skills", d, "SKILL.md")));
-  const docs = ["AGENTS.md", "README.md", ...readdirSync(join(ROOT, "docs")).map((f) => join("docs", f))];
+  const docsIn = (dir) =>
+    readdirSync(join(ROOT, dir), { withFileTypes: true }).flatMap((e) =>
+      e.isDirectory() ? docsIn(join(dir, e.name)) : e.name.endsWith(".md") ? [join(dir, e.name)] : [],
+    );
+  const docs = ["AGENTS.md", "README.md", ...docsIn("docs")];
   const problems = [];
   for (const doc of docs) {
     const text = readFileSync(join(ROOT, doc), "utf8");
     for (const [, name] of text.matchAll(/npm run ([a-z:]+)/g)) if (!scripts[name]) problems.push(`${doc}: npm run ${name}`);
     for (const [, name] of text.matchAll(/`((?:roblox|game|vfx)-[a-z-]+)`/g)) if (!skills.includes(name)) problems.push(`${doc}: skill ${name}`);
-    for (const [, path] of text.matchAll(/`((?:tools|lib|docs|genres|games|research|\.claude)\/[^`\s<>*…]+?)`/g)) {
+    for (const [, path] of text.matchAll(/`((?:tools|kit|docs|games|research|\.claude)\/[^`\s<>*…]+?)`/g)) {
       if (!existsSync(join(ROOT, path.replace(/[.,:]$/, "")))) problems.push(`${doc}: ${path}`);
     }
   }
@@ -146,7 +150,7 @@ test("every skill has a name matching its folder and a description to be found b
   }
 });
 
-// Code two places need goes in lib/ once (AGENTS.md). A function body (comments and spacing aside, a dozen tokens
+// Code two places need goes in kit/ once (AGENTS.md). A function body (comments and spacing aside, a dozen tokens
 // or more) found in two files is a copy that should be a kit function. MockStore stands in for a DataStore in the
 // specs and stays free of the kit on purpose.
 test("no function body is copied between files", () => {
@@ -159,7 +163,7 @@ test("no function body is copied between files", () => {
     }
   };
   walk(join(ROOT, "games"));
-  walk(join(ROOT, "lib"));
+  walk(join(ROOT, "kit"));
   walk(join(ROOT, "tools", "checks"));
   const seen = {};
   for (const file of files) {
@@ -198,20 +202,17 @@ test("each game's models are in the library or requested, and its code only uses
 });
 
 // Agents other than Claude Code don't discover skills by themselves: AGENTS.md's table is how they find them, and
-// CLAUDE.md and GEMINI.md must keep pointing at AGENTS.md rather than growing a second copy of the guide.
-test("every skill is in AGENTS.md's index, and the other guides point at AGENTS.md", () => {
+// CLAUDE.md must keep pointing at AGENTS.md rather than growing a second copy of the guide.
+test("every skill is in AGENTS.md's index, and CLAUDE.md points at AGENTS.md", () => {
   const guide = readFileSync(join(ROOT, "AGENTS.md"), "utf8");
   const index = guide.split("## Skills")[1]?.split("\n## ")[0] ?? "";
   for (const dir of readdirSync(join(ROOT, ".claude", "skills"))) {
     if (existsSync(join(ROOT, ".claude", "skills", dir, "SKILL.md"))) assert.match(index, new RegExp(`\\| \`${dir}\` \\|`), `${dir} missing from AGENTS.md's skill table`);
   }
-  for (const [file, ref] of [["CLAUDE.md", "@AGENTS.md"], ["GEMINI.md", "@./AGENTS.md"]]) {
+  for (const [file, ref] of [["CLAUDE.md", "@AGENTS.md"]]) {
     const text = readFileSync(join(ROOT, file), "utf8");
     assert.ok(text.includes(ref), `${file} doesn't import AGENTS.md`);
     assert.ok(text.split("\n").length < 10, `${file} should only point at AGENTS.md`);
   }
-  // Every agent's MCP config runs the same Studio server.
-  for (const file of [".mcp.json", ".cursor/mcp.json", ".gemini/settings.json", ".vscode/mcp.json"]) {
-    assert.match(readFileSync(join(ROOT, file), "utf8"), /StudioMCP/, `${file} doesn't run StudioMCP`);
-  }
+  assert.match(readFileSync(join(ROOT, ".mcp.json"), "utf8"), /StudioMCP/, ".mcp.json doesn't run StudioMCP");
 });

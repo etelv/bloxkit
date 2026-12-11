@@ -3,7 +3,7 @@
 // would (it reads `$path` and `$className`, and Rojo's file names: x.luau ModuleScript, x.server.luau Script,
 // x.client.luau LocalScript, init.*.luau for a folder that is a script). Each `$path` instance is replaced
 // whole, so files on disk own the code: edits made in Studio's script editor are overwritten.
-//   node tools/sync.mjs games/<game> [--dry]       (or a project file, e.g. kit.project.json)
+//   node tools/sync.mjs games/<game> [--dry]       (or a project file, e.g. kit/kit.project.json)
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";

@@ -33,7 +33,7 @@ if [ ! -x .tools/selene ] || ! .tools/selene --version 2>/dev/null | grep -q "$S
   chmod +x .tools/selene
 fi
 (cd .tools && ./selene generate-roblox-std >/dev/null)
-# StyLua, the formatter stylua.toml configures; npm run check fails on unformatted files, npm run format fixes them.
+# StyLua, the formatter tools/stylua.toml configures; npm run check fails on unformatted files, npm run format fixes them.
 STYLUA_VERSION=2.6.0
 if [ ! -x .tools/stylua ] || ! .tools/stylua --version 2>/dev/null | grep -q "$STYLUA_VERSION"; then
   case "$(uname -s)-$(uname -m)" in

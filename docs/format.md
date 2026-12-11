@@ -5,7 +5,7 @@ One per game, in `games/<game>/game.json`. It's the brief everyone works from: t
 ```jsonc
 {
   "name": "Blox Tower",                // shown to players
-  "genre": "obby",                     // a folder in genres/
+  "genre": "obby",                     // a folder in docs/genres/
   "pitch": "…",                        // two or three sentences: the hook and what you do
   "place": { "placeId": 0, "universeId": 0 },   // the Studio place it's built into
   "build": "ServerScriptService.Game.Map",       // a ModuleScript with build(): run in Edit by npm run build
@@ -20,7 +20,7 @@ One per game, in `games/<game>/game.json`. It's the brief everyone works from: t
     }
   ],
   "models": [                          // generated models it uses (tools/library.mjs)
-    "coin",                                       // one already in models/library.json, by id
+    "coin",                                       // one already in kit/models.json, by id
     { "id": "lantern", "prompt": "…", "size": [2, 3, 2], "triangles": 800 }   // a new one: npm run models makes it
   ]
 }

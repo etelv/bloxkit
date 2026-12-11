@@ -3,12 +3,12 @@
   "tree": {
     "$className": "DataModel",
     "ReplicatedStorage": {
-      "Kit": { "$path": "../../lib/shared" },
-      "KitClient": { "$path": "../../lib/client" },
+      "Kit": { "$path": "../../kit/shared" },
+      "KitClient": { "$path": "../../kit/client" },
       "Game": { "$path": "src/shared" }
     },
     "ServerScriptService": {
-      "KitServer": { "$path": "../../lib/server" },
+      "KitServer": { "$path": "../../kit/server" },
       "Game": { "$path": "src/server" }
     },
     "StarterPlayer": {

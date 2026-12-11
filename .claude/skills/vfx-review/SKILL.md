@@ -9,7 +9,7 @@ Why it exists: an effect once went through eight rejected rounds ("stickers", "l
 then "just get rid of it") while self-reviews kept approving. The reviewer saw stills where particles weren't
 simulating, knew the intent, and compared with the last round instead of the goal. Each step below fixes one of
 those. Roblox facts: `references/roblox_vfx_facts.md`; what was tried before: the "Effects" rules in `docs/lessons.md`;
-look rules: the game's `genres/<genre>/GENRE.md` (Feel) and `game.json`. (bloxkit has no Obsidian vault; read
+look rules: the game's `docs/genres/<genre>/GENRE.md` (Feel) and `game.json`. (bloxkit has no Obsidian vault; read
 `vault/...` paths below as those files.)
 
 1. **Context.** Look at the subject from the game camera; name the anatomy the effect comes from (wing edges, crest,

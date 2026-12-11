@@ -1,5 +1,5 @@
 -- Builds Blox Miner into Workspace.Map from Config: the lobby (spawn, sell pad, upgrade stand; generated models
--- from models/library.json where they're made, parts where not), then the zones
+-- from kit/models.json where they're made, parts where not), then the zones
 -- in a row along +Z, each a walled pit of ore joined to the next by a short corridor. Zones after the first are
 -- closed by a Gate (a force-field wall with an UnlockZone prompt and a sign with the zone's name and price);
 -- their walls carry an invisible barrier above the low visible wall, so the gate is the only way in.
@@ -220,7 +220,7 @@ local function buildLobby(map: Model)
 	Build.label(pad, "SELL 💰", { color = Color3.fromRGB(90, 60, 10) })
 	Build.billboard(pad, "SELL", "Step on to sell your ore", Vector2.new(14, 5)).StudsOffset = Vector3.new(0, 7, 0)
 
-	-- Upgrade stand: the market stall model (models/library.json) facing the spawn, with an invisible tagged
+	-- Upgrade stand: the market stall model (kit/models.json) facing the spawn, with an invisible tagged
 	-- counter in front for the prompt, the sign and the guide. Without the model, a counter, awning and pickaxe
 	-- built from parts.
 	local standAt = Config.upgradeStand

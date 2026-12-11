@@ -1,0 +1,24 @@
+{
+  "name": "bloxkit-kit",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Kit": {
+        "$path": "shared"
+      },
+      "KitClient": {
+        "$path": "client"
+      }
+    },
+    "ServerScriptService": {
+      "KitServer": {
+        "$path": "server"
+      }
+    },
+    "ServerStorage": {
+      "KitTests": {
+        "$path": "tests"
+      }
+    }
+  }
+}

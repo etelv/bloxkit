@@ -1,4 +1,4 @@
-// The model library: every generated model any game uses, in models/library.json, keyed by id. Each entry is the
+// The model library: every generated model any game uses, in kit/models.json, keyed by id. Each entry is the
 // request that made it ({ prompt, size, triangles, kind, name }) plus what Studio's generator returned: its parts'
 // mesh and texture asset ids, sizes and layout. A game lists the ids it uses in game.json "models", either a
 // library id ("coin") or a request for a new one ({ "id": "lantern", "prompt": "…", "size": [2, 3, 2] }), which
@@ -10,7 +10,7 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { ROOT } from "./studio.mjs";
 
-export const LIBRARY = join(ROOT, "models", "library.json");
+export const LIBRARY = join(ROOT, "kit", "models.json");
 
 export function readLibrary() {
   return existsSync(LIBRARY) ? JSON.parse(readFileSync(LIBRARY, "utf8")) : {};
@@ -27,7 +27,7 @@ export function gameModels(game, library = readLibrary()) {
   const seen = new Set();
   return (game.models ?? []).map((entry) => {
     const request = typeof entry === "string" ? library[entry] && { id: entry, ...library[entry].request } : entry;
-    if (!request?.prompt) throw new Error(`model "${entry.id ?? entry}" isn't in models/library.json and has no prompt`);
+    if (!request?.prompt) throw new Error(`model "${entry.id ?? entry}" isn't in kit/models.json and has no prompt`);
     if (seen.has(request.id)) throw new Error(`model "${request.id}" is listed twice`);
     seen.add(request.id);
     return request;

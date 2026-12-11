@@ -35,15 +35,15 @@
     {
       "id": "economy",
       "files": [
-        "lib/shared/Numbers.luau",
-        "lib/server/Economy.luau",
-        "lib/tests/Numbers.spec.luau",
-        "lib/tests/Economy.spec.luau"
+        "kit/shared/Numbers.luau",
+        "kit/server/Economy.luau",
+        "kit/tests/Numbers.spec.luau",
+        "kit/tests/Economy.spec.luau"
       ],
       "kit": [
         "KitServer.Data",
-        "lib/tests/Test.luau",
-        "lib/tests/MockStore.luau"
+        "kit/tests/Test.luau",
+        "kit/tests/MockStore.luau"
       ],
       "brief": "Two kit modules, generic (no Miner names): Kit.Numbers.format(n) for big numbers (999, 1.2K, 3.4M, 5.6B, 7.8T; negatives; whole numbers under 1000 without decimals) and KitServer.Economy for upgrade curves and spending on top of Data. Economy API: Economy.configure({ upgrades = { [id] = { base, step, cost, growth, max } }, data = <Data module, defaults to KitServer.Data> }); Economy.value(id, level) = base + step * (level - 1); Economy.cost(id, level) = math.floor(cost * growth ^ (level - 1)) (price from level to level + 1); Economy.level(player, id) reads data.levels[id] (default 1); Economy.buyUpgrade(player, id) -> (ok: boolean, message: string): checks the id exists, the max, and data.coins, then in one Data.update takes the coins and raises data.levels[id]; Economy.earn(player, amount) adds coins; Economy.spend(player, amount) -> boolean takes them only if there are enough. All server-side, validating every argument (a client can send anything). Specs with MockStore, run by npm test."
     },

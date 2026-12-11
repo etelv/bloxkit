@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Generates a game's new models (game.json "models" entries that aren't in models/library.json yet) with Studio's
+// Generates a game's new models (game.json "models" entries that aren't in kit/models.json yet) with Studio's
 // AI mesh generator, all at once, and files each one in ServerStorage.Models under its id, anchored, where
 // Map.build clones it from (KitServer.Models). Each goes into the shared library (tools/library.mjs) with its
 // mesh and texture ids, so `npm run build` can restore it in any place and any game can list it by id.
@@ -29,7 +29,7 @@ const todo = gameModels(game, library).filter(
   (m) => (only.size ? only.has(m.id) : true) && (redo.has(m.id) || adopt.has(m.id) || !library[m.id]),
 );
 if (!todo.length) {
-  console.log("every model is already made (models/library.json); --redo <id> to make one again");
+  console.log("every model is already made (kit/models.json); --redo <id> to make one again");
   process.exit(0);
 }
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -98,7 +98,7 @@ await withStudio(async (studio) => {
     const { id, ...request } = m;
     library[id] = { request, ...JSON.parse(recipe) };
     writeLibrary(library);
-    console.log(`${id}: made (${library[id].parts.length} part(s)), in models/library.json`);
+    console.log(`${id}: made (${library[id].parts.length} part(s)), in kit/models.json`);
   };
   for (const m of todo) {
     if (adopt.has(m.id)) {

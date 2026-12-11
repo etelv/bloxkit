@@ -23,7 +23,7 @@ npm run setup                                # once: luau-lsp and Roblox's types
 npm run check                                # static check of the kit and every game (no Studio)
 npm test                                     # the kit's specs and a sync round trip, inside Studio
 npm run test:tools                           # the Node tools' own tests
-npm run models -- games/tower                # generate the game's new models (once; kept in models/library.json for every game)
+npm run models -- games/tower                # generate the game's new models (once; kept in kit/models.json for every game)
 npm run build -- games/tower --shot          # push the code into Studio and build the map
 npm run playtest -- --tests games/tower       # every check in games/tower/tests, in a real playtest
 npm run build -- games/tower --save "note"   # save the place (never publishes)
@@ -35,13 +35,13 @@ npm run research -- charts top-trending --genre obby   # study live games: chart
 npm run research -- benchmark                # store prices, badges and update cadence across the top charts
 ```
 
-Then press Play in Studio. `AGENTS.md` has the whole workflow and conventions, for any agent (`CLAUDE.md` and `GEMINI.md` point to it).
+Then press Play in Studio. `AGENTS.md` has the whole workflow and conventions, for any agent (`CLAUDE.md` points to it).
 
 ## What's here
 
-- `lib/`: the kit (remotes, saves, tag behaviours, UI from code, client-side motion, effects, the obby pieces).
-- `games/`: one folder per game, laid out in Rojo's format, so `rojo serve games/<game>` works too.
-- `genres/`: what each kind of game needs.
-- `research/`: studies of live Roblox games (stats, store, badges, screenshots, video sheets, wiki pages) and what we took from them; `tools/research.mjs` makes them, the `game-study` skill is the workflow.
-- `tools/`: the Studio MCP client and the sync, build, playtest and new-game scripts.
 - `.claude/skills/`: Roblox skills, plain markdown any agent can read (indexed in `AGENTS.md`), from [roblox-brain](https://github.com/TabooHarmony/roblox-brain) (MIT), [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) (Apache-2.0) and [claude-roblox-gamedev-kit](https://github.com/0CE4NS/claude-roblox-gamedev-kit) (MIT).
+- `docs/`: the guides (game.json format, the brief for agents, lessons) and `genres/`, what each kind of game needs.
+- `games/`: one folder per game, laid out in Rojo's format, so `rojo serve games/<game>` works too.
+- `kit/`: the kit (saves, purchases, sessions, UI and effects, motion, the obby pieces…) with its specs, and `models.json`, the generated-model library every game shares.
+- `research/`: studies of live Roblox games (stats, store, badges, screenshots, video sheets, wiki pages), chart benchmarks and what we took from them; `tools/research.mjs` makes them, the `game-study` skill is the workflow.
+- `tools/`: the Studio MCP client, the sync, build, playtest, device, verify and research scripts, and the check's settings.

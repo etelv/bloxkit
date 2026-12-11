@@ -2,7 +2,7 @@
 // The kit's tests, run inside the open Studio (Edit mode):
 //   1. sync round trip: tools/fixtures/sync is pushed in and read back; every script must match its file byte
 //      for byte, with the right class, name and place in the tree.
-//   2. kit specs: lib/tests/*.spec.luau (see lib/tests/Test.luau), run against the real engine.
+//   2. kit specs: kit/tests/*.spec.luau (see kit/tests/Test.luau), run against the real engine.
 // Both clean up after themselves. The Node tools have their own tests: npm run test:tools.
 //   node tools/test.mjs [spec filter]
 import { readFileSync } from "node:fs";
@@ -68,7 +68,7 @@ await withStudio(async (studio) => {
     }
   }
 
-  await sync(studio, join(ROOT, "kit.project.json"), { quiet: true });
+  await sync(studio, join(ROOT, "kit", "kit.project.json"), { quiet: true });
   const report = await studio.luau(
     `local folder = game:GetService("ServerStorage").KitTests
 local report = require(folder.Test).runAll(folder, ${filter ? JSON.stringify(filter) : "nil"})

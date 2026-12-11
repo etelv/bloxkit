@@ -2,8 +2,8 @@
 // Static check of the kit and every game, before anything reaches Studio, in three passes:
 // - luau-lsp: types, unknown members, bad requires. For each game it writes a Rojo-format sourcemap from
 //   default.project.json (to the temp dir), so requires like ReplicatedStorage.Kit.Net resolve to the right files.
-// - selene (selene.toml): unused variables, shadowing, suspicious code.
-// - stylua --check (stylua.toml): formatting; `npm run format` fixes it.
+// - selene (tools/selene.toml): unused variables, shadowing, suspicious code.
+// - stylua --check (tools/stylua.toml): formatting; `npm run format` fixes it.
 // Needs `sh tools/setup.sh` once.
 //   node tools/check.mjs [games/<game>]...     (default: every game)
 import { spawnSync } from "node:child_process";
@@ -17,7 +17,7 @@ const LSP = join(ROOT, ".tools", "luau-lsp");
 const SELENE = join(ROOT, ".tools", "selene");
 const STYLUA = join(ROOT, ".tools", "stylua");
 // What selene and stylua look at: all our Luau except the sync fixture, which must stay byte for byte.
-export const LUAU_DIRS = ["lib", "games", "tools/checks", "tools/templates"];
+export const LUAU_DIRS = ["kit", "games", "tools/checks", "tools/templates"];
 const TYPES = join(ROOT, ".tools", "globalTypes.d.luau");
 
 const KINDS = [
@@ -90,9 +90,9 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     // The game's code and its playtest checks (chunks run in the Server or Client, so they're Luau too).
     const testsDir = join(ROOT, gameDir, "tests");
     const targets = [...files(join(ROOT, gameDir, "src")), ...(existsSync(testsDir) ? files(testsDir) : [])];
-    if (!seen.has("lib")) {
-      targets.push(...files(join(ROOT, "lib")));
-      seen.add("lib");
+    if (!seen.has("kit")) {
+      targets.push(...files(join(ROOT, "kit")));
+      seen.add("kit");
     }
     const result = spawnSync(
       LSP,
@@ -118,15 +118,15 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     }
   }
   // The linter and the formatter over everything (or just the games named, plus the kit).
-  const dirs = args.length ? ["lib", ...args] : LUAU_DIRS;
-  const lint = spawnSync(SELENE, ["--display-style", "quiet", "--no-summary", ...dirs], { cwd: ROOT, encoding: "utf8" });
+  const dirs = args.length ? ["kit", ...args] : LUAU_DIRS;
+  const lint = spawnSync(SELENE, ["--config", "tools/selene.toml", "--display-style", "quiet", "--no-summary", ...dirs], { cwd: ROOT, encoding: "utf8" });
   const lintOut = `${lint.stdout}${lint.stderr}`.trim();
   console.log(`selene: ${lint.status === 0 && !lintOut ? "clean" : "problems"}`);
   if (lint.status !== 0 || lintOut) {
     console.log(lintOut.replace(/^/gm, "  "));
     failed = true;
   }
-  const format = spawnSync(STYLUA, ["--check", "--output-format", "summary", ...dirs], { cwd: ROOT, encoding: "utf8" });
+  const format = spawnSync(STYLUA, ["--config-path", "tools/stylua.toml", "--check", "--output-format", "summary", ...dirs], { cwd: ROOT, encoding: "utf8" });
   console.log(`stylua: ${format.status === 0 ? "formatted" : "unformatted files (npm run format fixes them)"}`);
   if (format.status !== 0) {
     console.log(`${format.stdout}${format.stderr}`.trim().replace(/^/gm, "  "));
