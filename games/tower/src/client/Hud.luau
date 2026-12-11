@@ -8,6 +8,7 @@ local Net = require(ReplicatedStorage.Kit.Net)
 local Theme = require(ReplicatedStorage.Kit.Theme)
 local Ui = require(ReplicatedStorage.KitClient.Ui)
 local Fx = require(ReplicatedStorage.KitClient.Fx)
+local Juice = require(ReplicatedStorage.KitClient.Juice)
 local Motion = require(ReplicatedStorage.KitClient.Motion)
 local RaceMeter = require(ReplicatedStorage.KitClient.RaceMeter)
 local Config = require(ReplicatedStorage.Game.Config)
@@ -96,7 +97,7 @@ function Hud.start()
 			then Ui.list(Enum.FillDirection.Vertical, 6, Enum.HorizontalAlignment.Left, Enum.VerticalAlignment.Top)
 			else Ui.list(Enum.FillDirection.Horizontal, 12),
 	})
-	Ui.button({
+	local shopButton = Ui.button({
 		Text = "🛒 Shop",
 		LayoutOrder = 1,
 		Size = UDim2.fromOffset(if touch then 170 else 150, if touch then 44 else 50),
@@ -106,6 +107,7 @@ function Hud.start()
 		end,
 		Parent = buttons,
 	})
+	Juice.shine(shopButton)
 	Ui.button({
 		Text = ("⏭ Skip · %d💰"):format(Config.skipPrice),
 		LayoutOrder = 2,
@@ -225,6 +227,7 @@ function Hud.start()
 		table.insert(hidden, coin)
 		Fx.burst(coin.Position, Theme.gold, 16)
 		Fx.sound(Fx.sounds.ping, 0.35, 1.2)
+		Juice.fly("💰", 2, coin.Position, coinPill)
 	end)
 
 	Net.event("Checkpoint").OnClientEvent:Connect(function(stage: number)
@@ -237,8 +240,8 @@ function Hud.start()
 	end)
 
 	Net.event("Finish").OnClientEvent:Connect(function(wins: number)
-		Ui.banner("YOU MADE IT! 🏆", ("Win #%d. Back to the lobby in a moment…"):format(wins))
-		Fx.confetti(140)
+		Juice.reward("YOU MADE IT! 🏆", ("Win #%d"):format(wins), Theme.gold, 4)
+		Fx.confetti(80)
 		task.delay(6, function()
 			for _, coin in hidden do
 				coin.Transparency = 0
