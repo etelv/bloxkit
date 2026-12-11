@@ -12,7 +12,7 @@ This skill turns design questions into decisions backed by evidence. It works in
 - **F2P analysts** (`references/f2p-analysts.md`): retention and pricing as the industry measures them.
 - **What the top games do right now** (`research/benchmarks/<date>.md`, made by `npm run research -- benchmark`).
 
-Each reference cites its sources and dates. Quote numbers from them, never from memory.
+Each reference cites its sources and dates. The sections below already summarise them: open a reference when you quote one of its numbers or need more than the summary. Quote numbers from them, never from memory.
 
 ## How to use it (every step, in order)
 
@@ -21,7 +21,7 @@ Each reference cites its sources and dates. Quote numbers from them, never from 
    - Open the newest `research/benchmarks/` file.
    - If it is more than 30 days old, or your genre has no file, run `npm run research -- benchmark [--genre <genre>]` first.
    - For one rival game, run `npm run research -- game "<name>"`.
-   - **Which file wins:** use the genre's file when it covers 15 or more games, otherwise the all-genre file. When they disagree (VIP: R$249 for simulators, R$375 overall), quote both and say which you chose and why.
+   - **Which file wins:** use the genre's file when it covers 15 or more games, otherwise the all-genre file. When they disagree (VIP: R$249 for simulators, R$375 overall), quote both and say which you chose and why. A small genre file (the obby one has 7 games) still shows that genre's habits (obbies sell cheap skips), so lean on it for what to sell and on the larger file for price levels.
 3. **Write the design.** Put it in the pitch, the game's `game.json` or the study. Every number in it needs a source:
    - a reference here;
    - a benchmark row;
@@ -74,7 +74,7 @@ Bloxkit pieces that already implement these rules are named in each section. Use
   - every hard part celebrated. (craft §1: McMillen)
 - **In bloxkit:**
   - `KitServer.Obby` pieces are checked against the jump physics.
-  - Gaps are at most 6.5 studs (CLAUDE.md).
+  - Gaps are at most 6.5 studs (AGENTS.md).
   - Upgrade curves come from `KitServer.Economy` (cost = base × rate^level). Pick the rates with the `roblox-simulator-economy` skill.
 
 ## 2. The first session
@@ -104,6 +104,7 @@ The first minutes decide D1. D1 feeds every later retention signal. (official §
   - Nothing in the thumbstick or jump corners.
   - Check with `npm run device`.
 - **Measure it** with `AnalyticsService:LogOnboardingFunnelStepEvent`, one step per first-session beat. Onboarding is where most players are lost. (official §2; craft §5) Load `roblox-analytics` to add it.
+- **In bloxkit:** `KitClient.Guide` (a line and marker to the next goal, hints only for stuck players) and `KitServer.Funnel` (the steps logged once each, in order, with `OnboardingStep` for the guide to follow). Blox Miner's `src/client/Onboarding.luau` puts them together.
 
 ## 3. Game feel
 
@@ -121,7 +122,7 @@ The first minutes decide D1. D1 feeds every later retention signal. (official §
   - **Pickups and checkpoints** a little larger. (craft §2)
 - **Hit-stop for combat:** a few frames, on the client only, shorter when many players are fighting. (craft §2: Sakurai)
 - **In bloxkit:**
-  - `KitClient.Fx` (burst, confetti, sound) and `Ui.pop`.
+  - `KitClient.Fx` (burst, confetti, sound), `Ui.pop`, and `KitClient.Juice` (3D button edges, shines, attention wiggles on ready rewards, rainbow VIP edges, coins flying into their counter, reward popups with rays).
   - Glow and effects go through the `vfx-review` skill.
   - Effects are silent in test runs (`Fx.muted`).
 
@@ -146,7 +147,7 @@ The first minutes decide D1. D1 feeds every later retention signal. (official §
 
   Don't design for AFK hours: Roblox stopped paying for them. (craft §4; official §2)
 - **Reasons to return** (use as many as fit):
-  - daily or streak rewards (Roblox's Engagement Rewards package);
+  - daily or streak rewards (Roblox's Engagement Rewards package; in bloxkit, `KitServer.Daily`);
   - timed growth;
   - limited events;
   - update days.
@@ -249,8 +250,7 @@ Simulators (`2026-12-11-simulation.md`, 43 games) look like the overall picture:
   Prefer "View item" to "GET IT NOW". (official §3)
 - **In bloxkit:**
   - Developer products only through `KitServer.Receipts` (each grant once, saved first). Coins through `KitServer.Economy`.
-  - Game passes: the kit has no pass module yet. Check ownership on the server at join and on `PromptGamePassPurchaseFinished`, and apply the perk from that check, never from saved data (free trials make ownership temporary: `roblox-monetization`).
-  - A pass needs a Studio-only test hook to fake ownership, like Receipts' `KitHooks`.
+  - Game passes through `KitServer.Passes`: it checks ownership at join and after a purchase, applies perks from that live check (never saved data, since free trials make ownership temporary), and `Passes.owns` tells bought from trial before granting anything permanent. Its Studio hook `KitHooks.SetPass` fakes ownership for checks (Blox Miner's VIP in `tests/mine.server.luau`).
   - Product ids go in the game's `Config.products`. Michele creates the products in the Creator Dashboard; never create one yourself.
   - The technical side (prompts, receipts, subscriptions, free trials) is in the `roblox-monetization` skill.
 

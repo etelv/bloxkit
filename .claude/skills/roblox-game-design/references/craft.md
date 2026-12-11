@@ -44,7 +44,7 @@ Labels: **[Evidence]** measured data or shipped code; **[Practitioner]** a named
   polish, metaphor, rules. Context: pick a standard unit (the comfortable jump gap) and build spaces from multiples of
   it; polish only with effects that convey physical properties. Steve Swink, "Game Feel: The Secret Ingredient", Game
   Developer, 2007-11-23, https://www.gamedeveloper.com/design/game-feel-the-secret-ingredient ; *Game Feel*, 2009.
-  (In bloxkit the unit is in CLAUDE.md: default movement clears ~8.5 studs flat; keep gaps ≤ 6.5.)
+  (In bloxkit the unit is in AGENTS.md: default movement clears ~8.5 studs flat; keep gaps ≤ 6.5.)
 - **Juice** [Practitioner]: big output for small input, layered one tweak at a time (Nijman's ~30 tweaks on a dull
   shooter: screenshake, knockback, impact effects). Every player action gets at least one visual and one sound: pop +
   burst on collect, a floating "+N", a camera nudge on a big landing, a scale-punch on buttons. Keep it tied to what the
