@@ -1,0 +1,10018 @@
+{
+ "date": "2026-12-11",
+ "sorts": [
+  "top-playing-now",
+  "top-revisited",
+  "top-trending",
+  "up-and-coming"
+ ],
+ "per": 15,
+ "genre": "obby",
+ "games": [
+  {
+   "universeId": 703124385,
+   "name": "Tower of Hell",
+   "charts": [
+    "top-playing-now#1"
+   ],
+   "genre": "Obby & Platformer / Tower Obby",
+   "playing": 13401,
+   "visits": 29593790943,
+   "favorites": 12192464,
+   "likeRatio": 0.7366624779350047,
+   "maxPlayers": 20,
+   "ageDays": 3097,
+   "updatedDaysAgo": 7,
+   "passes": [
+    {
+     "name": "Peppermint Coils",
+     "price": 120
+    },
+    {
+     "name": "Snowed In Bundle",
+     "price": 480
+    },
+    {
+     "name": "Double Coins",
+     "price": 195
+    }
+   ],
+   "products": [
+    {
+     "name": "100 Coins",
+     "price": 65
+    },
+    {
+     "name": "0.5K Coins",
+     "price": 25
+    },
+    {
+     "name": "2K Coins",
+     "price": 75
+    },
+    {
+     "name": "10K Coins",
+     "price": 350
+    },
+    {
+     "name": "Hook",
+     "price": 15
+    },
+    {
+     "name": "Skill Reset",
+     "price": 20
+    },
+    {
+     "name": "Double Coins",
+     "price": 11
+    },
+    {
+     "name": "Bunny Hop",
+     "price": 20
+    },
+    {
+     "name": "Checkpoints",
+     "price": 11
+    },
+    {
+     "name": "200 Coins",
+     "price": 9
+    },
+    {
+     "name": "Hourglass",
+     "price": 15
+    },
+    {
+     "name": "One Week Membership",
+     "price": 35
+    },
+    {
+     "name": "One Month Membership",
+     "price": 120
+    },
+    {
+     "name": "Invisibility",
+     "price": 9
+    },
+    {
+     "name": "Double Jump",
+     "price": 15
+    },
+    {
+     "name": "Effect Box",
+     "price": 9
+    },
+    {
+     "name": "Common Stock",
+     "price": 15
+    },
+    {
+     "name": "Uncommon Stock",
+     "price": 30
+    },
+    {
+     "name": "Rare Stock",
+     "price": 60
+    },
+    {
+     "name": "Legendary Stock",
+     "price": 200
+    },
+    {
+     "name": "Blue Halo",
+     "price": 1200
+    }
+   ],
+   "badges": [
+    {
+     "name": "Newbie",
+     "winRate": 1.4,
+     "awarded": 67832818
+    },
+    {
+     "name": "Pro",
+     "winRate": 0.1,
+     "awarded": 16188104
+    },
+    {
+     "name": "Mutated",
+     "winRate": 0.4,
+     "awarded": 28555775
+    },
+    {
+     "name": "Secret",
+     "winRate": 1.3,
+     "awarded": 94475020
+    },
+    {
+     "name": "Maxed",
+     "winRate": 0,
+     "awarded": 43462
+    },
+    {
+     "name": "Collector",
+     "winRate": 0,
+     "awarded": 105800
+    },
+    {
+     "name": "Explorer",
+     "winRate": 0,
+     "awarded": 3665105
+    },
+    {
+     "name": "Saboteur",
+     "winRate": 0,
+     "awarded": 234878
+    },
+    {
+     "name": "Certified Beast",
+     "winRate": 0,
+     "awarded": 2392
+    }
+   ]
+  },
+  {
+   "universeId": 3310460039,
+   "name": "🚨BARRY'S PRISON RUN! (OBBY)",
+   "charts": [
+    "top-playing-now#2"
+   ],
+   "genre": "Obby & Platformer",
+   "playing": 11298,
+   "visits": 4842938408,
+   "favorites": 105320696,
+   "likeRatio": 0.6095814020116442,
+   "maxPlayers": 12,
+   "ageDays": 1773,
+   "updatedDaysAgo": 58,
+   "passes": [
+    {
+     "name": "GUARD PASS!",
+     "price": 200
+    },
+    {
+     "name": "ULTIMATE VIP BUNDLE!",
+     "price": 2000
+    },
+    {
+     "name": "GHOST MODE!",
+     "price": 70
+    },
+    {
+     "name": "JET PACK!",
+     "price": 125
+    },
+    {
+     "name": "GOD BLASTER!",
+     "price": 150
+    },
+    {
+     "name": "TELEKINESIS!",
+     "price": 150
+    },
+    {
+     "name": "GOD MODE!",
+     "price": 170
+    },
+    {
+     "name": "FLYING CARPET!",
+     "price": 100
+    },
+    {
+     "name": "SKI BARRY!",
+     "price": 50
+    },
+    {
+     "name": "MINI GUN!",
+     "price": 150
+    },
+    {
+     "name": "PLAYER VACUUM!",
+     "price": 150
+    },
+    {
+     "name": "UFO",
+     "price": 150
+    },
+    {
+     "name": "SPEED COLA!",
+     "price": 50
+    },
+    {
+     "name": "BLACK HOLE!",
+     "price": 500
+    },
+    {
+     "name": "SUPER FOOD ZOOKA!",
+     "price": 100
+    },
+    {
+     "name": "DONUT BAZOOKA!",
+     "price": 80
+    },
+    {
+     "name": "HELI HAT!",
+     "price": 50
+    },
+    {
+     "name": "COIN DOUBLER!",
+     "price": 100
+    },
+    {
+     "name": "ICE BOW!",
+     "price": 100
+    },
+    {
+     "name": "GRAVITY COLA!",
+     "price": 50
+    },
+    {
+     "name": "GRAPPLE GUN!",
+     "price": 100
+    },
+    {
+     "name": "TASER!",
+     "price": 125
+    },
+    {
+     "name": "MONSTER TROLLEY!",
+     "price": 100
+    },
+    {
+     "name": "SUPER PUNCH 2000!",
+     "price": 150
+    },
+    {
+     "name": "CHICKEN MODE!",
+     "price": 80
+    }
+   ],
+   "products": [
+    {
+     "name": "JET PACK!",
+     "price": 125
+    },
+    {
+     "name": "GRAPPLE GUN!",
+     "price": 100
+    },
+    {
+     "name": "SPEED COLA!",
+     "price": 50
+    },
+    {
+     "name": "GRAVITY COLA",
+     "price": 50
+    },
+    {
+     "name": "TASER",
+     "price": 125
+    },
+    {
+     "name": "GOD BLASTER",
+     "price": 150
+    },
+    {
+     "name": "TELEKINESES",
+     "price": 150
+    },
+    {
+     "name": "GOD MODE",
+     "price": 170
+    },
+    {
+     "name": "SKIBARRY",
+     "price": 50
+    },
+    {
+     "name": "SUPER PUNCH 2000",
+     "price": 150
+    },
+    {
+     "name": "BARRY MORPH!",
+     "price": 300
+    },
+    {
+     "name": "CLASSIC BARRY MORPH!",
+     "price": 250
+    },
+    {
+     "name": "ICE BOW!",
+     "price": 100
+    },
+    {
+     "name": "PLAYER VACUUM",
+     "price": 150
+    },
+    {
+     "name": "SUPER FOOD-ZOOKA!",
+     "price": 100
+    },
+    {
+     "name": "REMOVE ADS",
+     "price": 100
+    },
+    {
+     "name": "DOH-ZOOKA!",
+     "price": 80
+    },
+    {
+     "name": "FLYING CARPET",
+     "price": 100
+    },
+    {
+     "name": "GHOST MODE",
+     "price": 70
+    },
+    {
+     "name": "OFFICER NUGGET",
+     "price": 50
+    },
+    {
+     "name": "MONSTER TROLLEY",
+     "price": 100
+    },
+    {
+     "name": "BLACK HOLE MODE",
+     "price": 500
+    },
+    {
+     "name": "CHICKEN MORPH!",
+     "price": 80
+    },
+    {
+     "name": "BATON",
+     "price": 250
+    },
+    {
+     "name": "LIGHTNING BATON",
+     "price": 350
+    },
+    {
+     "name": "GREESY BATON",
+     "price": 350
+    },
+    {
+     "name": "GYM BATON",
+     "price": 400
+    },
+    {
+     "name": "ICE BATON",
+     "price": 350
+    },
+    {
+     "name": "FLAME BATON",
+     "price": 350
+    },
+    {
+     "name": "SCI-FI BATON",
+     "price": 500
+    },
+    {
+     "name": "JUSTICE BATON",
+     "price": 1000
+    },
+    {
+     "name": "FAIRY BATON",
+     "price": 350
+    },
+    {
+     "name": "MEGA BATON",
+     "price": 700
+    },
+    {
+     "name": "CLASSIC BATON",
+     "price": 500
+    },
+    {
+     "name": "Rent Item for 20R",
+     "price": 20
+    },
+    {
+     "name": "Rent Item for 30R",
+     "price": 30
+    },
+    {
+     "name": "MINIGUN",
+     "price": 150
+    },
+    {
+     "name": "UFO",
+     "price": 150
+    }
+   ],
+   "badges": [
+    {
+     "name": "Winners Badge (EASY)",
+     "winRate": 21.2,
+     "awarded": 174717960
+    },
+    {
+     "name": "Winners Badge (HARD)",
+     "winRate": 1.4,
+     "awarded": 10112783
+    },
+    {
+     "name": "First Place (EASY)",
+     "winRate": 0,
+     "awarded": 11811725
+    },
+    {
+     "name": "First Place (HARD)",
+     "winRate": 0,
+     "awarded": 3155977
+    },
+    {
+     "name": "Capture Badge (VIP ONLY)",
+     "winRate": 0,
+     "awarded": 46393
+    },
+    {
+     "name": "Blue Gem Badge!",
+     "winRate": 0,
+     "awarded": 16047628
+    },
+    {
+     "name": "Lava Mode Badge (DIFFICULT)",
+     "winRate": 0,
+     "awarded": 1145471
+    },
+    {
+     "name": "Red Gem Badge!",
+     "winRate": 0,
+     "awarded": 222252
+    },
+    {
+     "name": "CopCoin Badge!",
+     "winRate": 0,
+     "awarded": 16
+    },
+    {
+     "name": "Winners Badge (EASY)",
+     "winRate": 5.8,
+     "awarded": 20105270
+    },
+    {
+     "name": "Winners Badge (HARD)",
+     "winRate": 0.3,
+     "awarded": 761875
+    },
+    {
+     "name": "First Place! (Alien Base Easy)",
+     "winRate": 0,
+     "awarded": 256407
+    },
+    {
+     "name": "First Place! (Alien Base Hard)",
+     "winRate": 0,
+     "awarded": 64149
+    },
+    {
+     "name": "UFDoe Badge!",
+     "winRate": 0.5,
+     "awarded": 1774575
+    },
+    {
+     "name": "Blaster Master! (ALIEN BASE HARD MODE)",
+     "winRate": 0,
+     "awarded": 48510
+    },
+    {
+     "name": "LEGO® MODE BADGE!",
+     "winRate": 0,
+     "awarded": 17941274
+    }
+   ]
+  },
+  {
+   "universeId": 5488708927,
+   "name": "[🔥] The Eternal Abyss",
+   "charts": [
+    "top-revisited#1"
+   ],
+   "genre": "Obby & Platformer",
+   "playing": 173,
+   "visits": 8677129,
+   "favorites": 24202,
+   "likeRatio": 0.8569200779727095,
+   "maxPlayers": 25,
+   "ageDays": 1071,
+   "updatedDaysAgo": 2,
+   "passes": [
+    {
+     "name": "Chat Tags & Themes",
+     "price": 250
+    },
+    {
+     "name": "Personal Servers",
+     "price": 100
+    },
+    {
+     "name": "Healing Tool",
+     "price": 200
+    }
+   ],
+   "products": [],
+   "badges": [
+    {
+     "name": "Tower of Naive Facades",
+     "winRate": 0.6,
+     "awarded": 30746
+    },
+    {
+     "name": "Tower of Modernistic Design Choices",
+     "winRate": 0.2,
+     "awarded": 10204
+    },
+    {
+     "name": "Tower of One Equals Zero",
+     "winRate": 0.2,
+     "awarded": 7427
+    },
+    {
+     "name": "Tower of Nocturnal Edifice",
+     "winRate": 0.3,
+     "awarded": 4960
+    },
+    {
+     "name": "25 Towers",
+     "winRate": 0.1,
+     "awarded": 975
+    },
+    {
+     "name": "50 Towers",
+     "winRate": 0.1,
+     "awarded": 331
+    },
+    {
+     "name": "75 Towers",
+     "winRate": 0,
+     "awarded": 138
+    },
+    {
+     "name": "100 Towers",
+     "winRate": 0,
+     "awarded": 57
+    },
+    {
+     "name": "125 Towers",
+     "winRate": 0,
+     "awarded": 29
+    },
+    {
+     "name": "150 Towers",
+     "winRate": 0,
+     "awarded": 12
+    },
+    {
+     "name": "Tower of Pure Torment",
+     "winRate": 0.1,
+     "awarded": 640
+    },
+    {
+     "name": "Tower of Ease to Abyss",
+     "winRate": 0.1,
+     "awarded": 2638
+    },
+    {
+     "name": "Tower of Excruciating Anguish",
+     "winRate": 0.1,
+     "awarded": 265
+    },
+    {
+     "name": "Tower of Unrelenting Precipice",
+     "winRate": 0,
+     "awarded": 385
+    },
+    {
+     "name": "Tower of Hellish Nightmares",
+     "winRate": 0,
+     "awarded": 149
+    },
+    {
+     "name": "Tower of Quadrilaterals",
+     "winRate": 0,
+     "awarded": 79
+    },
+    {
+     "name": "Tower of Tortuous Oblivion",
+     "winRate": 0,
+     "awarded": 699
+    },
+    {
+     "name": "Tower of Otherworldly Expertise",
+     "winRate": 0,
+     "awarded": 299
+    },
+    {
+     "name": "Tower of Thin Mints",
+     "winRate": 0,
+     "awarded": 155
+    },
+    {
+     "name": "Barely Even A Tower",
+     "winRate": 0,
+     "awarded": 252
+    },
+    {
+     "name": "Tower of Thje Wall",
+     "winRate": 0.1,
+     "awarded": 637
+    },
+    {
+     "name": "Tower of The Sky's The Limit",
+     "winRate": 0,
+     "awarded": 201
+    },
+    {
+     "name": "Tower of Malefic Nuisances",
+     "winRate": 0,
+     "awarded": 762
+    },
+    {
+     "name": "Tower of Quite Devious",
+     "winRate": 0,
+     "awarded": 194
+    },
+    {
+     "name": "Tower of Substantial Quietus",
+     "winRate": 0,
+     "awarded": 18
+    },
+    {
+     "name": "Tower of Flagrant Aggravation",
+     "winRate": 0,
+     "awarded": 155
+    },
+    {
+     "name": "Citadel of The Eternal Calamity",
+     "winRate": 0,
+     "awarded": 13
+    },
+    {
+     "name": "Tower of Impending Doom",
+     "winRate": 0,
+     "awarded": 10
+    },
+    {
+     "name": "Tower of Qwerty Uiop",
+     "winRate": 0,
+     "awarded": 78
+    },
+    {
+     "name": "S.T.O.N.E",
+     "winRate": 0,
+     "awarded": 4
+    },
+    {
+     "name": "Tower of The Concluding Run",
+     "winRate": 0,
+     "awarded": 5
+    },
+    {
+     "name": "Tower of Heaven's Gate",
+     "winRate": 0,
+     "awarded": 274
+    },
+    {
+     "name": "Sans Steeple",
+     "winRate": 0,
+     "awarded": 26
+    },
+    {
+     "name": "Tower of Centchade",
+     "winRate": 0,
+     "awarded": 113
+    },
+    {
+     "name": "Steeple of Daze",
+     "winRate": 0,
+     "awarded": 154
+    },
+    {
+     "name": "Tower of My Inner Hatred",
+     "winRate": 0,
+     "awarded": 11
+    },
+    {
+     "name": "Tower of Inferno Galore",
+     "winRate": 0,
+     "awarded": 19
+    },
+    {
+     "name": "Tower of Spiritual Rise",
+     "winRate": 0,
+     "awarded": 173
+    },
+    {
+     "name": "Steeple of Nilly Bob",
+     "winRate": 0,
+     "awarded": 170
+    },
+    {
+     "name": "Tower of Quantum Quadrivium",
+     "winRate": 0.1,
+     "awarded": 1732
+    },
+    {
+     "name": "Tower of Atrocious Truss Catastrophe",
+     "winRate": 0,
+     "awarded": 541
+    },
+    {
+     "name": "Ukraine Tower",
+     "winRate": 0,
+     "awarded": 229
+    },
+    {
+     "name": "Tower of Zen Surplus",
+     "winRate": 0,
+     "awarded": 13
+    },
+    {
+     "name": "Tower of It Never Ends",
+     "winRate": 0,
+     "awarded": 4
+    },
+    {
+     "name": "Tower of Monochromatic Haze",
+     "winRate": 0,
+     "awarded": 53
+    },
+    {
+     "name": "Tower of Wigglecore",
+     "winRate": 0,
+     "awarded": 68
+    },
+    {
+     "name": "Tower of Xerically Infuriating Calamity",
+     "winRate": 0,
+     "awarded": 820
+    },
+    {
+     "name": "Tower of Overthinking Life Choices",
+     "winRate": 0,
+     "awarded": 127
+    },
+    {
+     "name": "Was A Tower",
+     "winRate": 0,
+     "awarded": 547
+    },
+    {
+     "name": "Tower of Swift Annihilation",
+     "winRate": 0,
+     "awarded": 583
+    },
+    {
+     "name": "Tower of Vindictive Maneuvers",
+     "winRate": 0,
+     "awarded": 736
+    },
+    {
+     "name": "Tower of Generation Failure",
+     "winRate": 0.1,
+     "awarded": 783
+    },
+    {
+     "name": "Tower of Champion's Road",
+     "winRate": 0,
+     "awarded": 899
+    },
+    {
+     "name": "Tower of Elongated Runs",
+     "winRate": 0,
+     "awarded": 305
+    },
+    {
+     "name": "Tower of Shunning Excursion",
+     "winRate": 0,
+     "awarded": 147
+    },
+    {
+     "name": "Tower of Cruel Punishments",
+     "winRate": 0.1,
+     "awarded": 1014
+    },
+    {
+     "name": "Tower of Vacant Hindrances",
+     "winRate": 0,
+     "awarded": 1226
+    },
+    {
+     "name": "Steeple of Cheese Burger",
+     "winRate": 0,
+     "awarded": 169
+    },
+    {
+     "name": "Tower of Water Melon",
+     "winRate": 0,
+     "awarded": 230
+    },
+    {
+     "name": "Tower of Lucas Penteado",
+     "winRate": 0,
+     "awarded": 121
+    },
+    {
+     "name": "Tower of The Roof's Pique",
+     "winRate": 0,
+     "awarded": 202
+    },
+    {
+     "name": "Tower of Eternal Void",
+     "winRate": 0,
+     "awarded": 165
+    },
+    {
+     "name": "Tower of Blind Fate",
+     "winRate": 0,
+     "awarded": 45
+    },
+    {
+     "name": "Tower of Spiralling Fates",
+     "winRate": 0,
+     "awarded": 87
+    },
+    {
+     "name": "Citadel of Infinite Void",
+     "winRate": 0,
+     "awarded": 57
+    },
+    {
+     "name": "Tower of Satan's Wrath",
+     "winRate": 0.2,
+     "awarded": 2238
+    },
+    {
+     "name": "Tower of Difficulty Chart",
+     "winRate": 0.1,
+     "awarded": 2260
+    },
+    {
+     "name": "Tower of Forever Resetting",
+     "winRate": 0,
+     "awarded": 1777
+    },
+    {
+     "name": "Tower of Franchun's Lullaby",
+     "winRate": 0.1,
+     "awarded": 3089
+    },
+    {
+     "name": "Tower of Accepting Defeat",
+     "winRate": 0.1,
+     "awarded": 1588
+    },
+    {
+     "name": "Tower of True Confusion",
+     "winRate": 0,
+     "awarded": 1315
+    },
+    {
+     "name": "Tower of Quadruple The Pain",
+     "winRate": 0,
+     "awarded": 918
+    },
+    {
+     "name": "Steeple of Exponential Difficulty",
+     "winRate": 0.1,
+     "awarded": 2384
+    },
+    {
+     "name": "Tower of Room Destruction",
+     "winRate": 0,
+     "awarded": 446
+    },
+    {
+     "name": "Big Outside Annihilation Tower",
+     "winRate": 0,
+     "awarded": 562
+    },
+    {
+     "name": "Tower of Everlasting Darkness",
+     "winRate": 0,
+     "awarded": 286
+    },
+    {
+     "name": "Tower of Unraveled Code",
+     "winRate": 0,
+     "awarded": 360
+    },
+    {
+     "name": "Tower of Opposition",
+     "winRate": 0,
+     "awarded": 117
+    },
+    {
+     "name": "Tower of Flipping Everything",
+     "winRate": 0,
+     "awarded": 206
+    },
+    {
+     "name": "Tower of Expected Outcomes",
+     "winRate": 0,
+     "awarded": 138
+    },
+    {
+     "name": "Tower of Hitbox and Health Abuse",
+     "winRate": 0,
+     "awarded": 156
+    },
+    {
+     "name": "Citadel of Latest Difficulty Chart",
+     "winRate": 0,
+     "awarded": 378
+    },
+    {
+     "name": "Kaizo Steeple",
+     "winRate": 0,
+     "awarded": 208
+    },
+    {
+     "name": "Tower of Ruthless Royal Architecture",
+     "winRate": 0,
+     "awarded": 197
+    },
+    {
+     "name": "Tower of Fervent Imperfection",
+     "winRate": 0,
+     "awarded": 135
+    },
+    {
+     "name": "Tower of Perplexed Ascent",
+     "winRate": 0,
+     "awarded": 134
+    },
+    {
+     "name": "S.T.O.N.E Classic",
+     "winRate": 0,
+     "awarded": 216
+    },
+    {
+     "name": "Tower of Fragile Balance",
+     "winRate": 0,
+     "awarded": 24
+    },
+    {
+     "name": "Tower of Challenging Obstacle Anarchy",
+     "winRate": 0,
+     "awarded": 59
+    },
+    {
+     "name": "Doomsday Tower",
+     "winRate": 0,
+     "awarded": 70
+    },
+    {
+     "name": "Tower of Brief Enmity",
+     "winRate": 0,
+     "awarded": 25
+    },
+    {
+     "name": "Tower of Disturbing Dread",
+     "winRate": 0,
+     "awarded": 29
+    },
+    {
+     "name": "Tower of Dissociative Force",
+     "winRate": 0,
+     "awarded": 17
+    },
+    {
+     "name": "Great Citadel of Great Difficulty Chart",
+     "winRate": 0,
+     "awarded": 17
+    },
+    {
+     "name": "Tower of The Quest For Perfection",
+     "winRate": 0,
+     "awarded": 2
+    },
+    {
+     "name": "Tower of Insane Zodiac",
+     "winRate": 0,
+     "awarded": 0
+    },
+    {
+     "name": "Tower of Terse Persecution",
+     "winRate": 0,
+     "awarded": 401
+    },
+    {
+     "name": "Tower of Uttermost Antagonism",
+     "winRate": 0.1,
+     "awarded": 1455
+    },
+    {
+     "name": "Tower of Futile Perusal",
+     "winRate": 0,
+     "awarded": 162
+    },
+    {
+     "name": "Tower of Linear Jank",
+     "winRate": 0,
+     "awarded": 1643
+    },
+    {
+     "name": "Tower of Paradise",
+     "winRate": 0,
+     "awarded": 71
+    },
+    {
+     "name": "Tower of Cruel Underestimated Parkour",
+     "winRate": 0,
+     "awarded": 822
+    },
+    {
+     "name": "Tower of Jabberwock Jagger",
+     "winRate": 0,
+     "awarded": 493
+    },
+    {
+     "name": "Tower of Melancholic Misery",
+     "winRate": 0,
+     "awarded": 270
+    },
+    {
+     "name": "Tower of Thje Floor",
+     "winRate": 0,
+     "awarded": 178
+    },
+    {
+     "name": "Tower of Seeking Unused Techniques",
+     "winRate": 0,
+     "awarded": 536
+    },
+    {
+     "name": "Tower of Cataclysmic Layers",
+     "winRate": 0.1,
+     "awarded": 2121
+    },
+    {
+     "name": "Tower of Lavender Lustre",
+     "winRate": 0,
+     "awarded": 229
+    },
+    {
+     "name": "Tower of Umrah Market",
+     "winRate": 0,
+     "awarded": 46
+    },
+    {
+     "name": "Citadel of Cold Blooded Fatality",
+     "winRate": 0,
+     "awarded": 5
+    },
+    {
+     "name": "Tower of Converged Agitation",
+     "winRate": 0,
+     "awarded": 902
+    },
+    {
+     "name": "Tower of Increasing Heart Rates",
+     "winRate": 0.1,
+     "awarded": 2079
+    },
+    {
+     "name": "Tower of Chromatic Density",
+     "winRate": 0,
+     "awarded": 163
+    },
+    {
+     "name": "Steeple of Polynomial-C",
+     "winRate": 0.3,
+     "awarded": 2472
+    },
+    {
+     "name": "Tower of Flotage",
+     "winRate": 0,
+     "awarded": 0
+    },
+    {
+     "name": "Tower of Sudden Death",
+     "winRate": 0,
+     "awarded": 78
+    },
+    {
+     "name": "Tower of The Homefinder",
+     "winRate": 0.1,
+     "awarded": 488
+    },
+    {
+     "name": "Tower of Pure Capability",
+     "winRate": 0,
+     "awarded": 67
+    },
+    {
+     "name": "Tower of Raw, Unfiltered Skill",
+     "winRate": 0,
+     "awarded": 264
+    },
+    {
+     "name": "Tower of Roughly Rotated Ruin",
+     "winRate": 0.1,
+     "awarded": 449
+    },
+    {
+     "name": "Tower of Undying Light",
+     "winRate": 0,
+     "awarded": 161
+    },
+    {
+     "name": "Tower of Melodramatic Esoteric Nebulosity",
+     "winRate": 0,
+     "awarded": 419
+    },
+    {
+     "name": "Tower of Monty Mole Mayhem",
+     "winRate": 0,
+     "awarded": 73
+    },
+    {
+     "name": "Tower of Brain Damage",
+     "winRate": 0,
+     "awarded": 694
+    },
+    {
+     "name": "Tower of Truly Detrimental Dexterity",
+     "winRate": 0,
+     "awarded": 317
+    },
+    {
+     "name": "Tower of Missing Benefits",
+     "winRate": 0,
+     "awarded": 44
+    },
+    {
+     "name": "Steeple of Pole Pole Pole",
+     "winRate": 0,
+     "awarded": 106
+    },
+    {
+     "name": "Tower of The Bussin",
+     "winRate": 0,
+     "awarded": 62
+    },
+    {
+     "name": "Tower Tower Tower Tower",
+     "winRate": 0,
+     "awarded": 1624
+    },
+    {
+     "name": "Tower of Purified Illusions",
+     "winRate": 0.1,
+     "awarded": 581
+    },
+    {
+     "name": "Tower of Prismal Radiance",
+     "winRate": 0,
+     "awarded": 64
+    },
+    {
+     "name": "Tower of Vague Luminescence",
+     "winRate": 0,
+     "awarded": 29
+    },
+    {
+     "name": "Tower of Corruption's Embrace",
+     "winRate": 0,
+     "awarded": 62
+    },
+    {
+     "name": "S.T.O.N.E VIP",
+     "winRate": 0,
+     "awarded": 331
+    },
+    {
+     "name": "Unnerfed Thanos Tower",
+     "winRate": 0,
+     "awarded": 159
+    },
+    {
+     "name": "Tower of Glory",
+     "winRate": 0.1,
+     "awarded": 1070
+    },
+    {
+     "name": "Tower of Twenty Two",
+     "winRate": 0,
+     "awarded": 2
+    },
+    {
+     "name": "Steeple of Esoteric Arcane",
+     "winRate": 0.3,
+     "awarded": 6122
+    },
+    {
+     "name": "Tower of Inevitable Failure",
+     "winRate": 0.1,
+     "awarded": 3919
+    },
+    {
+     "name": "Tower of Keepin' It Together",
+     "winRate": 0.1,
+     "awarded": 984
+    },
+    {
+     "name": "Tower of Thinning Vengeance",
+     "winRate": 0.1,
+     "awarded": 1668
+    },
+    {
+     "name": "Tower of Selling Your Soul",
+     "winRate": 0.1,
+     "awarded": 356
+    },
+    {
+     "name": "Steeple of Gilly Basilly",
+     "winRate": 0,
+     "awarded": 639
+    },
+    {
+     "name": "Tower of Astral Eclipse",
+     "winRate": 0.2,
+     "awarded": 1610
+    },
+    {
+     "name": "Tower of Dreamstate",
+     "winRate": 0,
+     "awarded": 610
+    },
+    {
+     "name": "Tower of Prismatic Haze",
+     "winRate": 0,
+     "awarded": 260
+    },
+    {
+     "name": "Tower Exists, Tower Obsolete",
+     "winRate": 0,
+     "awarded": 919
+    },
+    {
+     "name": "Steeple of Rainy Day",
+     "winRate": 0,
+     "awarded": 787
+    },
+    {
+     "name": "Tower of Adversity Tabulation",
+     "winRate": 0,
+     "awarded": 254
+    },
+    {
+     "name": "Tower of Quadratic Infinity",
+     "winRate": 0,
+     "awarded": 162
+    },
+    {
+     "name": "Tower of Tranquil Resonance",
+     "winRate": 0,
+     "awarded": 106
+    },
+    {
+     "name": "Tower of Hazardous Catastrophe",
+     "winRate": 0,
+     "awarded": 71
+    },
+    {
+     "name": "Citadel of Walkies",
+     "winRate": 0,
+     "awarded": 73
+    },
+    {
+     "name": "Tower of Chacina Violenta",
+     "winRate": 0,
+     "awarded": 148
+    },
+    {
+     "name": "Tower of Isoprophl-X",
+     "winRate": 0.1,
+     "awarded": 1113
+    },
+    {
+     "name": "Tower of Colossal Crossroad Climbing",
+     "winRate": 0,
+     "awarded": 154
+    },
+    {
+     "name": "Tower of Inner Repose",
+     "winRate": 0,
+     "awarded": 51
+    },
+    {
+     "name": "Tower of S Pi Ra Ls",
+     "winRate": 0,
+     "awarded": 412
+    },
+    {
+     "name": "Tower of Ring Rang Rung Rong",
+     "winRate": 0,
+     "awarded": 84
+    },
+    {
+     "name": "Tower of Reproachful Eyewall",
+     "winRate": 0,
+     "awarded": 101
+    },
+    {
+     "name": "Steeple of Quill Canyon",
+     "winRate": 0,
+     "awarded": 60
+    },
+    {
+     "name": "Tower of Meaningfulness",
+     "winRate": 0,
+     "awarded": 109
+    },
+    {
+     "name": "Tower of Luminous Reflections",
+     "winRate": 0,
+     "awarded": 40
+    },
+    {
+     "name": "Tower of Distorted Nightmares",
+     "winRate": 0,
+     "awarded": 751
+    },
+    {
+     "name": "Tower of Vivid Distress",
+     "winRate": 0,
+     "awarded": 361
+    },
+    {
+     "name": "Tower of Organamix Twistalivious",
+     "winRate": 0,
+     "awarded": 137
+    },
+    {
+     "name": "Tower of Blissful Arcadia",
+     "winRate": 0,
+     "awarded": 1684
+    },
+    {
+     "name": "Tower of One Line",
+     "winRate": 0,
+     "awarded": 416
+    },
+    {
+     "name": "Tower of Eles Tar Jus",
+     "winRate": 0,
+     "awarded": 960
+    },
+    {
+     "name": "Tower of Chromatic Inclination",
+     "winRate": 0,
+     "awarded": 25
+    },
+    {
+     "name": "Tower of Senseless Internal Pain",
+     "winRate": 0,
+     "awarded": 974
+    },
+    {
+     "name": "Unnerfed Tower of Thinning Layers",
+     "winRate": 0,
+     "awarded": 578
+    },
+    {
+     "name": "Obelisk of Unrealistic Sightings",
+     "winRate": 0,
+     "awarded": 3
+    },
+    {
+     "name": "Tower of Wrap Hour",
+     "winRate": 0,
+     "awarded": 0
+    },
+    {
+     "name": "Citadel of Varying Difficulties",
+     "winRate": 0.1,
+     "awarded": 371
+    },
+    {
+     "name": "Tower of Underlying Grief",
+     "winRate": 0.1,
+     "awarded": 319
+    },
+    {
+     "name": "Tower of Skill and Patience",
+     "winRate": 0,
+     "awarded": 227
+    },
+    {
+     "name": "Tower of Painful Memories",
+     "winRate": 0,
+     "awarded": 159
+    },
+    {
+     "name": "Tower of Extravagant Borders",
+     "winRate": 0,
+     "awarded": 123
+    },
+    {
+     "name": "Tower of Muscle Mania Unchained",
+     "winRate": 0,
+     "awarded": 4
+    },
+    {
+     "name": "Tower of Wigglecore Classic",
+     "winRate": 0,
+     "awarded": 162
+    },
+    {
+     "name": "Tower of Fear of Heights",
+     "winRate": 0.2,
+     "awarded": 2800
+    },
+    {
+     "name": "Tower of Trust The Process",
+     "winRate": 0.3,
+     "awarded": 1892
+    },
+    {
+     "name": "Tower of Sitting Up",
+     "winRate": 0.1,
+     "awarded": 675
+    },
+    {
+     "name": "Tower of Inside nor Outside Repeat",
+     "winRate": 0,
+     "awarded": 355
+    },
+    {
+     "name": "Tower of Retracing Footsteps",
+     "winRate": 0,
+     "awarded": 657
+    },
+    {
+     "name": "Tower of Fragmented Wallscape",
+     "winRate": 0,
+     "awarded": 19
+    },
+    {
+     "name": "Tower of Withered Consensus",
+     "winRate": 0,
+     "awarded": 56
+    },
+    {
+     "name": "Tower of Fee Fi Fo Fum",
+     "winRate": 0,
+     "awarded": 146
+    },
+    {
+     "name": "Tower of Raging Tempest",
+     "winRate": 0,
+     "awarded": 380
+    },
+    {
+     "name": "Tower of Diabolical Corner Multitude",
+     "winRate": 0,
+     "awarded": 9
+    },
+    {
+     "name": "Tower of Double Trouble",
+     "winRate": 0.1,
+     "awarded": 1442
+    },
+    {
+     "name": "Tower of Familiar Deaths",
+     "winRate": 0.1,
+     "awarded": 397
+    },
+    {
+     "name": "Steeple of Extremity",
+     "winRate": 0,
+     "awarded": 258
+    },
+    {
+     "name": "Steeple of Irrelevant Movement",
+     "winRate": 0,
+     "awarded": 383
+    },
+    {
+     "name": "Hellish Extermination Labyrinth",
+     "winRate": 0,
+     "awarded": 0
+    },
+    {
+     "name": "Tower of Celestial Bloom",
+     "winRate": 0,
+     "awarded": 23
+    },
+    {
+     "name": "Tower of Outright Voyage",
+     "winRate": 0,
+     "awarded": 482
+    },
+    {
+     "name": "Trap Steeple",
+     "winRate": 0.1,
+     "awarded": 183
+    },
+    {
+     "name": "Tower of Demonic Hell",
+     "winRate": 0,
+     "awarded": 0
+    },
+    {
+     "name": "Tower of Leaning Interferences",
+     "winRate": 0.2,
+     "awarded": 894
+    },
+    {
+     "name": "Lonely Tower",
+     "winRate": 0.1,
+     "awarded": 164
+    },
+    {
+     "name": "Tower of Meticulous Unary Gameplay",
+     "winRate": 0,
+     "awarded": 1
+    },
+    {
+     "name": "Tower of Excessive Minimalism",
+     "winRate": 0.1,
+     "awarded": 224
+    },
+    {
+     "name": "Tower of Jocundigluey",
+     "winRate": 0,
+     "awarded": 78
+    },
+    {
+     "name": "Citadel of Arrogance",
+     "winRate": 0.1,
+     "awarded": 110
+    },
+    {
+     "name": "Tower of Rove Culmination",
+     "winRate": 0.1,
+     "awarded": 150
+    },
+    {
+     "name": "Tower of The Flowering Cyclone",
+     "winRate": 0,
+     "awarded": 69
+    },
+    {
+     "name": "Tower of Bloodbath",
+     "winRate": 1.7,
+     "awarded": 3321
+    },
+    {
+     "name": "Tower of Fiend Induced Massacre",
+     "winRate": 0,
+     "awarded": 85
+    },
+    {
+     "name": "Tower of Unnerving Torment",
+     "winRate": 0.1,
+     "awarded": 36
+    },
+    {
+     "name": "Citadel of Colorless Despair",
+     "winRate": 0,
+     "awarded": 7
+    },
+    {
+     "name": "Tower of Infernal Turpitude",
+     "winRate": 0,
+     "awarded": 7
+    },
+    {
+     "name": "Tower of O'er The Skies",
+     "winRate": 0,
+     "awarded": 5
+    },
+    {
+     "name": "Cave Diving Tower",
+     "winRate": 0,
+     "awarded": 3
+    },
+    {
+     "name": "Tower of Righteous Indignation",
+     "winRate": 0,
+     "awarded": 8
+    },
+    {
+     "name": "Tower of Devious Purism",
+     "winRate": 0,
+     "awarded": 10
+    },
+    {
+     "name": "Tower of Who Moved My Camera",
+     "winRate": 0,
+     "awarded": 16
+    },
+    {
+     "name": "Tower of Escapism",
+     "winRate": 0,
+     "awarded": 0
+    },
+    {
+     "name": "Tower of Still Beating Heart",
+     "winRate": 0,
+     "awarded": 4
+    },
+    {
+     "name": "Tower of Quiescent Spiralism",
+     "winRate": 0,
+     "awarded": 5
+    },
+    {
+     "name": "Tower of Decemvirate Solicitude",
+     "winRate": 0,
+     "awarded": 50
+    },
+    {
+     "name": "Tower of Ruthless Retribution",
+     "winRate": 0,
+     "awarded": 1
+    },
+    {
+     "name": "Tower of Where Are You Going",
+     "winRate": 0,
+     "awarded": 3
+    },
+    {
+     "name": "Tower of Stardust Conflagration",
+     "winRate": 0,
+     "awarded": 1
+    },
+    {
+     "name": "Tower of Horizon",
+     "winRate": 0,
+     "awarded": 0
+    },
+    {
+     "name": "Tower of The Final Moment",
+     "winRate": 0,
+     "awarded": 0
+    },
+    {
+     "name": "Tower of Multiversal Dream Archive",
+     "winRate": 0,
+     "awarded": 1
+    },
+    {
+     "name": "Tower of Hyperfantasian Daydreams",
+     "winRate": 0,
+     "awarded": 0
+    },
+    {
+     "name": "Tower of Rebirth The End",
+     "winRate": 0,
+     "awarded": 1
+    },
+    {
+     "name": "Tower of A Divine Duality",
+     "winRate": 0,
+     "awarded": 0
+    },
+    {
+     "name": "Tower of Overgrown Obsolescence",
+     "winRate": 0,
+     "awarded": 0
+    },
+    {
+     "name": "Tower of Every End",
+     "winRate": 0,
+     "awarded": 0
+    },
+    {
+     "name": "Tower of Not So Classic",
+     "winRate": 0,
+     "awarded": 0
+    },
+    {
+     "name": "Tower of Crescendo To Chaos",
+     "winRate": 0,
+     "awarded": 0
+    },
+    {
+     "name": "Tower of Xaerning Pain",
+     "winRate": 0,
+     "awarded": 0
+    },
+    {
+     "name": "AJ - Tower of Dead Grandma 2",
+     "winRate": 0.1,
+     "awarded": 96
+    },
+    {
+     "name": "AJ - Tower of Achromatic Iridescence",
+     "winRate": 0.1,
+     "awarded": 42
+    },
+    {
+     "name": "AJ - Tower of The Drive Towards Human Limits",
+     "winRate": 0.1,
+     "awarded": 90
+    },
+    {
+     "name": "AJ - Tower of Undead Echoes",
+     "winRate": 0.1,
+     "awarded": 37
+    },
+    {
+     "name": "AJ - 100 Million Vengeance",
+     "winRate": 0,
+     "awarded": 29
+    },
+    {
+     "name": "AJ - Tower of Devil's Apostle",
+     "winRate": 0.1,
+     "awarded": 64
+    },
+    {
+     "name": "AJ - Tower of Existential Crisis",
+     "winRate": 0.1,
+     "awarded": 35
+    },
+    {
+     "name": "AJ - Citadel of Wicked Boogers",
+     "winRate": 0.1,
+     "awarded": 37
+    },
+    {
+     "name": "AJ - Citadel of Void",
+     "winRate": 0,
+     "awarded": 46
+    }
+   ]
+  },
+  {
+   "universeId": 10261324687,
+   "name": "We Drive [2-5 Player Obby]",
+   "charts": [
+    "top-trending#1"
+   ],
+   "genre": "Obby & Platformer",
+   "playing": 1416,
+   "visits": 4586544,
+   "favorites": 40212,
+   "likeRatio": 0.7518411783541467,
+   "maxPlayers": 20,
+   "ageDays": 192,
+   "updatedDaysAgo": 1,
+   "passes": [
+    {
+     "name": "VIP",
+     "price": 149
+    },
+    {
+     "name": "Forever Troll Shield",
+     "price": 449
+    },
+    {
+     "name": "2x Cash",
+     "price": 79
+    }
+   ],
+   "products": [
+    {
+     "name": "Skip Stage",
+     "price": 19
+    },
+    {
+     "name": "Tesla Roadster",
+     "price": 569
+    },
+    {
+     "name": "Formula",
+     "price": 149
+    },
+    {
+     "name": "Troll Shield (15 min)",
+     "price": 25
+    },
+    {
+     "name": "Obstacle Shield",
+     "price": 15
+    },
+    {
+     "name": "Obstacle Shield x5",
+     "price": 69
+    },
+    {
+     "name": "Troll Token",
+     "price": 5
+    },
+    {
+     "name": "2,000 Cash",
+     "price": 19
+    },
+    {
+     "name": "6,200 Cash",
+     "price": 49
+    },
+    {
+     "name": "14,000 Cash",
+     "price": 99
+    },
+    {
+     "name": "40,500 Cash",
+     "price": 249
+    },
+    {
+     "name": "Ink Splash (Target)",
+     "price": 10
+    },
+    {
+     "name": "Ink Splash (All)",
+     "price": 34
+    },
+    {
+     "name": "Fart Attack (Target)",
+     "price": 19
+    },
+    {
+     "name": "Fart Attack (All)",
+     "price": 50
+    },
+    {
+     "name": "Dizzy (Target)",
+     "price": 9
+    },
+    {
+     "name": "Dizzy (All)",
+     "price": 35
+    },
+    {
+     "name": "Jumpscare (Target)",
+     "price": 45
+    },
+    {
+     "name": "Jumpscare (All)",
+     "price": 89
+    },
+    {
+     "name": "Reverse Controls (Target)",
+     "price": 17
+    },
+    {
+     "name": "Reverse Controls (All)",
+     "price": 79
+    },
+    {
+     "name": "Engine Failure (Target)",
+     "price": 19
+    },
+    {
+     "name": "Engine Failure (All)",
+     "price": 75
+    },
+    {
+     "name": "Car Bomb (Target)",
+     "price": 14
+    },
+    {
+     "name": "Car Bomb (All)",
+     "price": 99
+    },
+    {
+     "name": "Nuke All",
+     "price": 99
+    },
+    {
+     "name": "Restore Daily Streak",
+     "price": 19
+    },
+    {
+     "name": "Hello Kitty",
+     "price": 30
+    },
+    {
+     "name": "Gift: VIP",
+     "price": 149
+    },
+    {
+     "name": "Gift: Forever Troll Shield",
+     "price": 449
+    },
+    {
+     "name": "Gift: 2x Cash",
+     "price": 79
+    },
+    {
+     "name": "Gift: Tesla Roadster",
+     "price": 569
+    },
+    {
+     "name": "Gift: Formula",
+     "price": 149
+    },
+    {
+     "name": "Gift: Troll Shield (15 min)",
+     "price": 25
+    },
+    {
+     "name": "Gift: Obstacle Shield",
+     "price": 15
+    },
+    {
+     "name": "Gift: Obstacle Shield x5",
+     "price": 69
+    },
+    {
+     "name": "Gift: Troll Token",
+     "price": 5
+    },
+    {
+     "name": "Gift: 2,000 Cash",
+     "price": 19
+    },
+    {
+     "name": "Gift: 6,200 Cash",
+     "price": 49
+    },
+    {
+     "name": "Gift: 14,000 Cash",
+     "price": 99
+    },
+    {
+     "name": "Gift: 40,500 Cash",
+     "price": 249
+    },
+    {
+     "name": "Gift: Hello Kitty",
+     "price": 30
+    },
+    {
+     "name": "Troll Right: Ink Splash",
+     "price": 9
+    },
+    {
+     "name": "Troll Right: Fart Attack",
+     "price": 9
+    },
+    {
+     "name": "Troll Right: Dizzy",
+     "price": 9
+    },
+    {
+     "name": "Snack Attack Pack (2 Cars)",
+     "price": 39
+    },
+    {
+     "name": "Tuk Tuk Taxi",
+     "price": 10
+    },
+    {
+     "name": "Rainbow Inferno Trail",
+     "price": 199
+    },
+    {
+     "name": "JingleCruiser",
+     "price": 99
+    },
+    {
+     "name": "Gift Jingle Cruiser",
+     "price": 99
+    },
+    {
+     "name": "Skip Stage",
+     "price": 19
+    },
+    {
+     "name": "Tesla Roadster",
+     "price": 569
+    },
+    {
+     "name": "Formula",
+     "price": 149
+    },
+    {
+     "name": "Troll Shield (15 min)",
+     "price": 25
+    },
+    {
+     "name": "Obstacle Shield",
+     "price": 15
+    },
+    {
+     "name": "Obstacle Shield x5",
+     "price": 69
+    },
+    {
+     "name": "Troll Token",
+     "price": 5
+    },
+    {
+     "name": "2,000 Cash",
+     "price": 19
+    },
+    {
+     "name": "6,200 Cash",
+     "price": 49
+    },
+    {
+     "name": "14,000 Cash",
+     "price": 99
+    },
+    {
+     "name": "40,500 Cash",
+     "price": 249
+    },
+    {
+     "name": "Ink Splash (Target)",
+     "price": 10
+    },
+    {
+     "name": "Ink Splash (All)",
+     "price": 34
+    },
+    {
+     "name": "Fart Attack (Target)",
+     "price": 19
+    },
+    {
+     "name": "Fart Attack (All)",
+     "price": 50
+    },
+    {
+     "name": "Dizzy (Target)",
+     "price": 9
+    },
+    {
+     "name": "Dizzy (All)",
+     "price": 35
+    },
+    {
+     "name": "Jumpscare (Target)",
+     "price": 45
+    },
+    {
+     "name": "Jumpscare (All)",
+     "price": 89
+    },
+    {
+     "name": "Reverse Controls (Target)",
+     "price": 17
+    },
+    {
+     "name": "Reverse Controls (All)",
+     "price": 79
+    },
+    {
+     "name": "Engine Failure (Target)",
+     "price": 19
+    },
+    {
+     "name": "Engine Failure (All)",
+     "price": 75
+    },
+    {
+     "name": "Car Bomb (Target)",
+     "price": 14
+    },
+    {
+     "name": "Car Bomb (All)",
+     "price": 99
+    },
+    {
+     "name": "Nuke All",
+     "price": 99
+    },
+    {
+     "name": "Restore Daily Streak",
+     "price": 19
+    },
+    {
+     "name": "Hello Kitty",
+     "price": 30
+    },
+    {
+     "name": "Gift: VIP",
+     "price": 149
+    },
+    {
+     "name": "Gift: Forever Troll Shield",
+     "price": 449
+    },
+    {
+     "name": "Gift: 2x Cash",
+     "price": 79
+    },
+    {
+     "name": "Gift: Tesla Roadster",
+     "price": 569
+    },
+    {
+     "name": "Gift: Formula",
+     "price": 149
+    },
+    {
+     "name": "Gift: Troll Shield (15 min)",
+     "price": 25
+    },
+    {
+     "name": "Gift: Obstacle Shield",
+     "price": 15
+    },
+    {
+     "name": "Gift: Obstacle Shield x5",
+     "price": 69
+    },
+    {
+     "name": "Gift: Troll Token",
+     "price": 5
+    },
+    {
+     "name": "Gift: 2,000 Cash",
+     "price": 19
+    },
+    {
+     "name": "Gift: 6,200 Cash",
+     "price": 49
+    },
+    {
+     "name": "Gift: 14,000 Cash",
+     "price": 99
+    },
+    {
+     "name": "Gift: 40,500 Cash",
+     "price": 249
+    },
+    {
+     "name": "Gift: Hello Kitty",
+     "price": 30
+    },
+    {
+     "name": "Troll Right: Ink Splash",
+     "price": 9
+    },
+    {
+     "name": "Troll Right: Fart Attack",
+     "price": 9
+    },
+    {
+     "name": "Troll Right: Dizzy",
+     "price": 9
+    },
+    {
+     "name": "Snack Attack Pack (2 Cars)",
+     "price": 39
+    },
+    {
+     "name": "Tuk Tuk Taxi",
+     "price": 10
+    },
+    {
+     "name": "Rainbow Inferno Trail",
+     "price": 199
+    },
+    {
+     "name": "JingleCruiser",
+     "price": 99
+    },
+    {
+     "name": "Gift Jingle Cruiser",
+     "price": 99
+    },
+    {
+     "name": "Skip Stage",
+     "price": 19
+    },
+    {
+     "name": "Tesla Roadster",
+     "price": 569
+    },
+    {
+     "name": "Formula",
+     "price": 149
+    },
+    {
+     "name": "Troll Shield (15 min)",
+     "price": 25
+    },
+    {
+     "name": "Obstacle Shield",
+     "price": 15
+    },
+    {
+     "name": "Obstacle Shield x5",
+     "price": 69
+    },
+    {
+     "name": "Troll Token",
+     "price": 5
+    },
+    {
+     "name": "2,000 Cash",
+     "price": 19
+    },
+    {
+     "name": "6,200 Cash",
+     "price": 49
+    },
+    {
+     "name": "14,000 Cash",
+     "price": 99
+    },
+    {
+     "name": "40,500 Cash",
+     "price": 249
+    },
+    {
+     "name": "Ink Splash (Target)",
+     "price": 10
+    },
+    {
+     "name": "Ink Splash (All)",
+     "price": 34
+    },
+    {
+     "name": "Fart Attack (Target)",
+     "price": 19
+    },
+    {
+     "name": "Fart Attack (All)",
+     "price": 50
+    },
+    {
+     "name": "Dizzy (Target)",
+     "price": 9
+    },
+    {
+     "name": "Dizzy (All)",
+     "price": 35
+    },
+    {
+     "name": "Jumpscare (Target)",
+     "price": 45
+    },
+    {
+     "name": "Jumpscare (All)",
+     "price": 89
+    },
+    {
+     "name": "Reverse Controls (Target)",
+     "price": 17
+    },
+    {
+     "name": "Reverse Controls (All)",
+     "price": 79
+    },
+    {
+     "name": "Engine Failure (Target)",
+     "price": 19
+    },
+    {
+     "name": "Engine Failure (All)",
+     "price": 75
+    },
+    {
+     "name": "Car Bomb (Target)",
+     "price": 14
+    },
+    {
+     "name": "Car Bomb (All)",
+     "price": 99
+    },
+    {
+     "name": "Nuke All",
+     "price": 99
+    },
+    {
+     "name": "Restore Daily Streak",
+     "price": 19
+    },
+    {
+     "name": "Hello Kitty",
+     "price": 30
+    },
+    {
+     "name": "Gift: VIP",
+     "price": 149
+    },
+    {
+     "name": "Gift: Forever Troll Shield",
+     "price": 449
+    },
+    {
+     "name": "Gift: 2x Cash",
+     "price": 79
+    },
+    {
+     "name": "Gift: Tesla Roadster",
+     "price": 569
+    },
+    {
+     "name": "Gift: Formula",
+     "price": 149
+    },
+    {
+     "name": "Gift: Troll Shield (15 min)",
+     "price": 25
+    },
+    {
+     "name": "Gift: Obstacle Shield",
+     "price": 15
+    },
+    {
+     "name": "Gift: Obstacle Shield x5",
+     "price": 69
+    },
+    {
+     "name": "Gift: Troll Token",
+     "price": 5
+    },
+    {
+     "name": "Gift: 2,000 Cash",
+     "price": 19
+    },
+    {
+     "name": "Gift: 6,200 Cash",
+     "price": 49
+    },
+    {
+     "name": "Gift: 14,000 Cash",
+     "price": 99
+    },
+    {
+     "name": "Gift: 40,500 Cash",
+     "price": 249
+    },
+    {
+     "name": "Gift: Hello Kitty",
+     "price": 30
+    },
+    {
+     "name": "Troll Right: Ink Splash",
+     "price": 9
+    },
+    {
+     "name": "Troll Right: Fart Attack",
+     "price": 9
+    },
+    {
+     "name": "Troll Right: Dizzy",
+     "price": 9
+    },
+    {
+     "name": "Snack Attack Pack (2 Cars)",
+     "price": 39
+    },
+    {
+     "name": "Tuk Tuk Taxi",
+     "price": 10
+    },
+    {
+     "name": "Rainbow Inferno Trail",
+     "price": 199
+    },
+    {
+     "name": "JingleCruiser",
+     "price": 99
+    },
+    {
+     "name": "Gift Jingle Cruiser",
+     "price": 99
+    },
+    {
+     "name": "Skip Stage",
+     "price": 19
+    },
+    {
+     "name": "Tesla Roadster",
+     "price": 569
+    },
+    {
+     "name": "Formula",
+     "price": 149
+    },
+    {
+     "name": "Troll Shield (15 min)",
+     "price": 25
+    },
+    {
+     "name": "Obstacle Shield",
+     "price": 15
+    },
+    {
+     "name": "Obstacle Shield x5",
+     "price": 69
+    },
+    {
+     "name": "Troll Token",
+     "price": 5
+    },
+    {
+     "name": "2,000 Cash",
+     "price": 19
+    },
+    {
+     "name": "6,200 Cash",
+     "price": 49
+    },
+    {
+     "name": "14,000 Cash",
+     "price": 99
+    },
+    {
+     "name": "40,500 Cash",
+     "price": 249
+    },
+    {
+     "name": "Ink Splash (Target)",
+     "price": 10
+    },
+    {
+     "name": "Ink Splash (All)",
+     "price": 34
+    },
+    {
+     "name": "Fart Attack (Target)",
+     "price": 19
+    },
+    {
+     "name": "Fart Attack (All)",
+     "price": 50
+    },
+    {
+     "name": "Dizzy (Target)",
+     "price": 9
+    },
+    {
+     "name": "Dizzy (All)",
+     "price": 35
+    },
+    {
+     "name": "Jumpscare (Target)",
+     "price": 45
+    },
+    {
+     "name": "Jumpscare (All)",
+     "price": 89
+    },
+    {
+     "name": "Reverse Controls (Target)",
+     "price": 17
+    },
+    {
+     "name": "Reverse Controls (All)",
+     "price": 79
+    },
+    {
+     "name": "Engine Failure (Target)",
+     "price": 19
+    },
+    {
+     "name": "Engine Failure (All)",
+     "price": 75
+    },
+    {
+     "name": "Car Bomb (Target)",
+     "price": 14
+    },
+    {
+     "name": "Car Bomb (All)",
+     "price": 99
+    },
+    {
+     "name": "Nuke All",
+     "price": 99
+    },
+    {
+     "name": "Restore Daily Streak",
+     "price": 19
+    },
+    {
+     "name": "Hello Kitty",
+     "price": 30
+    },
+    {
+     "name": "Gift: VIP",
+     "price": 149
+    },
+    {
+     "name": "Gift: Forever Troll Shield",
+     "price": 449
+    },
+    {
+     "name": "Gift: 2x Cash",
+     "price": 79
+    },
+    {
+     "name": "Gift: Tesla Roadster",
+     "price": 569
+    },
+    {
+     "name": "Gift: Formula",
+     "price": 149
+    },
+    {
+     "name": "Gift: Troll Shield (15 min)",
+     "price": 25
+    },
+    {
+     "name": "Gift: Obstacle Shield",
+     "price": 15
+    },
+    {
+     "name": "Gift: Obstacle Shield x5",
+     "price": 69
+    },
+    {
+     "name": "Gift: Troll Token",
+     "price": 5
+    },
+    {
+     "name": "Gift: 2,000 Cash",
+     "price": 19
+    },
+    {
+     "name": "Gift: 6,200 Cash",
+     "price": 49
+    },
+    {
+     "name": "Gift: 14,000 Cash",
+     "price": 99
+    },
+    {
+     "name": "Gift: 40,500 Cash",
+     "price": 249
+    },
+    {
+     "name": "Gift: Hello Kitty",
+     "price": 30
+    },
+    {
+     "name": "Troll Right: Ink Splash",
+     "price": 9
+    },
+    {
+     "name": "Troll Right: Fart Attack",
+     "price": 9
+    },
+    {
+     "name": "Troll Right: Dizzy",
+     "price": 9
+    },
+    {
+     "name": "Snack Attack Pack (2 Cars)",
+     "price": 39
+    },
+    {
+     "name": "Tuk Tuk Taxi",
+     "price": 10
+    },
+    {
+     "name": "Rainbow Inferno Trail",
+     "price": 199
+    },
+    {
+     "name": "JingleCruiser",
+     "price": 99
+    },
+    {
+     "name": "Gift Jingle Cruiser",
+     "price": 99
+    },
+    {
+     "name": "Skip Stage",
+     "price": 19
+    },
+    {
+     "name": "Tesla Roadster",
+     "price": 569
+    },
+    {
+     "name": "Formula",
+     "price": 149
+    },
+    {
+     "name": "Troll Shield (15 min)",
+     "price": 25
+    },
+    {
+     "name": "Obstacle Shield",
+     "price": 15
+    },
+    {
+     "name": "Obstacle Shield x5",
+     "price": 69
+    },
+    {
+     "name": "Troll Token",
+     "price": 5
+    },
+    {
+     "name": "2,000 Cash",
+     "price": 19
+    },
+    {
+     "name": "6,200 Cash",
+     "price": 49
+    },
+    {
+     "name": "14,000 Cash",
+     "price": 99
+    },
+    {
+     "name": "40,500 Cash",
+     "price": 249
+    },
+    {
+     "name": "Ink Splash (Target)",
+     "price": 10
+    },
+    {
+     "name": "Ink Splash (All)",
+     "price": 34
+    },
+    {
+     "name": "Fart Attack (Target)",
+     "price": 19
+    },
+    {
+     "name": "Fart Attack (All)",
+     "price": 50
+    },
+    {
+     "name": "Dizzy (Target)",
+     "price": 9
+    },
+    {
+     "name": "Dizzy (All)",
+     "price": 35
+    },
+    {
+     "name": "Jumpscare (Target)",
+     "price": 45
+    },
+    {
+     "name": "Jumpscare (All)",
+     "price": 89
+    },
+    {
+     "name": "Reverse Controls (Target)",
+     "price": 17
+    },
+    {
+     "name": "Reverse Controls (All)",
+     "price": 79
+    },
+    {
+     "name": "Engine Failure (Target)",
+     "price": 19
+    },
+    {
+     "name": "Engine Failure (All)",
+     "price": 75
+    },
+    {
+     "name": "Car Bomb (Target)",
+     "price": 14
+    },
+    {
+     "name": "Car Bomb (All)",
+     "price": 99
+    },
+    {
+     "name": "Nuke All",
+     "price": 99
+    },
+    {
+     "name": "Restore Daily Streak",
+     "price": 19
+    },
+    {
+     "name": "Hello Kitty",
+     "price": 30
+    },
+    {
+     "name": "Gift: VIP",
+     "price": 149
+    },
+    {
+     "name": "Gift: Forever Troll Shield",
+     "price": 449
+    },
+    {
+     "name": "Gift: 2x Cash",
+     "price": 79
+    },
+    {
+     "name": "Gift: Tesla Roadster",
+     "price": 569
+    },
+    {
+     "name": "Gift: Formula",
+     "price": 149
+    },
+    {
+     "name": "Gift: Troll Shield (15 min)",
+     "price": 25
+    },
+    {
+     "name": "Gift: Obstacle Shield",
+     "price": 15
+    },
+    {
+     "name": "Gift: Obstacle Shield x5",
+     "price": 69
+    },
+    {
+     "name": "Gift: Troll Token",
+     "price": 5
+    },
+    {
+     "name": "Gift: 2,000 Cash",
+     "price": 19
+    },
+    {
+     "name": "Gift: 6,200 Cash",
+     "price": 49
+    },
+    {
+     "name": "Gift: 14,000 Cash",
+     "price": 99
+    },
+    {
+     "name": "Gift: 40,500 Cash",
+     "price": 249
+    },
+    {
+     "name": "Gift: Hello Kitty",
+     "price": 30
+    },
+    {
+     "name": "Troll Right: Ink Splash",
+     "price": 9
+    },
+    {
+     "name": "Troll Right: Fart Attack",
+     "price": 9
+    },
+    {
+     "name": "Troll Right: Dizzy",
+     "price": 9
+    },
+    {
+     "name": "Snack Attack Pack (2 Cars)",
+     "price": 39
+    },
+    {
+     "name": "Tuk Tuk Taxi",
+     "price": 10
+    },
+    {
+     "name": "Rainbow Inferno Trail",
+     "price": 199
+    },
+    {
+     "name": "JingleCruiser",
+     "price": 99
+    },
+    {
+     "name": "Gift Jingle Cruiser",
+     "price": 99
+    },
+    {
+     "name": "Skip Stage",
+     "price": 19
+    },
+    {
+     "name": "Tesla Roadster",
+     "price": 569
+    },
+    {
+     "name": "Formula",
+     "price": 149
+    },
+    {
+     "name": "Troll Shield (15 min)",
+     "price": 25
+    },
+    {
+     "name": "Obstacle Shield",
+     "price": 15
+    },
+    {
+     "name": "Obstacle Shield x5",
+     "price": 69
+    },
+    {
+     "name": "Troll Token",
+     "price": 5
+    },
+    {
+     "name": "2,000 Cash",
+     "price": 19
+    },
+    {
+     "name": "6,200 Cash",
+     "price": 49
+    },
+    {
+     "name": "14,000 Cash",
+     "price": 99
+    },
+    {
+     "name": "40,500 Cash",
+     "price": 249
+    },
+    {
+     "name": "Ink Splash (Target)",
+     "price": 10
+    },
+    {
+     "name": "Ink Splash (All)",
+     "price": 34
+    },
+    {
+     "name": "Fart Attack (Target)",
+     "price": 19
+    },
+    {
+     "name": "Fart Attack (All)",
+     "price": 50
+    },
+    {
+     "name": "Dizzy (Target)",
+     "price": 9
+    },
+    {
+     "name": "Dizzy (All)",
+     "price": 35
+    },
+    {
+     "name": "Jumpscare (Target)",
+     "price": 45
+    },
+    {
+     "name": "Jumpscare (All)",
+     "price": 89
+    },
+    {
+     "name": "Reverse Controls (Target)",
+     "price": 17
+    },
+    {
+     "name": "Reverse Controls (All)",
+     "price": 79
+    },
+    {
+     "name": "Engine Failure (Target)",
+     "price": 19
+    },
+    {
+     "name": "Engine Failure (All)",
+     "price": 75
+    },
+    {
+     "name": "Car Bomb (Target)",
+     "price": 14
+    },
+    {
+     "name": "Car Bomb (All)",
+     "price": 99
+    },
+    {
+     "name": "Nuke All",
+     "price": 99
+    },
+    {
+     "name": "Restore Daily Streak",
+     "price": 19
+    },
+    {
+     "name": "Hello Kitty",
+     "price": 30
+    },
+    {
+     "name": "Gift: VIP",
+     "price": 149
+    },
+    {
+     "name": "Gift: Forever Troll Shield",
+     "price": 449
+    },
+    {
+     "name": "Gift: 2x Cash",
+     "price": 79
+    },
+    {
+     "name": "Gift: Tesla Roadster",
+     "price": 569
+    },
+    {
+     "name": "Gift: Formula",
+     "price": 149
+    },
+    {
+     "name": "Gift: Troll Shield (15 min)",
+     "price": 25
+    },
+    {
+     "name": "Gift: Obstacle Shield",
+     "price": 15
+    },
+    {
+     "name": "Gift: Obstacle Shield x5",
+     "price": 69
+    },
+    {
+     "name": "Gift: Troll Token",
+     "price": 5
+    },
+    {
+     "name": "Gift: 2,000 Cash",
+     "price": 19
+    },
+    {
+     "name": "Gift: 6,200 Cash",
+     "price": 49
+    },
+    {
+     "name": "Gift: 14,000 Cash",
+     "price": 99
+    },
+    {
+     "name": "Gift: 40,500 Cash",
+     "price": 249
+    },
+    {
+     "name": "Gift: Hello Kitty",
+     "price": 30
+    },
+    {
+     "name": "Troll Right: Ink Splash",
+     "price": 9
+    },
+    {
+     "name": "Troll Right: Fart Attack",
+     "price": 9
+    },
+    {
+     "name": "Troll Right: Dizzy",
+     "price": 9
+    },
+    {
+     "name": "Snack Attack Pack (2 Cars)",
+     "price": 39
+    },
+    {
+     "name": "Tuk Tuk Taxi",
+     "price": 10
+    },
+    {
+     "name": "Rainbow Inferno Trail",
+     "price": 199
+    },
+    {
+     "name": "JingleCruiser",
+     "price": 99
+    },
+    {
+     "name": "Gift Jingle Cruiser",
+     "price": 99
+    },
+    {
+     "name": "Skip Stage",
+     "price": 19
+    },
+    {
+     "name": "Tesla Roadster",
+     "price": 569
+    },
+    {
+     "name": "Formula",
+     "price": 149
+    },
+    {
+     "name": "Troll Shield (15 min)",
+     "price": 25
+    },
+    {
+     "name": "Obstacle Shield",
+     "price": 15
+    },
+    {
+     "name": "Obstacle Shield x5",
+     "price": 69
+    },
+    {
+     "name": "Troll Token",
+     "price": 5
+    },
+    {
+     "name": "2,000 Cash",
+     "price": 19
+    },
+    {
+     "name": "6,200 Cash",
+     "price": 49
+    },
+    {
+     "name": "14,000 Cash",
+     "price": 99
+    },
+    {
+     "name": "40,500 Cash",
+     "price": 249
+    },
+    {
+     "name": "Ink Splash (Target)",
+     "price": 10
+    },
+    {
+     "name": "Ink Splash (All)",
+     "price": 34
+    },
+    {
+     "name": "Fart Attack (Target)",
+     "price": 19
+    },
+    {
+     "name": "Fart Attack (All)",
+     "price": 50
+    },
+    {
+     "name": "Dizzy (Target)",
+     "price": 9
+    },
+    {
+     "name": "Dizzy (All)",
+     "price": 35
+    },
+    {
+     "name": "Jumpscare (Target)",
+     "price": 45
+    },
+    {
+     "name": "Jumpscare (All)",
+     "price": 89
+    },
+    {
+     "name": "Reverse Controls (Target)",
+     "price": 17
+    },
+    {
+     "name": "Reverse Controls (All)",
+     "price": 79
+    },
+    {
+     "name": "Engine Failure (Target)",
+     "price": 19
+    },
+    {
+     "name": "Engine Failure (All)",
+     "price": 75
+    },
+    {
+     "name": "Car Bomb (Target)",
+     "price": 14
+    },
+    {
+     "name": "Car Bomb (All)",
+     "price": 99
+    },
+    {
+     "name": "Nuke All",
+     "price": 99
+    },
+    {
+     "name": "Restore Daily Streak",
+     "price": 19
+    },
+    {
+     "name": "Hello Kitty",
+     "price": 30
+    },
+    {
+     "name": "Gift: VIP",
+     "price": 149
+    },
+    {
+     "name": "Gift: Forever Troll Shield",
+     "price": 449
+    },
+    {
+     "name": "Gift: 2x Cash",
+     "price": 79
+    },
+    {
+     "name": "Gift: Tesla Roadster",
+     "price": 569
+    },
+    {
+     "name": "Gift: Formula",
+     "price": 149
+    },
+    {
+     "name": "Gift: Troll Shield (15 min)",
+     "price": 25
+    },
+    {
+     "name": "Gift: Obstacle Shield",
+     "price": 15
+    },
+    {
+     "name": "Gift: Obstacle Shield x5",
+     "price": 69
+    },
+    {
+     "name": "Gift: Troll Token",
+     "price": 5
+    },
+    {
+     "name": "Gift: 2,000 Cash",
+     "price": 19
+    },
+    {
+     "name": "Gift: 6,200 Cash",
+     "price": 49
+    },
+    {
+     "name": "Gift: 14,000 Cash",
+     "price": 99
+    },
+    {
+     "name": "Gift: 40,500 Cash",
+     "price": 249
+    },
+    {
+     "name": "Gift: Hello Kitty",
+     "price": 30
+    },
+    {
+     "name": "Troll Right: Ink Splash",
+     "price": 9
+    },
+    {
+     "name": "Troll Right: Fart Attack",
+     "price": 9
+    },
+    {
+     "name": "Troll Right: Dizzy",
+     "price": 9
+    },
+    {
+     "name": "Snack Attack Pack (2 Cars)",
+     "price": 39
+    },
+    {
+     "name": "Tuk Tuk Taxi",
+     "price": 10
+    },
+    {
+     "name": "Rainbow Inferno Trail",
+     "price": 199
+    },
+    {
+     "name": "JingleCruiser",
+     "price": 99
+    },
+    {
+     "name": "Gift Jingle Cruiser",
+     "price": 99
+    },
+    {
+     "name": "Skip Stage",
+     "price": 19
+    },
+    {
+     "name": "Tesla Roadster",
+     "price": 569
+    },
+    {
+     "name": "Formula",
+     "price": 149
+    },
+    {
+     "name": "Troll Shield (15 min)",
+     "price": 25
+    },
+    {
+     "name": "Obstacle Shield",
+     "price": 15
+    },
+    {
+     "name": "Obstacle Shield x5",
+     "price": 69
+    },
+    {
+     "name": "Troll Token",
+     "price": 5
+    },
+    {
+     "name": "2,000 Cash",
+     "price": 19
+    },
+    {
+     "name": "6,200 Cash",
+     "price": 49
+    },
+    {
+     "name": "14,000 Cash",
+     "price": 99
+    },
+    {
+     "name": "40,500 Cash",
+     "price": 249
+    },
+    {
+     "name": "Ink Splash (Target)",
+     "price": 10
+    },
+    {
+     "name": "Ink Splash (All)",
+     "price": 34
+    },
+    {
+     "name": "Fart Attack (Target)",
+     "price": 19
+    },
+    {
+     "name": "Fart Attack (All)",
+     "price": 50
+    },
+    {
+     "name": "Dizzy (Target)",
+     "price": 9
+    },
+    {
+     "name": "Dizzy (All)",
+     "price": 35
+    },
+    {
+     "name": "Jumpscare (Target)",
+     "price": 45
+    },
+    {
+     "name": "Jumpscare (All)",
+     "price": 89
+    },
+    {
+     "name": "Reverse Controls (Target)",
+     "price": 17
+    },
+    {
+     "name": "Reverse Controls (All)",
+     "price": 79
+    },
+    {
+     "name": "Engine Failure (Target)",
+     "price": 19
+    },
+    {
+     "name": "Engine Failure (All)",
+     "price": 75
+    },
+    {
+     "name": "Car Bomb (Target)",
+     "price": 14
+    },
+    {
+     "name": "Car Bomb (All)",
+     "price": 99
+    },
+    {
+     "name": "Nuke All",
+     "price": 99
+    },
+    {
+     "name": "Restore Daily Streak",
+     "price": 19
+    },
+    {
+     "name": "Hello Kitty",
+     "price": 30
+    },
+    {
+     "name": "Gift: VIP",
+     "price": 149
+    },
+    {
+     "name": "Gift: Forever Troll Shield",
+     "price": 449
+    },
+    {
+     "name": "Gift: 2x Cash",
+     "price": 79
+    },
+    {
+     "name": "Gift: Tesla Roadster",
+     "price": 569
+    },
+    {
+     "name": "Gift: Formula",
+     "price": 149
+    },
+    {
+     "name": "Gift: Troll Shield (15 min)",
+     "price": 25
+    },
+    {
+     "name": "Gift: Obstacle Shield",
+     "price": 15
+    },
+    {
+     "name": "Gift: Obstacle Shield x5",
+     "price": 69
+    },
+    {
+     "name": "Gift: Troll Token",
+     "price": 5
+    },
+    {
+     "name": "Gift: 2,000 Cash",
+     "price": 19
+    },
+    {
+     "name": "Gift: 6,200 Cash",
+     "price": 49
+    },
+    {
+     "name": "Gift: 14,000 Cash",
+     "price": 99
+    },
+    {
+     "name": "Gift: 40,500 Cash",
+     "price": 249
+    },
+    {
+     "name": "Gift: Hello Kitty",
+     "price": 30
+    },
+    {
+     "name": "Troll Right: Ink Splash",
+     "price": 9
+    },
+    {
+     "name": "Troll Right: Fart Attack",
+     "price": 9
+    },
+    {
+     "name": "Troll Right: Dizzy",
+     "price": 9
+    },
+    {
+     "name": "Snack Attack Pack (2 Cars)",
+     "price": 39
+    },
+    {
+     "name": "Tuk Tuk Taxi",
+     "price": 10
+    },
+    {
+     "name": "Rainbow Inferno Trail",
+     "price": 199
+    },
+    {
+     "name": "JingleCruiser",
+     "price": 99
+    },
+    {
+     "name": "Gift Jingle Cruiser",
+     "price": 99
+    },
+    {
+     "name": "Skip Stage",
+     "price": 19
+    },
+    {
+     "name": "Tesla Roadster",
+     "price": 569
+    },
+    {
+     "name": "Formula",
+     "price": 149
+    },
+    {
+     "name": "Troll Shield (15 min)",
+     "price": 25
+    },
+    {
+     "name": "Obstacle Shield",
+     "price": 15
+    },
+    {
+     "name": "Obstacle Shield x5",
+     "price": 69
+    },
+    {
+     "name": "Troll Token",
+     "price": 5
+    },
+    {
+     "name": "2,000 Cash",
+     "price": 19
+    },
+    {
+     "name": "6,200 Cash",
+     "price": 49
+    },
+    {
+     "name": "14,000 Cash",
+     "price": 99
+    },
+    {
+     "name": "40,500 Cash",
+     "price": 249
+    },
+    {
+     "name": "Ink Splash (Target)",
+     "price": 10
+    },
+    {
+     "name": "Ink Splash (All)",
+     "price": 34
+    },
+    {
+     "name": "Fart Attack (Target)",
+     "price": 19
+    },
+    {
+     "name": "Fart Attack (All)",
+     "price": 50
+    },
+    {
+     "name": "Dizzy (Target)",
+     "price": 9
+    },
+    {
+     "name": "Dizzy (All)",
+     "price": 35
+    },
+    {
+     "name": "Jumpscare (Target)",
+     "price": 45
+    },
+    {
+     "name": "Jumpscare (All)",
+     "price": 89
+    },
+    {
+     "name": "Reverse Controls (Target)",
+     "price": 17
+    },
+    {
+     "name": "Reverse Controls (All)",
+     "price": 79
+    },
+    {
+     "name": "Engine Failure (Target)",
+     "price": 19
+    },
+    {
+     "name": "Engine Failure (All)",
+     "price": 75
+    },
+    {
+     "name": "Car Bomb (Target)",
+     "price": 14
+    },
+    {
+     "name": "Car Bomb (All)",
+     "price": 99
+    },
+    {
+     "name": "Nuke All",
+     "price": 99
+    },
+    {
+     "name": "Restore Daily Streak",
+     "price": 19
+    },
+    {
+     "name": "Hello Kitty",
+     "price": 30
+    },
+    {
+     "name": "Gift: VIP",
+     "price": 149
+    },
+    {
+     "name": "Gift: Forever Troll Shield",
+     "price": 449
+    },
+    {
+     "name": "Gift: 2x Cash",
+     "price": 79
+    },
+    {
+     "name": "Gift: Tesla Roadster",
+     "price": 569
+    },
+    {
+     "name": "Gift: Formula",
+     "price": 149
+    },
+    {
+     "name": "Gift: Troll Shield (15 min)",
+     "price": 25
+    },
+    {
+     "name": "Gift: Obstacle Shield",
+     "price": 15
+    },
+    {
+     "name": "Gift: Obstacle Shield x5",
+     "price": 69
+    },
+    {
+     "name": "Gift: Troll Token",
+     "price": 5
+    },
+    {
+     "name": "Gift: 2,000 Cash",
+     "price": 19
+    },
+    {
+     "name": "Gift: 6,200 Cash",
+     "price": 49
+    },
+    {
+     "name": "Gift: 14,000 Cash",
+     "price": 99
+    },
+    {
+     "name": "Gift: 40,500 Cash",
+     "price": 249
+    },
+    {
+     "name": "Gift: Hello Kitty",
+     "price": 30
+    },
+    {
+     "name": "Troll Right: Ink Splash",
+     "price": 9
+    },
+    {
+     "name": "Troll Right: Fart Attack",
+     "price": 9
+    },
+    {
+     "name": "Troll Right: Dizzy",
+     "price": 9
+    },
+    {
+     "name": "Snack Attack Pack (2 Cars)",
+     "price": 39
+    },
+    {
+     "name": "Tuk Tuk Taxi",
+     "price": 10
+    },
+    {
+     "name": "Rainbow Inferno Trail",
+     "price": 199
+    },
+    {
+     "name": "JingleCruiser",
+     "price": 99
+    },
+    {
+     "name": "Gift Jingle Cruiser",
+     "price": 99
+    },
+    {
+     "name": "Skip Stage",
+     "price": 19
+    },
+    {
+     "name": "Tesla Roadster",
+     "price": 569
+    },
+    {
+     "name": "Formula",
+     "price": 149
+    },
+    {
+     "name": "Troll Shield (15 min)",
+     "price": 25
+    },
+    {
+     "name": "Obstacle Shield",
+     "price": 15
+    },
+    {
+     "name": "Obstacle Shield x5",
+     "price": 69
+    },
+    {
+     "name": "Troll Token",
+     "price": 5
+    },
+    {
+     "name": "2,000 Cash",
+     "price": 19
+    },
+    {
+     "name": "6,200 Cash",
+     "price": 49
+    },
+    {
+     "name": "14,000 Cash",
+     "price": 99
+    },
+    {
+     "name": "40,500 Cash",
+     "price": 249
+    },
+    {
+     "name": "Ink Splash (Target)",
+     "price": 10
+    },
+    {
+     "name": "Ink Splash (All)",
+     "price": 34
+    },
+    {
+     "name": "Fart Attack (Target)",
+     "price": 19
+    },
+    {
+     "name": "Fart Attack (All)",
+     "price": 50
+    },
+    {
+     "name": "Dizzy (Target)",
+     "price": 9
+    },
+    {
+     "name": "Dizzy (All)",
+     "price": 35
+    },
+    {
+     "name": "Jumpscare (Target)",
+     "price": 45
+    },
+    {
+     "name": "Jumpscare (All)",
+     "price": 89
+    },
+    {
+     "name": "Reverse Controls (Target)",
+     "price": 17
+    },
+    {
+     "name": "Reverse Controls (All)",
+     "price": 79
+    },
+    {
+     "name": "Engine Failure (Target)",
+     "price": 19
+    },
+    {
+     "name": "Engine Failure (All)",
+     "price": 75
+    },
+    {
+     "name": "Car Bomb (Target)",
+     "price": 14
+    },
+    {
+     "name": "Car Bomb (All)",
+     "price": 99
+    },
+    {
+     "name": "Nuke All",
+     "price": 99
+    },
+    {
+     "name": "Restore Daily Streak",
+     "price": 19
+    },
+    {
+     "name": "Hello Kitty",
+     "price": 30
+    },
+    {
+     "name": "Gift: VIP",
+     "price": 149
+    },
+    {
+     "name": "Gift: Forever Troll Shield",
+     "price": 449
+    },
+    {
+     "name": "Gift: 2x Cash",
+     "price": 79
+    },
+    {
+     "name": "Gift: Tesla Roadster",
+     "price": 569
+    },
+    {
+     "name": "Gift: Formula",
+     "price": 149
+    },
+    {
+     "name": "Gift: Troll Shield (15 min)",
+     "price": 25
+    },
+    {
+     "name": "Gift: Obstacle Shield",
+     "price": 15
+    },
+    {
+     "name": "Gift: Obstacle Shield x5",
+     "price": 69
+    },
+    {
+     "name": "Gift: Troll Token",
+     "price": 5
+    },
+    {
+     "name": "Gift: 2,000 Cash",
+     "price": 19
+    },
+    {
+     "name": "Gift: 6,200 Cash",
+     "price": 49
+    },
+    {
+     "name": "Gift: 14,000 Cash",
+     "price": 99
+    },
+    {
+     "name": "Gift: 40,500 Cash",
+     "price": 249
+    },
+    {
+     "name": "Gift: Hello Kitty",
+     "price": 30
+    },
+    {
+     "name": "Troll Right: Ink Splash",
+     "price": 9
+    },
+    {
+     "name": "Troll Right: Fart Attack",
+     "price": 9
+    },
+    {
+     "name": "Troll Right: Dizzy",
+     "price": 9
+    },
+    {
+     "name": "Snack Attack Pack (2 Cars)",
+     "price": 39
+    },
+    {
+     "name": "Tuk Tuk Taxi",
+     "price": 10
+    },
+    {
+     "name": "Rainbow Inferno Trail",
+     "price": 199
+    },
+    {
+     "name": "JingleCruiser",
+     "price": 99
+    },
+    {
+     "name": "Gift Jingle Cruiser",
+     "price": 99
+    }
+   ],
+   "badges": [
+    {
+     "name": "Welcome",
+     "winRate": 100,
+     "awarded": 3329588
+    }
+   ]
+  },
+  {
+   "universeId": 10774795801,
+   "name": "obby but you get tinier every stage",
+   "charts": [
+    "top-trending#2"
+   ],
+   "genre": "Obby & Platformer",
+   "playing": 3411,
+   "visits": 8423746,
+   "favorites": 450844,
+   "likeRatio": 0.6240987654320987,
+   "maxPlayers": 12,
+   "ageDays": 36,
+   "updatedDaysAgo": 1,
+   "passes": [
+    {
+     "name": "Admin",
+     "price": 159
+    },
+    {
+     "name": "Height Control",
+     "price": 159
+    },
+    {
+     "name": "Gravity Coil",
+     "price": 79
+    },
+    {
+     "name": "Flying Carpet",
+     "price": 99
+    },
+    {
+     "name": "Double Stages",
+     "price": 119
+    },
+    {
+     "name": "Control Others",
+     "price": 259
+    },
+    {
+     "name": "Galaxy Trail",
+     "price": 99
+    },
+    {
+     "name": "Cloud Trail",
+     "price": 39
+    },
+    {
+     "name": "Rainbow Trail",
+     "price": 79
+    },
+    {
+     "name": "VIP",
+     "price": 149
+    },
+    {
+     "name": "Ember Trail",
+     "price": 59
+    }
+   ],
+   "products": [
+    {
+     "name": "25 Coins",
+     "price": 9
+    },
+    {
+     "name": "100 Coins",
+     "price": 29
+    },
+    {
+     "name": "350 Coins",
+     "price": 79
+    },
+    {
+     "name": "Donation 10",
+     "price": 10
+    },
+    {
+     "name": "Donation 25",
+     "price": 25
+    },
+    {
+     "name": "Donation 50",
+     "price": 50
+    },
+    {
+     "name": "Donation 100",
+     "price": 100
+    },
+    {
+     "name": "Donation 250",
+     "price": 250
+    },
+    {
+     "name": "Donation 500",
+     "price": 500
+    },
+    {
+     "name": "Donation 1000",
+     "price": 1000
+    },
+    {
+     "name": "Donation 2500",
+     "price": 2500
+    },
+    {
+     "name": "Donation 5000",
+     "price": 5000
+    },
+    {
+     "name": "Donation 10000",
+     "price": 10000
+    },
+    {
+     "name": "Donation 25000",
+     "price": 25000
+    },
+    {
+     "name": "Donation 50000",
+     "price": 50000
+    },
+    {
+     "name": "Donation 100000",
+     "price": 100000
+    },
+    {
+     "name": "99 Coins",
+     "price": 9
+    },
+    {
+     "name": "499 Coins",
+     "price": 39
+    },
+    {
+     "name": "1999 Coins",
+     "price": 119
+    },
+    {
+     "name": "5 Rebirths",
+     "price": 9
+    },
+    {
+     "name": "25 Rebirths",
+     "price": 29
+    },
+    {
+     "name": "99 Rebirths",
+     "price": 99
+    },
+    {
+     "name": "Donation 5",
+     "price": 5
+    },
+    {
+     "name": "Fling",
+     "price": 19
+    },
+    {
+     "name": "Freeze",
+     "price": 39
+    },
+    {
+     "name": "Explode",
+     "price": 29
+    },
+    {
+     "name": "Chickenify",
+     "price": 29
+    },
+    {
+     "name": "Freeze Tag - 60 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Bigger - 10 seconds",
+     "price": 19
+    },
+    {
+     "name": "Everyone Bigger - 30 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Bigger - 90 seconds",
+     "price": 79
+    },
+    {
+     "name": "Everyone Smaller - 10 seconds",
+     "price": 19
+    },
+    {
+     "name": "Everyone Smaller - 30 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Smaller - 90 seconds",
+     "price": 79
+    },
+    {
+     "name": "Chaos Pack",
+     "price": 139
+    },
+    {
+     "name": "Gift Admin - Friend",
+     "price": 254
+    },
+    {
+     "name": "Gift Admin - 1 Player",
+     "price": 209
+    },
+    {
+     "name": "Gift Admin - 2 Players",
+     "price": 418
+    },
+    {
+     "name": "Gift Admin - 3 Players",
+     "price": 627
+    },
+    {
+     "name": "Gift Admin - 4 Players",
+     "price": 836
+    },
+    {
+     "name": "Gift Admin - 5 Players",
+     "price": 1045
+    },
+    {
+     "name": "Gift Admin - 6 Players",
+     "price": 1254
+    },
+    {
+     "name": "Gift Admin - 7 Players",
+     "price": 1463
+    },
+    {
+     "name": "Gift Admin - 8 Players",
+     "price": 1672
+    },
+    {
+     "name": "Gift Admin - 9 Players",
+     "price": 1881
+    },
+    {
+     "name": "Gift Admin - 10 Players",
+     "price": 2090
+    },
+    {
+     "name": "Gift Admin - 11 Players",
+     "price": 2299
+    },
+    {
+     "name": "Gift Cloud Trail - 1 Player",
+     "price": 13
+    },
+    {
+     "name": "Gift Cloud Trail - 10 Players",
+     "price": 130
+    },
+    {
+     "name": "25 Coins",
+     "price": 9
+    },
+    {
+     "name": "100 Coins",
+     "price": 29
+    },
+    {
+     "name": "350 Coins",
+     "price": 79
+    },
+    {
+     "name": "Donation 10",
+     "price": 10
+    },
+    {
+     "name": "Donation 25",
+     "price": 25
+    },
+    {
+     "name": "Donation 50",
+     "price": 50
+    },
+    {
+     "name": "Donation 100",
+     "price": 100
+    },
+    {
+     "name": "Donation 250",
+     "price": 250
+    },
+    {
+     "name": "Donation 500",
+     "price": 500
+    },
+    {
+     "name": "Donation 1000",
+     "price": 1000
+    },
+    {
+     "name": "Donation 2500",
+     "price": 2500
+    },
+    {
+     "name": "Donation 5000",
+     "price": 5000
+    },
+    {
+     "name": "Donation 10000",
+     "price": 10000
+    },
+    {
+     "name": "Donation 25000",
+     "price": 25000
+    },
+    {
+     "name": "Donation 50000",
+     "price": 50000
+    },
+    {
+     "name": "Donation 100000",
+     "price": 100000
+    },
+    {
+     "name": "99 Coins",
+     "price": 9
+    },
+    {
+     "name": "499 Coins",
+     "price": 39
+    },
+    {
+     "name": "1999 Coins",
+     "price": 119
+    },
+    {
+     "name": "5 Rebirths",
+     "price": 9
+    },
+    {
+     "name": "25 Rebirths",
+     "price": 29
+    },
+    {
+     "name": "99 Rebirths",
+     "price": 99
+    },
+    {
+     "name": "Donation 5",
+     "price": 5
+    },
+    {
+     "name": "Fling",
+     "price": 19
+    },
+    {
+     "name": "Freeze",
+     "price": 39
+    },
+    {
+     "name": "Explode",
+     "price": 29
+    },
+    {
+     "name": "Chickenify",
+     "price": 29
+    },
+    {
+     "name": "Freeze Tag - 60 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Bigger - 10 seconds",
+     "price": 19
+    },
+    {
+     "name": "Everyone Bigger - 30 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Bigger - 90 seconds",
+     "price": 79
+    },
+    {
+     "name": "Everyone Smaller - 10 seconds",
+     "price": 19
+    },
+    {
+     "name": "Everyone Smaller - 30 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Smaller - 90 seconds",
+     "price": 79
+    },
+    {
+     "name": "Chaos Pack",
+     "price": 139
+    },
+    {
+     "name": "Gift Admin - Friend",
+     "price": 254
+    },
+    {
+     "name": "Gift Admin - 1 Player",
+     "price": 209
+    },
+    {
+     "name": "Gift Admin - 2 Players",
+     "price": 418
+    },
+    {
+     "name": "Gift Admin - 3 Players",
+     "price": 627
+    },
+    {
+     "name": "Gift Admin - 4 Players",
+     "price": 836
+    },
+    {
+     "name": "Gift Admin - 5 Players",
+     "price": 1045
+    },
+    {
+     "name": "Gift Admin - 6 Players",
+     "price": 1254
+    },
+    {
+     "name": "Gift Admin - 7 Players",
+     "price": 1463
+    },
+    {
+     "name": "Gift Admin - 8 Players",
+     "price": 1672
+    },
+    {
+     "name": "Gift Admin - 9 Players",
+     "price": 1881
+    },
+    {
+     "name": "Gift Admin - 10 Players",
+     "price": 2090
+    },
+    {
+     "name": "Gift Admin - 11 Players",
+     "price": 2299
+    },
+    {
+     "name": "Gift Cloud Trail - 1 Player",
+     "price": 13
+    },
+    {
+     "name": "Gift Cloud Trail - 10 Players",
+     "price": 130
+    },
+    {
+     "name": "25 Coins",
+     "price": 9
+    },
+    {
+     "name": "100 Coins",
+     "price": 29
+    },
+    {
+     "name": "350 Coins",
+     "price": 79
+    },
+    {
+     "name": "Donation 10",
+     "price": 10
+    },
+    {
+     "name": "Donation 25",
+     "price": 25
+    },
+    {
+     "name": "Donation 50",
+     "price": 50
+    },
+    {
+     "name": "Donation 100",
+     "price": 100
+    },
+    {
+     "name": "Donation 250",
+     "price": 250
+    },
+    {
+     "name": "Donation 500",
+     "price": 500
+    },
+    {
+     "name": "Donation 1000",
+     "price": 1000
+    },
+    {
+     "name": "Donation 2500",
+     "price": 2500
+    },
+    {
+     "name": "Donation 5000",
+     "price": 5000
+    },
+    {
+     "name": "Donation 10000",
+     "price": 10000
+    },
+    {
+     "name": "Donation 25000",
+     "price": 25000
+    },
+    {
+     "name": "Donation 50000",
+     "price": 50000
+    },
+    {
+     "name": "Donation 100000",
+     "price": 100000
+    },
+    {
+     "name": "99 Coins",
+     "price": 9
+    },
+    {
+     "name": "499 Coins",
+     "price": 39
+    },
+    {
+     "name": "1999 Coins",
+     "price": 119
+    },
+    {
+     "name": "5 Rebirths",
+     "price": 9
+    },
+    {
+     "name": "25 Rebirths",
+     "price": 29
+    },
+    {
+     "name": "99 Rebirths",
+     "price": 99
+    },
+    {
+     "name": "Donation 5",
+     "price": 5
+    },
+    {
+     "name": "Fling",
+     "price": 19
+    },
+    {
+     "name": "Freeze",
+     "price": 39
+    },
+    {
+     "name": "Explode",
+     "price": 29
+    },
+    {
+     "name": "Chickenify",
+     "price": 29
+    },
+    {
+     "name": "Freeze Tag - 60 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Bigger - 10 seconds",
+     "price": 19
+    },
+    {
+     "name": "Everyone Bigger - 30 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Bigger - 90 seconds",
+     "price": 79
+    },
+    {
+     "name": "Everyone Smaller - 10 seconds",
+     "price": 19
+    },
+    {
+     "name": "Everyone Smaller - 30 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Smaller - 90 seconds",
+     "price": 79
+    },
+    {
+     "name": "Chaos Pack",
+     "price": 139
+    },
+    {
+     "name": "Gift Admin - Friend",
+     "price": 254
+    },
+    {
+     "name": "Gift Admin - 1 Player",
+     "price": 209
+    },
+    {
+     "name": "Gift Admin - 2 Players",
+     "price": 418
+    },
+    {
+     "name": "Gift Admin - 3 Players",
+     "price": 627
+    },
+    {
+     "name": "Gift Admin - 4 Players",
+     "price": 836
+    },
+    {
+     "name": "Gift Admin - 5 Players",
+     "price": 1045
+    },
+    {
+     "name": "Gift Admin - 6 Players",
+     "price": 1254
+    },
+    {
+     "name": "Gift Admin - 7 Players",
+     "price": 1463
+    },
+    {
+     "name": "Gift Admin - 8 Players",
+     "price": 1672
+    },
+    {
+     "name": "Gift Admin - 9 Players",
+     "price": 1881
+    },
+    {
+     "name": "Gift Admin - 10 Players",
+     "price": 2090
+    },
+    {
+     "name": "Gift Admin - 11 Players",
+     "price": 2299
+    },
+    {
+     "name": "Gift Cloud Trail - 1 Player",
+     "price": 13
+    },
+    {
+     "name": "Gift Cloud Trail - 10 Players",
+     "price": 130
+    },
+    {
+     "name": "25 Coins",
+     "price": 9
+    },
+    {
+     "name": "100 Coins",
+     "price": 29
+    },
+    {
+     "name": "350 Coins",
+     "price": 79
+    },
+    {
+     "name": "Donation 10",
+     "price": 10
+    },
+    {
+     "name": "Donation 25",
+     "price": 25
+    },
+    {
+     "name": "Donation 50",
+     "price": 50
+    },
+    {
+     "name": "Donation 100",
+     "price": 100
+    },
+    {
+     "name": "Donation 250",
+     "price": 250
+    },
+    {
+     "name": "Donation 500",
+     "price": 500
+    },
+    {
+     "name": "Donation 1000",
+     "price": 1000
+    },
+    {
+     "name": "Donation 2500",
+     "price": 2500
+    },
+    {
+     "name": "Donation 5000",
+     "price": 5000
+    },
+    {
+     "name": "Donation 10000",
+     "price": 10000
+    },
+    {
+     "name": "Donation 25000",
+     "price": 25000
+    },
+    {
+     "name": "Donation 50000",
+     "price": 50000
+    },
+    {
+     "name": "Donation 100000",
+     "price": 100000
+    },
+    {
+     "name": "99 Coins",
+     "price": 9
+    },
+    {
+     "name": "499 Coins",
+     "price": 39
+    },
+    {
+     "name": "1999 Coins",
+     "price": 119
+    },
+    {
+     "name": "5 Rebirths",
+     "price": 9
+    },
+    {
+     "name": "25 Rebirths",
+     "price": 29
+    },
+    {
+     "name": "99 Rebirths",
+     "price": 99
+    },
+    {
+     "name": "Donation 5",
+     "price": 5
+    },
+    {
+     "name": "Fling",
+     "price": 19
+    },
+    {
+     "name": "Freeze",
+     "price": 39
+    },
+    {
+     "name": "Explode",
+     "price": 29
+    },
+    {
+     "name": "Chickenify",
+     "price": 29
+    },
+    {
+     "name": "Freeze Tag - 60 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Bigger - 10 seconds",
+     "price": 19
+    },
+    {
+     "name": "Everyone Bigger - 30 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Bigger - 90 seconds",
+     "price": 79
+    },
+    {
+     "name": "Everyone Smaller - 10 seconds",
+     "price": 19
+    },
+    {
+     "name": "Everyone Smaller - 30 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Smaller - 90 seconds",
+     "price": 79
+    },
+    {
+     "name": "Chaos Pack",
+     "price": 139
+    },
+    {
+     "name": "Gift Admin - Friend",
+     "price": 254
+    },
+    {
+     "name": "Gift Admin - 1 Player",
+     "price": 209
+    },
+    {
+     "name": "Gift Admin - 2 Players",
+     "price": 418
+    },
+    {
+     "name": "Gift Admin - 3 Players",
+     "price": 627
+    },
+    {
+     "name": "Gift Admin - 4 Players",
+     "price": 836
+    },
+    {
+     "name": "Gift Admin - 5 Players",
+     "price": 1045
+    },
+    {
+     "name": "Gift Admin - 6 Players",
+     "price": 1254
+    },
+    {
+     "name": "Gift Admin - 7 Players",
+     "price": 1463
+    },
+    {
+     "name": "Gift Admin - 8 Players",
+     "price": 1672
+    },
+    {
+     "name": "Gift Admin - 9 Players",
+     "price": 1881
+    },
+    {
+     "name": "Gift Admin - 10 Players",
+     "price": 2090
+    },
+    {
+     "name": "Gift Admin - 11 Players",
+     "price": 2299
+    },
+    {
+     "name": "Gift Cloud Trail - 1 Player",
+     "price": 13
+    },
+    {
+     "name": "Gift Cloud Trail - 10 Players",
+     "price": 130
+    },
+    {
+     "name": "25 Coins",
+     "price": 9
+    },
+    {
+     "name": "100 Coins",
+     "price": 29
+    },
+    {
+     "name": "350 Coins",
+     "price": 79
+    },
+    {
+     "name": "Donation 10",
+     "price": 10
+    },
+    {
+     "name": "Donation 25",
+     "price": 25
+    },
+    {
+     "name": "Donation 50",
+     "price": 50
+    },
+    {
+     "name": "Donation 100",
+     "price": 100
+    },
+    {
+     "name": "Donation 250",
+     "price": 250
+    },
+    {
+     "name": "Donation 500",
+     "price": 500
+    },
+    {
+     "name": "Donation 1000",
+     "price": 1000
+    },
+    {
+     "name": "Donation 2500",
+     "price": 2500
+    },
+    {
+     "name": "Donation 5000",
+     "price": 5000
+    },
+    {
+     "name": "Donation 10000",
+     "price": 10000
+    },
+    {
+     "name": "Donation 25000",
+     "price": 25000
+    },
+    {
+     "name": "Donation 50000",
+     "price": 50000
+    },
+    {
+     "name": "Donation 100000",
+     "price": 100000
+    },
+    {
+     "name": "99 Coins",
+     "price": 9
+    },
+    {
+     "name": "499 Coins",
+     "price": 39
+    },
+    {
+     "name": "1999 Coins",
+     "price": 119
+    },
+    {
+     "name": "5 Rebirths",
+     "price": 9
+    },
+    {
+     "name": "25 Rebirths",
+     "price": 29
+    },
+    {
+     "name": "99 Rebirths",
+     "price": 99
+    },
+    {
+     "name": "Donation 5",
+     "price": 5
+    },
+    {
+     "name": "Fling",
+     "price": 19
+    },
+    {
+     "name": "Freeze",
+     "price": 39
+    },
+    {
+     "name": "Explode",
+     "price": 29
+    },
+    {
+     "name": "Chickenify",
+     "price": 29
+    },
+    {
+     "name": "Freeze Tag - 60 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Bigger - 10 seconds",
+     "price": 19
+    },
+    {
+     "name": "Everyone Bigger - 30 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Bigger - 90 seconds",
+     "price": 79
+    },
+    {
+     "name": "Everyone Smaller - 10 seconds",
+     "price": 19
+    },
+    {
+     "name": "Everyone Smaller - 30 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Smaller - 90 seconds",
+     "price": 79
+    },
+    {
+     "name": "Chaos Pack",
+     "price": 139
+    },
+    {
+     "name": "Gift Admin - Friend",
+     "price": 254
+    },
+    {
+     "name": "Gift Admin - 1 Player",
+     "price": 209
+    },
+    {
+     "name": "Gift Admin - 2 Players",
+     "price": 418
+    },
+    {
+     "name": "Gift Admin - 3 Players",
+     "price": 627
+    },
+    {
+     "name": "Gift Admin - 4 Players",
+     "price": 836
+    },
+    {
+     "name": "Gift Admin - 5 Players",
+     "price": 1045
+    },
+    {
+     "name": "Gift Admin - 6 Players",
+     "price": 1254
+    },
+    {
+     "name": "Gift Admin - 7 Players",
+     "price": 1463
+    },
+    {
+     "name": "Gift Admin - 8 Players",
+     "price": 1672
+    },
+    {
+     "name": "Gift Admin - 9 Players",
+     "price": 1881
+    },
+    {
+     "name": "Gift Admin - 10 Players",
+     "price": 2090
+    },
+    {
+     "name": "Gift Admin - 11 Players",
+     "price": 2299
+    },
+    {
+     "name": "Gift Cloud Trail - 1 Player",
+     "price": 13
+    },
+    {
+     "name": "Gift Cloud Trail - 10 Players",
+     "price": 130
+    },
+    {
+     "name": "25 Coins",
+     "price": 9
+    },
+    {
+     "name": "100 Coins",
+     "price": 29
+    },
+    {
+     "name": "350 Coins",
+     "price": 79
+    },
+    {
+     "name": "Donation 10",
+     "price": 10
+    },
+    {
+     "name": "Donation 25",
+     "price": 25
+    },
+    {
+     "name": "Donation 50",
+     "price": 50
+    },
+    {
+     "name": "Donation 100",
+     "price": 100
+    },
+    {
+     "name": "Donation 250",
+     "price": 250
+    },
+    {
+     "name": "Donation 500",
+     "price": 500
+    },
+    {
+     "name": "Donation 1000",
+     "price": 1000
+    },
+    {
+     "name": "Donation 2500",
+     "price": 2500
+    },
+    {
+     "name": "Donation 5000",
+     "price": 5000
+    },
+    {
+     "name": "Donation 10000",
+     "price": 10000
+    },
+    {
+     "name": "Donation 25000",
+     "price": 25000
+    },
+    {
+     "name": "Donation 50000",
+     "price": 50000
+    },
+    {
+     "name": "Donation 100000",
+     "price": 100000
+    },
+    {
+     "name": "99 Coins",
+     "price": 9
+    },
+    {
+     "name": "499 Coins",
+     "price": 39
+    },
+    {
+     "name": "1999 Coins",
+     "price": 119
+    },
+    {
+     "name": "5 Rebirths",
+     "price": 9
+    },
+    {
+     "name": "25 Rebirths",
+     "price": 29
+    },
+    {
+     "name": "99 Rebirths",
+     "price": 99
+    },
+    {
+     "name": "Donation 5",
+     "price": 5
+    },
+    {
+     "name": "Fling",
+     "price": 19
+    },
+    {
+     "name": "Freeze",
+     "price": 39
+    },
+    {
+     "name": "Explode",
+     "price": 29
+    },
+    {
+     "name": "Chickenify",
+     "price": 29
+    },
+    {
+     "name": "Freeze Tag - 60 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Bigger - 10 seconds",
+     "price": 19
+    },
+    {
+     "name": "Everyone Bigger - 30 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Bigger - 90 seconds",
+     "price": 79
+    },
+    {
+     "name": "Everyone Smaller - 10 seconds",
+     "price": 19
+    },
+    {
+     "name": "Everyone Smaller - 30 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Smaller - 90 seconds",
+     "price": 79
+    },
+    {
+     "name": "Chaos Pack",
+     "price": 139
+    },
+    {
+     "name": "Gift Admin - Friend",
+     "price": 254
+    },
+    {
+     "name": "Gift Admin - 1 Player",
+     "price": 209
+    },
+    {
+     "name": "Gift Admin - 2 Players",
+     "price": 418
+    },
+    {
+     "name": "Gift Admin - 3 Players",
+     "price": 627
+    },
+    {
+     "name": "Gift Admin - 4 Players",
+     "price": 836
+    },
+    {
+     "name": "Gift Admin - 5 Players",
+     "price": 1045
+    },
+    {
+     "name": "Gift Admin - 6 Players",
+     "price": 1254
+    },
+    {
+     "name": "Gift Admin - 7 Players",
+     "price": 1463
+    },
+    {
+     "name": "Gift Admin - 8 Players",
+     "price": 1672
+    },
+    {
+     "name": "Gift Admin - 9 Players",
+     "price": 1881
+    },
+    {
+     "name": "Gift Admin - 10 Players",
+     "price": 2090
+    },
+    {
+     "name": "Gift Admin - 11 Players",
+     "price": 2299
+    },
+    {
+     "name": "Gift Cloud Trail - 1 Player",
+     "price": 13
+    },
+    {
+     "name": "Gift Cloud Trail - 10 Players",
+     "price": 130
+    },
+    {
+     "name": "25 Coins",
+     "price": 9
+    },
+    {
+     "name": "100 Coins",
+     "price": 29
+    },
+    {
+     "name": "350 Coins",
+     "price": 79
+    },
+    {
+     "name": "Donation 10",
+     "price": 10
+    },
+    {
+     "name": "Donation 25",
+     "price": 25
+    },
+    {
+     "name": "Donation 50",
+     "price": 50
+    },
+    {
+     "name": "Donation 100",
+     "price": 100
+    },
+    {
+     "name": "Donation 250",
+     "price": 250
+    },
+    {
+     "name": "Donation 500",
+     "price": 500
+    },
+    {
+     "name": "Donation 1000",
+     "price": 1000
+    },
+    {
+     "name": "Donation 2500",
+     "price": 2500
+    },
+    {
+     "name": "Donation 5000",
+     "price": 5000
+    },
+    {
+     "name": "Donation 10000",
+     "price": 10000
+    },
+    {
+     "name": "Donation 25000",
+     "price": 25000
+    },
+    {
+     "name": "Donation 50000",
+     "price": 50000
+    },
+    {
+     "name": "Donation 100000",
+     "price": 100000
+    },
+    {
+     "name": "99 Coins",
+     "price": 9
+    },
+    {
+     "name": "499 Coins",
+     "price": 39
+    },
+    {
+     "name": "1999 Coins",
+     "price": 119
+    },
+    {
+     "name": "5 Rebirths",
+     "price": 9
+    },
+    {
+     "name": "25 Rebirths",
+     "price": 29
+    },
+    {
+     "name": "99 Rebirths",
+     "price": 99
+    },
+    {
+     "name": "Donation 5",
+     "price": 5
+    },
+    {
+     "name": "Fling",
+     "price": 19
+    },
+    {
+     "name": "Freeze",
+     "price": 39
+    },
+    {
+     "name": "Explode",
+     "price": 29
+    },
+    {
+     "name": "Chickenify",
+     "price": 29
+    },
+    {
+     "name": "Freeze Tag - 60 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Bigger - 10 seconds",
+     "price": 19
+    },
+    {
+     "name": "Everyone Bigger - 30 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Bigger - 90 seconds",
+     "price": 79
+    },
+    {
+     "name": "Everyone Smaller - 10 seconds",
+     "price": 19
+    },
+    {
+     "name": "Everyone Smaller - 30 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Smaller - 90 seconds",
+     "price": 79
+    },
+    {
+     "name": "Chaos Pack",
+     "price": 139
+    },
+    {
+     "name": "Gift Admin - Friend",
+     "price": 254
+    },
+    {
+     "name": "Gift Admin - 1 Player",
+     "price": 209
+    },
+    {
+     "name": "Gift Admin - 2 Players",
+     "price": 418
+    },
+    {
+     "name": "Gift Admin - 3 Players",
+     "price": 627
+    },
+    {
+     "name": "Gift Admin - 4 Players",
+     "price": 836
+    },
+    {
+     "name": "Gift Admin - 5 Players",
+     "price": 1045
+    },
+    {
+     "name": "Gift Admin - 6 Players",
+     "price": 1254
+    },
+    {
+     "name": "Gift Admin - 7 Players",
+     "price": 1463
+    },
+    {
+     "name": "Gift Admin - 8 Players",
+     "price": 1672
+    },
+    {
+     "name": "Gift Admin - 9 Players",
+     "price": 1881
+    },
+    {
+     "name": "Gift Admin - 10 Players",
+     "price": 2090
+    },
+    {
+     "name": "Gift Admin - 11 Players",
+     "price": 2299
+    },
+    {
+     "name": "Gift Cloud Trail - 1 Player",
+     "price": 13
+    },
+    {
+     "name": "Gift Cloud Trail - 10 Players",
+     "price": 130
+    },
+    {
+     "name": "25 Coins",
+     "price": 9
+    },
+    {
+     "name": "100 Coins",
+     "price": 29
+    },
+    {
+     "name": "350 Coins",
+     "price": 79
+    },
+    {
+     "name": "Donation 10",
+     "price": 10
+    },
+    {
+     "name": "Donation 25",
+     "price": 25
+    },
+    {
+     "name": "Donation 50",
+     "price": 50
+    },
+    {
+     "name": "Donation 100",
+     "price": 100
+    },
+    {
+     "name": "Donation 250",
+     "price": 250
+    },
+    {
+     "name": "Donation 500",
+     "price": 500
+    },
+    {
+     "name": "Donation 1000",
+     "price": 1000
+    },
+    {
+     "name": "Donation 2500",
+     "price": 2500
+    },
+    {
+     "name": "Donation 5000",
+     "price": 5000
+    },
+    {
+     "name": "Donation 10000",
+     "price": 10000
+    },
+    {
+     "name": "Donation 25000",
+     "price": 25000
+    },
+    {
+     "name": "Donation 50000",
+     "price": 50000
+    },
+    {
+     "name": "Donation 100000",
+     "price": 100000
+    },
+    {
+     "name": "99 Coins",
+     "price": 9
+    },
+    {
+     "name": "499 Coins",
+     "price": 39
+    },
+    {
+     "name": "1999 Coins",
+     "price": 119
+    },
+    {
+     "name": "5 Rebirths",
+     "price": 9
+    },
+    {
+     "name": "25 Rebirths",
+     "price": 29
+    },
+    {
+     "name": "99 Rebirths",
+     "price": 99
+    },
+    {
+     "name": "Donation 5",
+     "price": 5
+    },
+    {
+     "name": "Fling",
+     "price": 19
+    },
+    {
+     "name": "Freeze",
+     "price": 39
+    },
+    {
+     "name": "Explode",
+     "price": 29
+    },
+    {
+     "name": "Chickenify",
+     "price": 29
+    },
+    {
+     "name": "Freeze Tag - 60 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Bigger - 10 seconds",
+     "price": 19
+    },
+    {
+     "name": "Everyone Bigger - 30 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Bigger - 90 seconds",
+     "price": 79
+    },
+    {
+     "name": "Everyone Smaller - 10 seconds",
+     "price": 19
+    },
+    {
+     "name": "Everyone Smaller - 30 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Smaller - 90 seconds",
+     "price": 79
+    },
+    {
+     "name": "Chaos Pack",
+     "price": 139
+    },
+    {
+     "name": "Gift Admin - Friend",
+     "price": 254
+    },
+    {
+     "name": "Gift Admin - 1 Player",
+     "price": 209
+    },
+    {
+     "name": "Gift Admin - 2 Players",
+     "price": 418
+    },
+    {
+     "name": "Gift Admin - 3 Players",
+     "price": 627
+    },
+    {
+     "name": "Gift Admin - 4 Players",
+     "price": 836
+    },
+    {
+     "name": "Gift Admin - 5 Players",
+     "price": 1045
+    },
+    {
+     "name": "Gift Admin - 6 Players",
+     "price": 1254
+    },
+    {
+     "name": "Gift Admin - 7 Players",
+     "price": 1463
+    },
+    {
+     "name": "Gift Admin - 8 Players",
+     "price": 1672
+    },
+    {
+     "name": "Gift Admin - 9 Players",
+     "price": 1881
+    },
+    {
+     "name": "Gift Admin - 10 Players",
+     "price": 2090
+    },
+    {
+     "name": "Gift Admin - 11 Players",
+     "price": 2299
+    },
+    {
+     "name": "Gift Cloud Trail - 1 Player",
+     "price": 13
+    },
+    {
+     "name": "Gift Cloud Trail - 10 Players",
+     "price": 130
+    },
+    {
+     "name": "25 Coins",
+     "price": 9
+    },
+    {
+     "name": "100 Coins",
+     "price": 29
+    },
+    {
+     "name": "350 Coins",
+     "price": 79
+    },
+    {
+     "name": "Donation 10",
+     "price": 10
+    },
+    {
+     "name": "Donation 25",
+     "price": 25
+    },
+    {
+     "name": "Donation 50",
+     "price": 50
+    },
+    {
+     "name": "Donation 100",
+     "price": 100
+    },
+    {
+     "name": "Donation 250",
+     "price": 250
+    },
+    {
+     "name": "Donation 500",
+     "price": 500
+    },
+    {
+     "name": "Donation 1000",
+     "price": 1000
+    },
+    {
+     "name": "Donation 2500",
+     "price": 2500
+    },
+    {
+     "name": "Donation 5000",
+     "price": 5000
+    },
+    {
+     "name": "Donation 10000",
+     "price": 10000
+    },
+    {
+     "name": "Donation 25000",
+     "price": 25000
+    },
+    {
+     "name": "Donation 50000",
+     "price": 50000
+    },
+    {
+     "name": "Donation 100000",
+     "price": 100000
+    },
+    {
+     "name": "99 Coins",
+     "price": 9
+    },
+    {
+     "name": "499 Coins",
+     "price": 39
+    },
+    {
+     "name": "1999 Coins",
+     "price": 119
+    },
+    {
+     "name": "5 Rebirths",
+     "price": 9
+    },
+    {
+     "name": "25 Rebirths",
+     "price": 29
+    },
+    {
+     "name": "99 Rebirths",
+     "price": 99
+    },
+    {
+     "name": "Donation 5",
+     "price": 5
+    },
+    {
+     "name": "Fling",
+     "price": 19
+    },
+    {
+     "name": "Freeze",
+     "price": 39
+    },
+    {
+     "name": "Explode",
+     "price": 29
+    },
+    {
+     "name": "Chickenify",
+     "price": 29
+    },
+    {
+     "name": "Freeze Tag - 60 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Bigger - 10 seconds",
+     "price": 19
+    },
+    {
+     "name": "Everyone Bigger - 30 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Bigger - 90 seconds",
+     "price": 79
+    },
+    {
+     "name": "Everyone Smaller - 10 seconds",
+     "price": 19
+    },
+    {
+     "name": "Everyone Smaller - 30 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Smaller - 90 seconds",
+     "price": 79
+    },
+    {
+     "name": "Chaos Pack",
+     "price": 139
+    },
+    {
+     "name": "Gift Admin - Friend",
+     "price": 254
+    },
+    {
+     "name": "Gift Admin - 1 Player",
+     "price": 209
+    },
+    {
+     "name": "Gift Admin - 2 Players",
+     "price": 418
+    },
+    {
+     "name": "Gift Admin - 3 Players",
+     "price": 627
+    },
+    {
+     "name": "Gift Admin - 4 Players",
+     "price": 836
+    },
+    {
+     "name": "Gift Admin - 5 Players",
+     "price": 1045
+    },
+    {
+     "name": "Gift Admin - 6 Players",
+     "price": 1254
+    },
+    {
+     "name": "Gift Admin - 7 Players",
+     "price": 1463
+    },
+    {
+     "name": "Gift Admin - 8 Players",
+     "price": 1672
+    },
+    {
+     "name": "Gift Admin - 9 Players",
+     "price": 1881
+    },
+    {
+     "name": "Gift Admin - 10 Players",
+     "price": 2090
+    },
+    {
+     "name": "Gift Admin - 11 Players",
+     "price": 2299
+    },
+    {
+     "name": "Gift Cloud Trail - 1 Player",
+     "price": 13
+    },
+    {
+     "name": "Gift Cloud Trail - 10 Players",
+     "price": 130
+    },
+    {
+     "name": "25 Coins",
+     "price": 9
+    },
+    {
+     "name": "100 Coins",
+     "price": 29
+    },
+    {
+     "name": "350 Coins",
+     "price": 79
+    },
+    {
+     "name": "Donation 10",
+     "price": 10
+    },
+    {
+     "name": "Donation 25",
+     "price": 25
+    },
+    {
+     "name": "Donation 50",
+     "price": 50
+    },
+    {
+     "name": "Donation 100",
+     "price": 100
+    },
+    {
+     "name": "Donation 250",
+     "price": 250
+    },
+    {
+     "name": "Donation 500",
+     "price": 500
+    },
+    {
+     "name": "Donation 1000",
+     "price": 1000
+    },
+    {
+     "name": "Donation 2500",
+     "price": 2500
+    },
+    {
+     "name": "Donation 5000",
+     "price": 5000
+    },
+    {
+     "name": "Donation 10000",
+     "price": 10000
+    },
+    {
+     "name": "Donation 25000",
+     "price": 25000
+    },
+    {
+     "name": "Donation 50000",
+     "price": 50000
+    },
+    {
+     "name": "Donation 100000",
+     "price": 100000
+    },
+    {
+     "name": "99 Coins",
+     "price": 9
+    },
+    {
+     "name": "499 Coins",
+     "price": 39
+    },
+    {
+     "name": "1999 Coins",
+     "price": 119
+    },
+    {
+     "name": "5 Rebirths",
+     "price": 9
+    },
+    {
+     "name": "25 Rebirths",
+     "price": 29
+    },
+    {
+     "name": "99 Rebirths",
+     "price": 99
+    },
+    {
+     "name": "Donation 5",
+     "price": 5
+    },
+    {
+     "name": "Fling",
+     "price": 19
+    },
+    {
+     "name": "Freeze",
+     "price": 39
+    },
+    {
+     "name": "Explode",
+     "price": 29
+    },
+    {
+     "name": "Chickenify",
+     "price": 29
+    },
+    {
+     "name": "Freeze Tag - 60 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Bigger - 10 seconds",
+     "price": 19
+    },
+    {
+     "name": "Everyone Bigger - 30 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Bigger - 90 seconds",
+     "price": 79
+    },
+    {
+     "name": "Everyone Smaller - 10 seconds",
+     "price": 19
+    },
+    {
+     "name": "Everyone Smaller - 30 seconds",
+     "price": 39
+    },
+    {
+     "name": "Everyone Smaller - 90 seconds",
+     "price": 79
+    },
+    {
+     "name": "Chaos Pack",
+     "price": 139
+    },
+    {
+     "name": "Gift Admin - Friend",
+     "price": 254
+    },
+    {
+     "name": "Gift Admin - 1 Player",
+     "price": 209
+    },
+    {
+     "name": "Gift Admin - 2 Players",
+     "price": 418
+    },
+    {
+     "name": "Gift Admin - 3 Players",
+     "price": 627
+    },
+    {
+     "name": "Gift Admin - 4 Players",
+     "price": 836
+    },
+    {
+     "name": "Gift Admin - 5 Players",
+     "price": 1045
+    },
+    {
+     "name": "Gift Admin - 6 Players",
+     "price": 1254
+    },
+    {
+     "name": "Gift Admin - 7 Players",
+     "price": 1463
+    },
+    {
+     "name": "Gift Admin - 8 Players",
+     "price": 1672
+    },
+    {
+     "name": "Gift Admin - 9 Players",
+     "price": 1881
+    },
+    {
+     "name": "Gift Admin - 10 Players",
+     "price": 2090
+    },
+    {
+     "name": "Gift Admin - 11 Players",
+     "price": 2299
+    },
+    {
+     "name": "Gift Cloud Trail - 1 Player",
+     "price": 13
+    },
+    {
+     "name": "Gift Cloud Trail - 10 Players",
+     "price": 130
+    }
+   ],
+   "badges": [
+    {
+     "name": "Joined game",
+     "winRate": 100,
+     "awarded": 4118455
+    },
+    {
+     "name": "Stage 5",
+     "winRate": 100,
+     "awarded": 3822654
+    },
+    {
+     "name": "Stage 10",
+     "winRate": 100,
+     "awarded": 3660814
+    },
+    {
+     "name": "Stage 20",
+     "winRate": 100,
+     "awarded": 3185360
+    },
+    {
+     "name": "Stage 30",
+     "winRate": 100,
+     "awarded": 2751659
+    },
+    {
+     "name": "Stage 40",
+     "winRate": 91.3,
+     "awarded": 2288753
+    },
+    {
+     "name": "Stage 50",
+     "winRate": 73.8,
+     "awarded": 1934557
+    },
+    {
+     "name": "Stage 60",
+     "winRate": 63.4,
+     "awarded": 1714769
+    },
+    {
+     "name": "Stage 70",
+     "winRate": 52.1,
+     "awarded": 1458067
+    },
+    {
+     "name": "Stage 80",
+     "winRate": 37.3,
+     "awarded": 1071280
+    },
+    {
+     "name": "Playtester",
+     "winRate": 100,
+     "awarded": 4116843
+    },
+    {
+     "name": "Met the creator",
+     "winRate": 0,
+     "awarded": 479
+    },
+    {
+     "name": "Sent feedback",
+     "winRate": 3,
+     "awarded": 53254
+    },
+    {
+     "name": "Donated!",
+     "winRate": 0,
+     "awarded": 24
+    },
+    {
+     "name": "Donated 25!",
+     "winRate": 0,
+     "awarded": 9
+    },
+    {
+     "name": "Donated 100!",
+     "winRate": 0,
+     "awarded": 5
+    },
+    {
+     "name": "Donated 500!",
+     "winRate": 0,
+     "awarded": 4
+    },
+    {
+     "name": "Donated 2000!",
+     "winRate": 0,
+     "awarded": 1
+    }
+   ]
+  },
+  {
+   "universeId": 10774640812,
+   "name": "[WORLD 2!] Fart Together",
+   "charts": [
+    "top-trending#3"
+   ],
+   "genre": "Obby & Platformer",
+   "playing": 1248,
+   "visits": 4152668,
+   "favorites": 180509,
+   "likeRatio": 0.9149166779569164,
+   "maxPlayers": 12,
+   "ageDays": 37,
+   "updatedDaysAgo": 0,
+   "passes": [
+    {
+     "name": "Infinite Fart!",
+     "price": 59
+    },
+    {
+     "name": "VIP Crew",
+     "price": 249
+    },
+    {
+     "name": "Double Coins",
+     "price": 199
+    }
+   ],
+   "products": [
+    {
+     "name": "Revive!",
+     "price": 9
+    },
+    {
+     "name": "1,000 Coins",
+     "price": 49
+    },
+    {
+     "name": "5,000 Coins",
+     "price": 199
+    },
+    {
+     "name": "20,000 Coins",
+     "price": 599
+    },
+    {
+     "name": "100 Gems",
+     "price": 49
+    },
+    {
+     "name": "500 Gems",
+     "price": 199
+    },
+    {
+     "name": "2,000 Gems",
+     "price": 599
+    },
+    {
+     "name": "Raft Pop",
+     "price": 9
+    },
+    {
+     "name": "Fling All",
+     "price": 160
+    },
+    {
+     "name": "Push Raft",
+     "price": 9
+    },
+    {
+     "name": "1 Lucky Wheel Spin",
+     "price": 19
+    },
+    {
+     "name": "5 Lucky Wheel Spins",
+     "price": 79
+    },
+    {
+     "name": "15 Lucky Wheel Spins",
+     "price": 199
+    },
+    {
+     "name": "50 Lucky Wheel Spins",
+     "price": 499
+    },
+    {
+     "name": "River Case",
+     "price": 9
+    },
+    {
+     "name": "Open Checkpoint",
+     "price": 19
+    },
+    {
+     "name": "Continue at Checkpoint",
+     "price": 9
+    },
+    {
+     "name": "Coral Case",
+     "price": 29
+    },
+    {
+     "name": "Jungle Case",
+     "price": 19
+    },
+    {
+     "name": "Pirate Case",
+     "price": 39
+    },
+    {
+     "name": "Ember Rock",
+     "price": 79
+    },
+    {
+     "name": "Aurora Case",
+     "price": 59
+    },
+    {
+     "name": "Honeycomb",
+     "price": 99
+    },
+    {
+     "name": "Neon Circuit",
+     "price": 119
+    },
+    {
+     "name": "Cosmic Drift",
+     "price": 129
+    },
+    {
+     "name": "67 Turbo",
+     "price": 167
+    },
+    {
+     "name": "Rainbow Blast",
+     "price": 49
+    },
+    {
+     "name": "Reverse Controls",
+     "price": 34
+    },
+    {
+     "name": "Jumpscare All",
+     "price": 49
+    },
+    {
+     "name": "Admin",
+     "price": 479
+    },
+    {
+     "name": "Revenge Kill",
+     "price": 9
+    },
+    {
+     "name": "More Hearts?",
+     "price": 19
+    },
+    {
+     "name": "Pro Pack",
+     "price": 49
+    },
+    {
+     "name": "+1 Heart",
+     "price": 9
+    },
+    {
+     "name": "+20 Hearts",
+     "price": 79
+    },
+    {
+     "name": "+50 Hearts",
+     "price": 149
+    },
+    {
+     "name": "+99 Hearts???",
+     "price": 199
+    },
+    {
+     "name": "Poop Burst",
+     "price": 29
+    },
+    {
+     "name": "Christmas Case",
+     "price": 49
+    },
+    {
+     "name": "Santa's Sleigh",
+     "price": 19
+    },
+    {
+     "name": "Christmas Season Premium",
+     "price": 9
+    },
+    {
+     "name": "Bear Character",
+     "price": 49
+    },
+    {
+     "name": "Bull Character",
+     "price": 49
+    },
+    {
+     "name": "Camel Character",
+     "price": 49
+    },
+    {
+     "name": "Rooster Character",
+     "price": 29
+    },
+    {
+     "name": "Gorilla Character",
+     "price": 49
+    },
+    {
+     "name": "Pig Character",
+     "price": 49
+    },
+    {
+     "name": "Pugdog Character",
+     "price": 49
+    },
+    {
+     "name": "Seal Character",
+     "price": 49
+    },
+    {
+     "name": "Limited Edition Santa",
+     "price": 29
+    },
+    {
+     "name": "Revive!",
+     "price": 9
+    },
+    {
+     "name": "1,000 Coins",
+     "price": 49
+    },
+    {
+     "name": "5,000 Coins",
+     "price": 199
+    },
+    {
+     "name": "20,000 Coins",
+     "price": 599
+    },
+    {
+     "name": "100 Gems",
+     "price": 49
+    },
+    {
+     "name": "500 Gems",
+     "price": 199
+    },
+    {
+     "name": "2,000 Gems",
+     "price": 599
+    },
+    {
+     "name": "Raft Pop",
+     "price": 9
+    },
+    {
+     "name": "Fling All",
+     "price": 160
+    },
+    {
+     "name": "Push Raft",
+     "price": 9
+    },
+    {
+     "name": "1 Lucky Wheel Spin",
+     "price": 19
+    },
+    {
+     "name": "5 Lucky Wheel Spins",
+     "price": 79
+    },
+    {
+     "name": "15 Lucky Wheel Spins",
+     "price": 199
+    },
+    {
+     "name": "50 Lucky Wheel Spins",
+     "price": 499
+    },
+    {
+     "name": "River Case",
+     "price": 9
+    },
+    {
+     "name": "Open Checkpoint",
+     "price": 19
+    },
+    {
+     "name": "Continue at Checkpoint",
+     "price": 9
+    },
+    {
+     "name": "Coral Case",
+     "price": 29
+    },
+    {
+     "name": "Jungle Case",
+     "price": 19
+    },
+    {
+     "name": "Pirate Case",
+     "price": 39
+    },
+    {
+     "name": "Ember Rock",
+     "price": 79
+    },
+    {
+     "name": "Aurora Case",
+     "price": 59
+    },
+    {
+     "name": "Honeycomb",
+     "price": 99
+    },
+    {
+     "name": "Neon Circuit",
+     "price": 119
+    },
+    {
+     "name": "Cosmic Drift",
+     "price": 129
+    },
+    {
+     "name": "67 Turbo",
+     "price": 167
+    },
+    {
+     "name": "Rainbow Blast",
+     "price": 49
+    },
+    {
+     "name": "Reverse Controls",
+     "price": 34
+    },
+    {
+     "name": "Jumpscare All",
+     "price": 49
+    },
+    {
+     "name": "Admin",
+     "price": 479
+    },
+    {
+     "name": "Revenge Kill",
+     "price": 9
+    },
+    {
+     "name": "More Hearts?",
+     "price": 19
+    },
+    {
+     "name": "Pro Pack",
+     "price": 49
+    },
+    {
+     "name": "+1 Heart",
+     "price": 9
+    },
+    {
+     "name": "+20 Hearts",
+     "price": 79
+    },
+    {
+     "name": "+50 Hearts",
+     "price": 149
+    },
+    {
+     "name": "+99 Hearts???",
+     "price": 199
+    },
+    {
+     "name": "Poop Burst",
+     "price": 29
+    },
+    {
+     "name": "Christmas Case",
+     "price": 49
+    },
+    {
+     "name": "Santa's Sleigh",
+     "price": 19
+    },
+    {
+     "name": "Christmas Season Premium",
+     "price": 9
+    },
+    {
+     "name": "Bear Character",
+     "price": 49
+    },
+    {
+     "name": "Bull Character",
+     "price": 49
+    },
+    {
+     "name": "Camel Character",
+     "price": 49
+    },
+    {
+     "name": "Rooster Character",
+     "price": 29
+    },
+    {
+     "name": "Gorilla Character",
+     "price": 49
+    },
+    {
+     "name": "Pig Character",
+     "price": 49
+    },
+    {
+     "name": "Pugdog Character",
+     "price": 49
+    },
+    {
+     "name": "Seal Character",
+     "price": 49
+    },
+    {
+     "name": "Limited Edition Santa",
+     "price": 29
+    },
+    {
+     "name": "Revive!",
+     "price": 9
+    },
+    {
+     "name": "1,000 Coins",
+     "price": 49
+    },
+    {
+     "name": "5,000 Coins",
+     "price": 199
+    },
+    {
+     "name": "20,000 Coins",
+     "price": 599
+    },
+    {
+     "name": "100 Gems",
+     "price": 49
+    },
+    {
+     "name": "500 Gems",
+     "price": 199
+    },
+    {
+     "name": "2,000 Gems",
+     "price": 599
+    },
+    {
+     "name": "Raft Pop",
+     "price": 9
+    },
+    {
+     "name": "Fling All",
+     "price": 160
+    },
+    {
+     "name": "Push Raft",
+     "price": 9
+    },
+    {
+     "name": "1 Lucky Wheel Spin",
+     "price": 19
+    },
+    {
+     "name": "5 Lucky Wheel Spins",
+     "price": 79
+    },
+    {
+     "name": "15 Lucky Wheel Spins",
+     "price": 199
+    },
+    {
+     "name": "50 Lucky Wheel Spins",
+     "price": 499
+    },
+    {
+     "name": "River Case",
+     "price": 9
+    },
+    {
+     "name": "Open Checkpoint",
+     "price": 19
+    },
+    {
+     "name": "Continue at Checkpoint",
+     "price": 9
+    },
+    {
+     "name": "Coral Case",
+     "price": 29
+    },
+    {
+     "name": "Jungle Case",
+     "price": 19
+    },
+    {
+     "name": "Pirate Case",
+     "price": 39
+    },
+    {
+     "name": "Ember Rock",
+     "price": 79
+    },
+    {
+     "name": "Aurora Case",
+     "price": 59
+    },
+    {
+     "name": "Honeycomb",
+     "price": 99
+    },
+    {
+     "name": "Neon Circuit",
+     "price": 119
+    },
+    {
+     "name": "Cosmic Drift",
+     "price": 129
+    },
+    {
+     "name": "67 Turbo",
+     "price": 167
+    },
+    {
+     "name": "Rainbow Blast",
+     "price": 49
+    },
+    {
+     "name": "Reverse Controls",
+     "price": 34
+    },
+    {
+     "name": "Jumpscare All",
+     "price": 49
+    },
+    {
+     "name": "Admin",
+     "price": 479
+    },
+    {
+     "name": "Revenge Kill",
+     "price": 9
+    },
+    {
+     "name": "More Hearts?",
+     "price": 19
+    },
+    {
+     "name": "Pro Pack",
+     "price": 49
+    },
+    {
+     "name": "+1 Heart",
+     "price": 9
+    },
+    {
+     "name": "+20 Hearts",
+     "price": 79
+    },
+    {
+     "name": "+50 Hearts",
+     "price": 149
+    },
+    {
+     "name": "+99 Hearts???",
+     "price": 199
+    },
+    {
+     "name": "Poop Burst",
+     "price": 29
+    },
+    {
+     "name": "Christmas Case",
+     "price": 49
+    },
+    {
+     "name": "Santa's Sleigh",
+     "price": 19
+    },
+    {
+     "name": "Christmas Season Premium",
+     "price": 9
+    },
+    {
+     "name": "Bear Character",
+     "price": 49
+    },
+    {
+     "name": "Bull Character",
+     "price": 49
+    },
+    {
+     "name": "Camel Character",
+     "price": 49
+    },
+    {
+     "name": "Rooster Character",
+     "price": 29
+    },
+    {
+     "name": "Gorilla Character",
+     "price": 49
+    },
+    {
+     "name": "Pig Character",
+     "price": 49
+    },
+    {
+     "name": "Pugdog Character",
+     "price": 49
+    },
+    {
+     "name": "Seal Character",
+     "price": 49
+    },
+    {
+     "name": "Limited Edition Santa",
+     "price": 29
+    },
+    {
+     "name": "Revive!",
+     "price": 9
+    },
+    {
+     "name": "1,000 Coins",
+     "price": 49
+    },
+    {
+     "name": "5,000 Coins",
+     "price": 199
+    },
+    {
+     "name": "20,000 Coins",
+     "price": 599
+    },
+    {
+     "name": "100 Gems",
+     "price": 49
+    },
+    {
+     "name": "500 Gems",
+     "price": 199
+    },
+    {
+     "name": "2,000 Gems",
+     "price": 599
+    },
+    {
+     "name": "Raft Pop",
+     "price": 9
+    },
+    {
+     "name": "Fling All",
+     "price": 160
+    },
+    {
+     "name": "Push Raft",
+     "price": 9
+    },
+    {
+     "name": "1 Lucky Wheel Spin",
+     "price": 19
+    },
+    {
+     "name": "5 Lucky Wheel Spins",
+     "price": 79
+    },
+    {
+     "name": "15 Lucky Wheel Spins",
+     "price": 199
+    },
+    {
+     "name": "50 Lucky Wheel Spins",
+     "price": 499
+    },
+    {
+     "name": "River Case",
+     "price": 9
+    },
+    {
+     "name": "Open Checkpoint",
+     "price": 19
+    },
+    {
+     "name": "Continue at Checkpoint",
+     "price": 9
+    },
+    {
+     "name": "Coral Case",
+     "price": 29
+    },
+    {
+     "name": "Jungle Case",
+     "price": 19
+    },
+    {
+     "name": "Pirate Case",
+     "price": 39
+    },
+    {
+     "name": "Ember Rock",
+     "price": 79
+    },
+    {
+     "name": "Aurora Case",
+     "price": 59
+    },
+    {
+     "name": "Honeycomb",
+     "price": 99
+    },
+    {
+     "name": "Neon Circuit",
+     "price": 119
+    },
+    {
+     "name": "Cosmic Drift",
+     "price": 129
+    },
+    {
+     "name": "67 Turbo",
+     "price": 167
+    },
+    {
+     "name": "Rainbow Blast",
+     "price": 49
+    },
+    {
+     "name": "Reverse Controls",
+     "price": 34
+    },
+    {
+     "name": "Jumpscare All",
+     "price": 49
+    },
+    {
+     "name": "Admin",
+     "price": 479
+    },
+    {
+     "name": "Revenge Kill",
+     "price": 9
+    },
+    {
+     "name": "More Hearts?",
+     "price": 19
+    },
+    {
+     "name": "Pro Pack",
+     "price": 49
+    },
+    {
+     "name": "+1 Heart",
+     "price": 9
+    },
+    {
+     "name": "+20 Hearts",
+     "price": 79
+    },
+    {
+     "name": "+50 Hearts",
+     "price": 149
+    },
+    {
+     "name": "+99 Hearts???",
+     "price": 199
+    },
+    {
+     "name": "Poop Burst",
+     "price": 29
+    },
+    {
+     "name": "Christmas Case",
+     "price": 49
+    },
+    {
+     "name": "Santa's Sleigh",
+     "price": 19
+    },
+    {
+     "name": "Christmas Season Premium",
+     "price": 9
+    },
+    {
+     "name": "Bear Character",
+     "price": 49
+    },
+    {
+     "name": "Bull Character",
+     "price": 49
+    },
+    {
+     "name": "Camel Character",
+     "price": 49
+    },
+    {
+     "name": "Rooster Character",
+     "price": 29
+    },
+    {
+     "name": "Gorilla Character",
+     "price": 49
+    },
+    {
+     "name": "Pig Character",
+     "price": 49
+    },
+    {
+     "name": "Pugdog Character",
+     "price": 49
+    },
+    {
+     "name": "Seal Character",
+     "price": 49
+    },
+    {
+     "name": "Limited Edition Santa",
+     "price": 29
+    },
+    {
+     "name": "Revive!",
+     "price": 9
+    },
+    {
+     "name": "1,000 Coins",
+     "price": 49
+    },
+    {
+     "name": "5,000 Coins",
+     "price": 199
+    },
+    {
+     "name": "20,000 Coins",
+     "price": 599
+    },
+    {
+     "name": "100 Gems",
+     "price": 49
+    },
+    {
+     "name": "500 Gems",
+     "price": 199
+    },
+    {
+     "name": "2,000 Gems",
+     "price": 599
+    },
+    {
+     "name": "Raft Pop",
+     "price": 9
+    },
+    {
+     "name": "Fling All",
+     "price": 160
+    },
+    {
+     "name": "Push Raft",
+     "price": 9
+    },
+    {
+     "name": "1 Lucky Wheel Spin",
+     "price": 19
+    },
+    {
+     "name": "5 Lucky Wheel Spins",
+     "price": 79
+    },
+    {
+     "name": "15 Lucky Wheel Spins",
+     "price": 199
+    },
+    {
+     "name": "50 Lucky Wheel Spins",
+     "price": 499
+    },
+    {
+     "name": "River Case",
+     "price": 9
+    },
+    {
+     "name": "Open Checkpoint",
+     "price": 19
+    },
+    {
+     "name": "Continue at Checkpoint",
+     "price": 9
+    },
+    {
+     "name": "Coral Case",
+     "price": 29
+    },
+    {
+     "name": "Jungle Case",
+     "price": 19
+    },
+    {
+     "name": "Pirate Case",
+     "price": 39
+    },
+    {
+     "name": "Ember Rock",
+     "price": 79
+    },
+    {
+     "name": "Aurora Case",
+     "price": 59
+    },
+    {
+     "name": "Honeycomb",
+     "price": 99
+    },
+    {
+     "name": "Neon Circuit",
+     "price": 119
+    },
+    {
+     "name": "Cosmic Drift",
+     "price": 129
+    },
+    {
+     "name": "67 Turbo",
+     "price": 167
+    },
+    {
+     "name": "Rainbow Blast",
+     "price": 49
+    },
+    {
+     "name": "Reverse Controls",
+     "price": 34
+    },
+    {
+     "name": "Jumpscare All",
+     "price": 49
+    },
+    {
+     "name": "Admin",
+     "price": 479
+    },
+    {
+     "name": "Revenge Kill",
+     "price": 9
+    },
+    {
+     "name": "More Hearts?",
+     "price": 19
+    },
+    {
+     "name": "Pro Pack",
+     "price": 49
+    },
+    {
+     "name": "+1 Heart",
+     "price": 9
+    },
+    {
+     "name": "+20 Hearts",
+     "price": 79
+    },
+    {
+     "name": "+50 Hearts",
+     "price": 149
+    },
+    {
+     "name": "+99 Hearts???",
+     "price": 199
+    },
+    {
+     "name": "Poop Burst",
+     "price": 29
+    },
+    {
+     "name": "Christmas Case",
+     "price": 49
+    },
+    {
+     "name": "Santa's Sleigh",
+     "price": 19
+    },
+    {
+     "name": "Christmas Season Premium",
+     "price": 9
+    },
+    {
+     "name": "Bear Character",
+     "price": 49
+    },
+    {
+     "name": "Bull Character",
+     "price": 49
+    },
+    {
+     "name": "Camel Character",
+     "price": 49
+    },
+    {
+     "name": "Rooster Character",
+     "price": 29
+    },
+    {
+     "name": "Gorilla Character",
+     "price": 49
+    },
+    {
+     "name": "Pig Character",
+     "price": 49
+    },
+    {
+     "name": "Pugdog Character",
+     "price": 49
+    },
+    {
+     "name": "Seal Character",
+     "price": 49
+    },
+    {
+     "name": "Limited Edition Santa",
+     "price": 29
+    },
+    {
+     "name": "Revive!",
+     "price": 9
+    },
+    {
+     "name": "1,000 Coins",
+     "price": 49
+    },
+    {
+     "name": "5,000 Coins",
+     "price": 199
+    },
+    {
+     "name": "20,000 Coins",
+     "price": 599
+    },
+    {
+     "name": "100 Gems",
+     "price": 49
+    },
+    {
+     "name": "500 Gems",
+     "price": 199
+    },
+    {
+     "name": "2,000 Gems",
+     "price": 599
+    },
+    {
+     "name": "Raft Pop",
+     "price": 9
+    },
+    {
+     "name": "Fling All",
+     "price": 160
+    },
+    {
+     "name": "Push Raft",
+     "price": 9
+    },
+    {
+     "name": "1 Lucky Wheel Spin",
+     "price": 19
+    },
+    {
+     "name": "5 Lucky Wheel Spins",
+     "price": 79
+    },
+    {
+     "name": "15 Lucky Wheel Spins",
+     "price": 199
+    },
+    {
+     "name": "50 Lucky Wheel Spins",
+     "price": 499
+    },
+    {
+     "name": "River Case",
+     "price": 9
+    },
+    {
+     "name": "Open Checkpoint",
+     "price": 19
+    },
+    {
+     "name": "Continue at Checkpoint",
+     "price": 9
+    },
+    {
+     "name": "Coral Case",
+     "price": 29
+    },
+    {
+     "name": "Jungle Case",
+     "price": 19
+    },
+    {
+     "name": "Pirate Case",
+     "price": 39
+    },
+    {
+     "name": "Ember Rock",
+     "price": 79
+    },
+    {
+     "name": "Aurora Case",
+     "price": 59
+    },
+    {
+     "name": "Honeycomb",
+     "price": 99
+    },
+    {
+     "name": "Neon Circuit",
+     "price": 119
+    },
+    {
+     "name": "Cosmic Drift",
+     "price": 129
+    },
+    {
+     "name": "67 Turbo",
+     "price": 167
+    },
+    {
+     "name": "Rainbow Blast",
+     "price": 49
+    },
+    {
+     "name": "Reverse Controls",
+     "price": 34
+    },
+    {
+     "name": "Jumpscare All",
+     "price": 49
+    },
+    {
+     "name": "Admin",
+     "price": 479
+    },
+    {
+     "name": "Revenge Kill",
+     "price": 9
+    },
+    {
+     "name": "More Hearts?",
+     "price": 19
+    },
+    {
+     "name": "Pro Pack",
+     "price": 49
+    },
+    {
+     "name": "+1 Heart",
+     "price": 9
+    },
+    {
+     "name": "+20 Hearts",
+     "price": 79
+    },
+    {
+     "name": "+50 Hearts",
+     "price": 149
+    },
+    {
+     "name": "+99 Hearts???",
+     "price": 199
+    },
+    {
+     "name": "Poop Burst",
+     "price": 29
+    },
+    {
+     "name": "Christmas Case",
+     "price": 49
+    },
+    {
+     "name": "Santa's Sleigh",
+     "price": 19
+    },
+    {
+     "name": "Christmas Season Premium",
+     "price": 9
+    },
+    {
+     "name": "Bear Character",
+     "price": 49
+    },
+    {
+     "name": "Bull Character",
+     "price": 49
+    },
+    {
+     "name": "Camel Character",
+     "price": 49
+    },
+    {
+     "name": "Rooster Character",
+     "price": 29
+    },
+    {
+     "name": "Gorilla Character",
+     "price": 49
+    },
+    {
+     "name": "Pig Character",
+     "price": 49
+    },
+    {
+     "name": "Pugdog Character",
+     "price": 49
+    },
+    {
+     "name": "Seal Character",
+     "price": 49
+    },
+    {
+     "name": "Limited Edition Santa",
+     "price": 29
+    },
+    {
+     "name": "Revive!",
+     "price": 9
+    },
+    {
+     "name": "1,000 Coins",
+     "price": 49
+    },
+    {
+     "name": "5,000 Coins",
+     "price": 199
+    },
+    {
+     "name": "20,000 Coins",
+     "price": 599
+    },
+    {
+     "name": "100 Gems",
+     "price": 49
+    },
+    {
+     "name": "500 Gems",
+     "price": 199
+    },
+    {
+     "name": "2,000 Gems",
+     "price": 599
+    },
+    {
+     "name": "Raft Pop",
+     "price": 9
+    },
+    {
+     "name": "Fling All",
+     "price": 160
+    },
+    {
+     "name": "Push Raft",
+     "price": 9
+    },
+    {
+     "name": "1 Lucky Wheel Spin",
+     "price": 19
+    },
+    {
+     "name": "5 Lucky Wheel Spins",
+     "price": 79
+    },
+    {
+     "name": "15 Lucky Wheel Spins",
+     "price": 199
+    },
+    {
+     "name": "50 Lucky Wheel Spins",
+     "price": 499
+    },
+    {
+     "name": "River Case",
+     "price": 9
+    },
+    {
+     "name": "Open Checkpoint",
+     "price": 19
+    },
+    {
+     "name": "Continue at Checkpoint",
+     "price": 9
+    },
+    {
+     "name": "Coral Case",
+     "price": 29
+    },
+    {
+     "name": "Jungle Case",
+     "price": 19
+    },
+    {
+     "name": "Pirate Case",
+     "price": 39
+    },
+    {
+     "name": "Ember Rock",
+     "price": 79
+    },
+    {
+     "name": "Aurora Case",
+     "price": 59
+    },
+    {
+     "name": "Honeycomb",
+     "price": 99
+    },
+    {
+     "name": "Neon Circuit",
+     "price": 119
+    },
+    {
+     "name": "Cosmic Drift",
+     "price": 129
+    },
+    {
+     "name": "67 Turbo",
+     "price": 167
+    },
+    {
+     "name": "Rainbow Blast",
+     "price": 49
+    },
+    {
+     "name": "Reverse Controls",
+     "price": 34
+    },
+    {
+     "name": "Jumpscare All",
+     "price": 49
+    },
+    {
+     "name": "Admin",
+     "price": 479
+    },
+    {
+     "name": "Revenge Kill",
+     "price": 9
+    },
+    {
+     "name": "More Hearts?",
+     "price": 19
+    },
+    {
+     "name": "Pro Pack",
+     "price": 49
+    },
+    {
+     "name": "+1 Heart",
+     "price": 9
+    },
+    {
+     "name": "+20 Hearts",
+     "price": 79
+    },
+    {
+     "name": "+50 Hearts",
+     "price": 149
+    },
+    {
+     "name": "+99 Hearts???",
+     "price": 199
+    },
+    {
+     "name": "Poop Burst",
+     "price": 29
+    },
+    {
+     "name": "Christmas Case",
+     "price": 49
+    },
+    {
+     "name": "Santa's Sleigh",
+     "price": 19
+    },
+    {
+     "name": "Christmas Season Premium",
+     "price": 9
+    },
+    {
+     "name": "Bear Character",
+     "price": 49
+    },
+    {
+     "name": "Bull Character",
+     "price": 49
+    },
+    {
+     "name": "Camel Character",
+     "price": 49
+    },
+    {
+     "name": "Rooster Character",
+     "price": 29
+    },
+    {
+     "name": "Gorilla Character",
+     "price": 49
+    },
+    {
+     "name": "Pig Character",
+     "price": 49
+    },
+    {
+     "name": "Pugdog Character",
+     "price": 49
+    },
+    {
+     "name": "Seal Character",
+     "price": 49
+    },
+    {
+     "name": "Limited Edition Santa",
+     "price": 29
+    },
+    {
+     "name": "Revive!",
+     "price": 9
+    },
+    {
+     "name": "1,000 Coins",
+     "price": 49
+    },
+    {
+     "name": "5,000 Coins",
+     "price": 199
+    },
+    {
+     "name": "20,000 Coins",
+     "price": 599
+    },
+    {
+     "name": "100 Gems",
+     "price": 49
+    },
+    {
+     "name": "500 Gems",
+     "price": 199
+    },
+    {
+     "name": "2,000 Gems",
+     "price": 599
+    },
+    {
+     "name": "Raft Pop",
+     "price": 9
+    },
+    {
+     "name": "Fling All",
+     "price": 160
+    },
+    {
+     "name": "Push Raft",
+     "price": 9
+    },
+    {
+     "name": "1 Lucky Wheel Spin",
+     "price": 19
+    },
+    {
+     "name": "5 Lucky Wheel Spins",
+     "price": 79
+    },
+    {
+     "name": "15 Lucky Wheel Spins",
+     "price": 199
+    },
+    {
+     "name": "50 Lucky Wheel Spins",
+     "price": 499
+    },
+    {
+     "name": "River Case",
+     "price": 9
+    },
+    {
+     "name": "Open Checkpoint",
+     "price": 19
+    },
+    {
+     "name": "Continue at Checkpoint",
+     "price": 9
+    },
+    {
+     "name": "Coral Case",
+     "price": 29
+    },
+    {
+     "name": "Jungle Case",
+     "price": 19
+    },
+    {
+     "name": "Pirate Case",
+     "price": 39
+    },
+    {
+     "name": "Ember Rock",
+     "price": 79
+    },
+    {
+     "name": "Aurora Case",
+     "price": 59
+    },
+    {
+     "name": "Honeycomb",
+     "price": 99
+    },
+    {
+     "name": "Neon Circuit",
+     "price": 119
+    },
+    {
+     "name": "Cosmic Drift",
+     "price": 129
+    },
+    {
+     "name": "67 Turbo",
+     "price": 167
+    },
+    {
+     "name": "Rainbow Blast",
+     "price": 49
+    },
+    {
+     "name": "Reverse Controls",
+     "price": 34
+    },
+    {
+     "name": "Jumpscare All",
+     "price": 49
+    },
+    {
+     "name": "Admin",
+     "price": 479
+    },
+    {
+     "name": "Revenge Kill",
+     "price": 9
+    },
+    {
+     "name": "More Hearts?",
+     "price": 19
+    },
+    {
+     "name": "Pro Pack",
+     "price": 49
+    },
+    {
+     "name": "+1 Heart",
+     "price": 9
+    },
+    {
+     "name": "+20 Hearts",
+     "price": 79
+    },
+    {
+     "name": "+50 Hearts",
+     "price": 149
+    },
+    {
+     "name": "+99 Hearts???",
+     "price": 199
+    },
+    {
+     "name": "Poop Burst",
+     "price": 29
+    },
+    {
+     "name": "Christmas Case",
+     "price": 49
+    },
+    {
+     "name": "Santa's Sleigh",
+     "price": 19
+    },
+    {
+     "name": "Christmas Season Premium",
+     "price": 9
+    },
+    {
+     "name": "Bear Character",
+     "price": 49
+    },
+    {
+     "name": "Bull Character",
+     "price": 49
+    },
+    {
+     "name": "Camel Character",
+     "price": 49
+    },
+    {
+     "name": "Rooster Character",
+     "price": 29
+    },
+    {
+     "name": "Gorilla Character",
+     "price": 49
+    },
+    {
+     "name": "Pig Character",
+     "price": 49
+    },
+    {
+     "name": "Pugdog Character",
+     "price": 49
+    },
+    {
+     "name": "Seal Character",
+     "price": 49
+    },
+    {
+     "name": "Limited Edition Santa",
+     "price": 29
+    },
+    {
+     "name": "Revive!",
+     "price": 9
+    },
+    {
+     "name": "1,000 Coins",
+     "price": 49
+    },
+    {
+     "name": "5,000 Coins",
+     "price": 199
+    },
+    {
+     "name": "20,000 Coins",
+     "price": 599
+    },
+    {
+     "name": "100 Gems",
+     "price": 49
+    },
+    {
+     "name": "500 Gems",
+     "price": 199
+    },
+    {
+     "name": "2,000 Gems",
+     "price": 599
+    },
+    {
+     "name": "Raft Pop",
+     "price": 9
+    },
+    {
+     "name": "Fling All",
+     "price": 160
+    },
+    {
+     "name": "Push Raft",
+     "price": 9
+    },
+    {
+     "name": "1 Lucky Wheel Spin",
+     "price": 19
+    },
+    {
+     "name": "5 Lucky Wheel Spins",
+     "price": 79
+    },
+    {
+     "name": "15 Lucky Wheel Spins",
+     "price": 199
+    },
+    {
+     "name": "50 Lucky Wheel Spins",
+     "price": 499
+    },
+    {
+     "name": "River Case",
+     "price": 9
+    },
+    {
+     "name": "Open Checkpoint",
+     "price": 19
+    },
+    {
+     "name": "Continue at Checkpoint",
+     "price": 9
+    },
+    {
+     "name": "Coral Case",
+     "price": 29
+    },
+    {
+     "name": "Jungle Case",
+     "price": 19
+    },
+    {
+     "name": "Pirate Case",
+     "price": 39
+    },
+    {
+     "name": "Ember Rock",
+     "price": 79
+    },
+    {
+     "name": "Aurora Case",
+     "price": 59
+    },
+    {
+     "name": "Honeycomb",
+     "price": 99
+    },
+    {
+     "name": "Neon Circuit",
+     "price": 119
+    },
+    {
+     "name": "Cosmic Drift",
+     "price": 129
+    },
+    {
+     "name": "67 Turbo",
+     "price": 167
+    },
+    {
+     "name": "Rainbow Blast",
+     "price": 49
+    },
+    {
+     "name": "Reverse Controls",
+     "price": 34
+    },
+    {
+     "name": "Jumpscare All",
+     "price": 49
+    },
+    {
+     "name": "Admin",
+     "price": 479
+    },
+    {
+     "name": "Revenge Kill",
+     "price": 9
+    },
+    {
+     "name": "More Hearts?",
+     "price": 19
+    },
+    {
+     "name": "Pro Pack",
+     "price": 49
+    },
+    {
+     "name": "+1 Heart",
+     "price": 9
+    },
+    {
+     "name": "+20 Hearts",
+     "price": 79
+    },
+    {
+     "name": "+50 Hearts",
+     "price": 149
+    },
+    {
+     "name": "+99 Hearts???",
+     "price": 199
+    },
+    {
+     "name": "Poop Burst",
+     "price": 29
+    },
+    {
+     "name": "Christmas Case",
+     "price": 49
+    },
+    {
+     "name": "Santa's Sleigh",
+     "price": 19
+    },
+    {
+     "name": "Christmas Season Premium",
+     "price": 9
+    },
+    {
+     "name": "Bear Character",
+     "price": 49
+    },
+    {
+     "name": "Bull Character",
+     "price": 49
+    },
+    {
+     "name": "Camel Character",
+     "price": 49
+    },
+    {
+     "name": "Rooster Character",
+     "price": 29
+    },
+    {
+     "name": "Gorilla Character",
+     "price": 49
+    },
+    {
+     "name": "Pig Character",
+     "price": 49
+    },
+    {
+     "name": "Pugdog Character",
+     "price": 49
+    },
+    {
+     "name": "Seal Character",
+     "price": 49
+    },
+    {
+     "name": "Limited Edition Santa",
+     "price": 29
+    },
+    {
+     "name": "Revive!",
+     "price": 9
+    },
+    {
+     "name": "1,000 Coins",
+     "price": 49
+    },
+    {
+     "name": "5,000 Coins",
+     "price": 199
+    },
+    {
+     "name": "20,000 Coins",
+     "price": 599
+    },
+    {
+     "name": "100 Gems",
+     "price": 49
+    },
+    {
+     "name": "500 Gems",
+     "price": 199
+    },
+    {
+     "name": "2,000 Gems",
+     "price": 599
+    },
+    {
+     "name": "Raft Pop",
+     "price": 9
+    },
+    {
+     "name": "Fling All",
+     "price": 160
+    },
+    {
+     "name": "Push Raft",
+     "price": 9
+    },
+    {
+     "name": "1 Lucky Wheel Spin",
+     "price": 19
+    },
+    {
+     "name": "5 Lucky Wheel Spins",
+     "price": 79
+    },
+    {
+     "name": "15 Lucky Wheel Spins",
+     "price": 199
+    },
+    {
+     "name": "50 Lucky Wheel Spins",
+     "price": 499
+    },
+    {
+     "name": "River Case",
+     "price": 9
+    },
+    {
+     "name": "Open Checkpoint",
+     "price": 19
+    },
+    {
+     "name": "Continue at Checkpoint",
+     "price": 9
+    },
+    {
+     "name": "Coral Case",
+     "price": 29
+    },
+    {
+     "name": "Jungle Case",
+     "price": 19
+    },
+    {
+     "name": "Pirate Case",
+     "price": 39
+    },
+    {
+     "name": "Ember Rock",
+     "price": 79
+    },
+    {
+     "name": "Aurora Case",
+     "price": 59
+    },
+    {
+     "name": "Honeycomb",
+     "price": 99
+    },
+    {
+     "name": "Neon Circuit",
+     "price": 119
+    },
+    {
+     "name": "Cosmic Drift",
+     "price": 129
+    },
+    {
+     "name": "67 Turbo",
+     "price": 167
+    },
+    {
+     "name": "Rainbow Blast",
+     "price": 49
+    },
+    {
+     "name": "Reverse Controls",
+     "price": 34
+    },
+    {
+     "name": "Jumpscare All",
+     "price": 49
+    },
+    {
+     "name": "Admin",
+     "price": 479
+    },
+    {
+     "name": "Revenge Kill",
+     "price": 9
+    },
+    {
+     "name": "More Hearts?",
+     "price": 19
+    },
+    {
+     "name": "Pro Pack",
+     "price": 49
+    },
+    {
+     "name": "+1 Heart",
+     "price": 9
+    },
+    {
+     "name": "+20 Hearts",
+     "price": 79
+    },
+    {
+     "name": "+50 Hearts",
+     "price": 149
+    },
+    {
+     "name": "+99 Hearts???",
+     "price": 199
+    },
+    {
+     "name": "Poop Burst",
+     "price": 29
+    },
+    {
+     "name": "Christmas Case",
+     "price": 49
+    },
+    {
+     "name": "Santa's Sleigh",
+     "price": 19
+    },
+    {
+     "name": "Christmas Season Premium",
+     "price": 9
+    },
+    {
+     "name": "Bear Character",
+     "price": 49
+    },
+    {
+     "name": "Bull Character",
+     "price": 49
+    },
+    {
+     "name": "Camel Character",
+     "price": 49
+    },
+    {
+     "name": "Rooster Character",
+     "price": 29
+    },
+    {
+     "name": "Gorilla Character",
+     "price": 49
+    },
+    {
+     "name": "Pig Character",
+     "price": 49
+    },
+    {
+     "name": "Pugdog Character",
+     "price": 49
+    },
+    {
+     "name": "Seal Character",
+     "price": 49
+    },
+    {
+     "name": "Limited Edition Santa",
+     "price": 29
+    }
+   ],
+   "badges": []
+  },
+  {
+   "universeId": 10777060991,
+   "name": "TROLL Hug Glass Bridge",
+   "charts": [
+    "up-and-coming#1"
+   ],
+   "genre": "Obby & Platformer",
+   "playing": 9533,
+   "visits": 8530214,
+   "favorites": 491215,
+   "likeRatio": 0.7570951585976627,
+   "maxPlayers": 40,
+   "ageDays": 25,
+   "updatedDaysAgo": 0,
+   "passes": [
+    {
+     "name": "Rainbow Carpet 🌈",
+     "price": 149
+    },
+    {
+     "name": "Ban Hammer",
+     "price": 79
+    },
+    {
+     "name": "Speed Coil",
+     "price": 40
+    },
+    {
+     "name": "Infinite Revives ∞",
+     "price": 40
+    },
+    {
+     "name": "Laser Gun ✨",
+     "price": 80
+    },
+    {
+     "name": "x2 Wins",
+     "price": 79
+    },
+    {
+     "name": "SLAP",
+     "price": 24
+    }
+   ],
+   "products": [
+    {
+     "name": "Escape",
+     "price": 5
+    },
+    {
+     "name": "Kill All 💀",
+     "price": 40
+    },
+    {
+     "name": "Skip To End",
+     "price": 19
+    },
+    {
+     "name": "Kill Player 💀💀💀",
+     "price": 16
+    },
+    {
+     "name": "Jail Player 😂",
+     "price": 20
+    },
+    {
+     "name": "Slap Player 😂",
+     "price": 12
+    },
+    {
+     "name": "Show Path",
+     "price": 9
+    },
+    {
+     "name": "Go Back",
+     "price": 9
+    },
+    {
+     "name": "$5,000",
+     "price": 8
+    },
+    {
+     "name": "$10,000",
+     "price": 16
+    },
+    {
+     "name": "$50,000",
+     "price": 49
+    },
+    {
+     "name": "$100,000",
+     "price": 99
+    },
+    {
+     "name": "$200,000",
+     "price": 149
+    },
+    {
+     "name": "Skip Timer 5:00",
+     "price": 9
+    },
+    {
+     "name": "Skip Timer 10:00",
+     "price": 16
+    },
+    {
+     "name": "Skip Timer 15:00",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer 20:00",
+     "price": 59
+    },
+    {
+     "name": "Skip Timer 30:00",
+     "price": 120
+    },
+    {
+     "name": "Speedy Shoes!",
+     "price": 19
+    },
+    {
+     "name": "Correct Tile Timer",
+     "price": 56
+    },
+    {
+     "name": "Incorrect Tile Timer",
+     "price": 40
+    },
+    {
+     "name": "Escape Jail",
+     "price": 3
+    },
+    {
+     "name": "Jail All 🚔",
+     "price": 60
+    },
+    {
+     "name": "Nuke All",
+     "price": 49
+    },
+    {
+     "name": "Fling All",
+     "price": 60
+    },
+    {
+     "name": "10 Escapes",
+     "price": 30
+    },
+    {
+     "name": "Headlock",
+     "price": 50
+    },
+    {
+     "name": "Horse Ride",
+     "price": 75
+    },
+    {
+     "name": "Piggyback",
+     "price": 50
+    },
+    {
+     "name": "IGNITE REVENGE🔥",
+     "price": 5
+    },
+    {
+     "name": "+1 Spin",
+     "price": 10
+    },
+    {
+     "name": "+10 Spin",
+     "price": 80
+    },
+    {
+     "name": "+5 Spin",
+     "price": 45
+    },
+    {
+     "name": "Blind All",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Void Slap]",
+     "price": 9
+    },
+    {
+     "name": "Skip To End!",
+     "price": 3
+    },
+    {
+     "name": "Freeze All",
+     "price": 39
+    },
+    {
+     "name": "Ignite All",
+     "price": 50
+    },
+    {
+     "name": "10 Wins",
+     "price": 50
+    },
+    {
+     "name": "Skip Timer [Princess Carry]",
+     "price": 19
+    },
+    {
+     "name": "Skip Timer [Piggyback]",
+     "price": 29
+    },
+    {
+     "name": "Skip Timer [Horse Ride]",
+     "price": 79
+    },
+    {
+     "name": "Skip Timer [Skateboard]",
+     "price": 99
+    },
+    {
+     "name": "Skip Timer [Electro Slap]",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Fire Slap]",
+     "price": 49
+    },
+    {
+     "name": "Skip Timer [Lasso]",
+     "price": 99
+    },
+    {
+     "name": "Skip Timer [Upside Down]",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Pet Claw]",
+     "price": 5
+    },
+    {
+     "name": "+1 Pet Claw Play",
+     "price": 3
+    },
+    {
+     "name": "Fire Crate",
+     "price": 9
+    },
+    {
+     "name": "Escape",
+     "price": 5
+    },
+    {
+     "name": "Kill All 💀",
+     "price": 40
+    },
+    {
+     "name": "Skip To End",
+     "price": 19
+    },
+    {
+     "name": "Kill Player 💀💀💀",
+     "price": 16
+    },
+    {
+     "name": "Jail Player 😂",
+     "price": 20
+    },
+    {
+     "name": "Slap Player 😂",
+     "price": 12
+    },
+    {
+     "name": "Show Path",
+     "price": 9
+    },
+    {
+     "name": "Go Back",
+     "price": 9
+    },
+    {
+     "name": "$5,000",
+     "price": 8
+    },
+    {
+     "name": "$10,000",
+     "price": 16
+    },
+    {
+     "name": "$50,000",
+     "price": 49
+    },
+    {
+     "name": "$100,000",
+     "price": 99
+    },
+    {
+     "name": "$200,000",
+     "price": 149
+    },
+    {
+     "name": "Skip Timer 5:00",
+     "price": 9
+    },
+    {
+     "name": "Skip Timer 10:00",
+     "price": 16
+    },
+    {
+     "name": "Skip Timer 15:00",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer 20:00",
+     "price": 59
+    },
+    {
+     "name": "Skip Timer 30:00",
+     "price": 120
+    },
+    {
+     "name": "Speedy Shoes!",
+     "price": 19
+    },
+    {
+     "name": "Correct Tile Timer",
+     "price": 56
+    },
+    {
+     "name": "Incorrect Tile Timer",
+     "price": 40
+    },
+    {
+     "name": "Escape Jail",
+     "price": 3
+    },
+    {
+     "name": "Jail All 🚔",
+     "price": 60
+    },
+    {
+     "name": "Nuke All",
+     "price": 49
+    },
+    {
+     "name": "Fling All",
+     "price": 60
+    },
+    {
+     "name": "10 Escapes",
+     "price": 30
+    },
+    {
+     "name": "Headlock",
+     "price": 50
+    },
+    {
+     "name": "Horse Ride",
+     "price": 75
+    },
+    {
+     "name": "Piggyback",
+     "price": 50
+    },
+    {
+     "name": "IGNITE REVENGE🔥",
+     "price": 5
+    },
+    {
+     "name": "+1 Spin",
+     "price": 10
+    },
+    {
+     "name": "+10 Spin",
+     "price": 80
+    },
+    {
+     "name": "+5 Spin",
+     "price": 45
+    },
+    {
+     "name": "Blind All",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Void Slap]",
+     "price": 9
+    },
+    {
+     "name": "Skip To End!",
+     "price": 3
+    },
+    {
+     "name": "Freeze All",
+     "price": 39
+    },
+    {
+     "name": "Ignite All",
+     "price": 50
+    },
+    {
+     "name": "10 Wins",
+     "price": 50
+    },
+    {
+     "name": "Skip Timer [Princess Carry]",
+     "price": 19
+    },
+    {
+     "name": "Skip Timer [Piggyback]",
+     "price": 29
+    },
+    {
+     "name": "Skip Timer [Horse Ride]",
+     "price": 79
+    },
+    {
+     "name": "Skip Timer [Skateboard]",
+     "price": 99
+    },
+    {
+     "name": "Skip Timer [Electro Slap]",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Fire Slap]",
+     "price": 49
+    },
+    {
+     "name": "Skip Timer [Lasso]",
+     "price": 99
+    },
+    {
+     "name": "Skip Timer [Upside Down]",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Pet Claw]",
+     "price": 5
+    },
+    {
+     "name": "+1 Pet Claw Play",
+     "price": 3
+    },
+    {
+     "name": "Fire Crate",
+     "price": 9
+    },
+    {
+     "name": "Escape",
+     "price": 5
+    },
+    {
+     "name": "Kill All 💀",
+     "price": 40
+    },
+    {
+     "name": "Skip To End",
+     "price": 19
+    },
+    {
+     "name": "Kill Player 💀💀💀",
+     "price": 16
+    },
+    {
+     "name": "Jail Player 😂",
+     "price": 20
+    },
+    {
+     "name": "Slap Player 😂",
+     "price": 12
+    },
+    {
+     "name": "Show Path",
+     "price": 9
+    },
+    {
+     "name": "Go Back",
+     "price": 9
+    },
+    {
+     "name": "$5,000",
+     "price": 8
+    },
+    {
+     "name": "$10,000",
+     "price": 16
+    },
+    {
+     "name": "$50,000",
+     "price": 49
+    },
+    {
+     "name": "$100,000",
+     "price": 99
+    },
+    {
+     "name": "$200,000",
+     "price": 149
+    },
+    {
+     "name": "Skip Timer 5:00",
+     "price": 9
+    },
+    {
+     "name": "Skip Timer 10:00",
+     "price": 16
+    },
+    {
+     "name": "Skip Timer 15:00",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer 20:00",
+     "price": 59
+    },
+    {
+     "name": "Skip Timer 30:00",
+     "price": 120
+    },
+    {
+     "name": "Speedy Shoes!",
+     "price": 19
+    },
+    {
+     "name": "Correct Tile Timer",
+     "price": 56
+    },
+    {
+     "name": "Incorrect Tile Timer",
+     "price": 40
+    },
+    {
+     "name": "Escape Jail",
+     "price": 3
+    },
+    {
+     "name": "Jail All 🚔",
+     "price": 60
+    },
+    {
+     "name": "Nuke All",
+     "price": 49
+    },
+    {
+     "name": "Fling All",
+     "price": 60
+    },
+    {
+     "name": "10 Escapes",
+     "price": 30
+    },
+    {
+     "name": "Headlock",
+     "price": 50
+    },
+    {
+     "name": "Horse Ride",
+     "price": 75
+    },
+    {
+     "name": "Piggyback",
+     "price": 50
+    },
+    {
+     "name": "IGNITE REVENGE🔥",
+     "price": 5
+    },
+    {
+     "name": "+1 Spin",
+     "price": 10
+    },
+    {
+     "name": "+10 Spin",
+     "price": 80
+    },
+    {
+     "name": "+5 Spin",
+     "price": 45
+    },
+    {
+     "name": "Blind All",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Void Slap]",
+     "price": 9
+    },
+    {
+     "name": "Skip To End!",
+     "price": 3
+    },
+    {
+     "name": "Freeze All",
+     "price": 39
+    },
+    {
+     "name": "Ignite All",
+     "price": 50
+    },
+    {
+     "name": "10 Wins",
+     "price": 50
+    },
+    {
+     "name": "Skip Timer [Princess Carry]",
+     "price": 19
+    },
+    {
+     "name": "Skip Timer [Piggyback]",
+     "price": 29
+    },
+    {
+     "name": "Skip Timer [Horse Ride]",
+     "price": 79
+    },
+    {
+     "name": "Skip Timer [Skateboard]",
+     "price": 99
+    },
+    {
+     "name": "Skip Timer [Electro Slap]",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Fire Slap]",
+     "price": 49
+    },
+    {
+     "name": "Skip Timer [Lasso]",
+     "price": 99
+    },
+    {
+     "name": "Skip Timer [Upside Down]",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Pet Claw]",
+     "price": 5
+    },
+    {
+     "name": "+1 Pet Claw Play",
+     "price": 3
+    },
+    {
+     "name": "Fire Crate",
+     "price": 9
+    },
+    {
+     "name": "Escape",
+     "price": 5
+    },
+    {
+     "name": "Kill All 💀",
+     "price": 40
+    },
+    {
+     "name": "Skip To End",
+     "price": 19
+    },
+    {
+     "name": "Kill Player 💀💀💀",
+     "price": 16
+    },
+    {
+     "name": "Jail Player 😂",
+     "price": 20
+    },
+    {
+     "name": "Slap Player 😂",
+     "price": 12
+    },
+    {
+     "name": "Show Path",
+     "price": 9
+    },
+    {
+     "name": "Go Back",
+     "price": 9
+    },
+    {
+     "name": "$5,000",
+     "price": 8
+    },
+    {
+     "name": "$10,000",
+     "price": 16
+    },
+    {
+     "name": "$50,000",
+     "price": 49
+    },
+    {
+     "name": "$100,000",
+     "price": 99
+    },
+    {
+     "name": "$200,000",
+     "price": 149
+    },
+    {
+     "name": "Skip Timer 5:00",
+     "price": 9
+    },
+    {
+     "name": "Skip Timer 10:00",
+     "price": 16
+    },
+    {
+     "name": "Skip Timer 15:00",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer 20:00",
+     "price": 59
+    },
+    {
+     "name": "Skip Timer 30:00",
+     "price": 120
+    },
+    {
+     "name": "Speedy Shoes!",
+     "price": 19
+    },
+    {
+     "name": "Correct Tile Timer",
+     "price": 56
+    },
+    {
+     "name": "Incorrect Tile Timer",
+     "price": 40
+    },
+    {
+     "name": "Escape Jail",
+     "price": 3
+    },
+    {
+     "name": "Jail All 🚔",
+     "price": 60
+    },
+    {
+     "name": "Nuke All",
+     "price": 49
+    },
+    {
+     "name": "Fling All",
+     "price": 60
+    },
+    {
+     "name": "10 Escapes",
+     "price": 30
+    },
+    {
+     "name": "Headlock",
+     "price": 50
+    },
+    {
+     "name": "Horse Ride",
+     "price": 75
+    },
+    {
+     "name": "Piggyback",
+     "price": 50
+    },
+    {
+     "name": "IGNITE REVENGE🔥",
+     "price": 5
+    },
+    {
+     "name": "+1 Spin",
+     "price": 10
+    },
+    {
+     "name": "+10 Spin",
+     "price": 80
+    },
+    {
+     "name": "+5 Spin",
+     "price": 45
+    },
+    {
+     "name": "Blind All",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Void Slap]",
+     "price": 9
+    },
+    {
+     "name": "Skip To End!",
+     "price": 3
+    },
+    {
+     "name": "Freeze All",
+     "price": 39
+    },
+    {
+     "name": "Ignite All",
+     "price": 50
+    },
+    {
+     "name": "10 Wins",
+     "price": 50
+    },
+    {
+     "name": "Skip Timer [Princess Carry]",
+     "price": 19
+    },
+    {
+     "name": "Skip Timer [Piggyback]",
+     "price": 29
+    },
+    {
+     "name": "Skip Timer [Horse Ride]",
+     "price": 79
+    },
+    {
+     "name": "Skip Timer [Skateboard]",
+     "price": 99
+    },
+    {
+     "name": "Skip Timer [Electro Slap]",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Fire Slap]",
+     "price": 49
+    },
+    {
+     "name": "Skip Timer [Lasso]",
+     "price": 99
+    },
+    {
+     "name": "Skip Timer [Upside Down]",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Pet Claw]",
+     "price": 5
+    },
+    {
+     "name": "+1 Pet Claw Play",
+     "price": 3
+    },
+    {
+     "name": "Fire Crate",
+     "price": 9
+    },
+    {
+     "name": "Escape",
+     "price": 5
+    },
+    {
+     "name": "Kill All 💀",
+     "price": 40
+    },
+    {
+     "name": "Skip To End",
+     "price": 19
+    },
+    {
+     "name": "Kill Player 💀💀💀",
+     "price": 16
+    },
+    {
+     "name": "Jail Player 😂",
+     "price": 20
+    },
+    {
+     "name": "Slap Player 😂",
+     "price": 12
+    },
+    {
+     "name": "Show Path",
+     "price": 9
+    },
+    {
+     "name": "Go Back",
+     "price": 9
+    },
+    {
+     "name": "$5,000",
+     "price": 8
+    },
+    {
+     "name": "$10,000",
+     "price": 16
+    },
+    {
+     "name": "$50,000",
+     "price": 49
+    },
+    {
+     "name": "$100,000",
+     "price": 99
+    },
+    {
+     "name": "$200,000",
+     "price": 149
+    },
+    {
+     "name": "Skip Timer 5:00",
+     "price": 9
+    },
+    {
+     "name": "Skip Timer 10:00",
+     "price": 16
+    },
+    {
+     "name": "Skip Timer 15:00",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer 20:00",
+     "price": 59
+    },
+    {
+     "name": "Skip Timer 30:00",
+     "price": 120
+    },
+    {
+     "name": "Speedy Shoes!",
+     "price": 19
+    },
+    {
+     "name": "Correct Tile Timer",
+     "price": 56
+    },
+    {
+     "name": "Incorrect Tile Timer",
+     "price": 40
+    },
+    {
+     "name": "Escape Jail",
+     "price": 3
+    },
+    {
+     "name": "Jail All 🚔",
+     "price": 60
+    },
+    {
+     "name": "Nuke All",
+     "price": 49
+    },
+    {
+     "name": "Fling All",
+     "price": 60
+    },
+    {
+     "name": "10 Escapes",
+     "price": 30
+    },
+    {
+     "name": "Headlock",
+     "price": 50
+    },
+    {
+     "name": "Horse Ride",
+     "price": 75
+    },
+    {
+     "name": "Piggyback",
+     "price": 50
+    },
+    {
+     "name": "IGNITE REVENGE🔥",
+     "price": 5
+    },
+    {
+     "name": "+1 Spin",
+     "price": 10
+    },
+    {
+     "name": "+10 Spin",
+     "price": 80
+    },
+    {
+     "name": "+5 Spin",
+     "price": 45
+    },
+    {
+     "name": "Blind All",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Void Slap]",
+     "price": 9
+    },
+    {
+     "name": "Skip To End!",
+     "price": 3
+    },
+    {
+     "name": "Freeze All",
+     "price": 39
+    },
+    {
+     "name": "Ignite All",
+     "price": 50
+    },
+    {
+     "name": "10 Wins",
+     "price": 50
+    },
+    {
+     "name": "Skip Timer [Princess Carry]",
+     "price": 19
+    },
+    {
+     "name": "Skip Timer [Piggyback]",
+     "price": 29
+    },
+    {
+     "name": "Skip Timer [Horse Ride]",
+     "price": 79
+    },
+    {
+     "name": "Skip Timer [Skateboard]",
+     "price": 99
+    },
+    {
+     "name": "Skip Timer [Electro Slap]",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Fire Slap]",
+     "price": 49
+    },
+    {
+     "name": "Skip Timer [Lasso]",
+     "price": 99
+    },
+    {
+     "name": "Skip Timer [Upside Down]",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Pet Claw]",
+     "price": 5
+    },
+    {
+     "name": "+1 Pet Claw Play",
+     "price": 3
+    },
+    {
+     "name": "Fire Crate",
+     "price": 9
+    },
+    {
+     "name": "Escape",
+     "price": 5
+    },
+    {
+     "name": "Kill All 💀",
+     "price": 40
+    },
+    {
+     "name": "Skip To End",
+     "price": 19
+    },
+    {
+     "name": "Kill Player 💀💀💀",
+     "price": 16
+    },
+    {
+     "name": "Jail Player 😂",
+     "price": 20
+    },
+    {
+     "name": "Slap Player 😂",
+     "price": 12
+    },
+    {
+     "name": "Show Path",
+     "price": 9
+    },
+    {
+     "name": "Go Back",
+     "price": 9
+    },
+    {
+     "name": "$5,000",
+     "price": 8
+    },
+    {
+     "name": "$10,000",
+     "price": 16
+    },
+    {
+     "name": "$50,000",
+     "price": 49
+    },
+    {
+     "name": "$100,000",
+     "price": 99
+    },
+    {
+     "name": "$200,000",
+     "price": 149
+    },
+    {
+     "name": "Skip Timer 5:00",
+     "price": 9
+    },
+    {
+     "name": "Skip Timer 10:00",
+     "price": 16
+    },
+    {
+     "name": "Skip Timer 15:00",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer 20:00",
+     "price": 59
+    },
+    {
+     "name": "Skip Timer 30:00",
+     "price": 120
+    },
+    {
+     "name": "Speedy Shoes!",
+     "price": 19
+    },
+    {
+     "name": "Correct Tile Timer",
+     "price": 56
+    },
+    {
+     "name": "Incorrect Tile Timer",
+     "price": 40
+    },
+    {
+     "name": "Escape Jail",
+     "price": 3
+    },
+    {
+     "name": "Jail All 🚔",
+     "price": 60
+    },
+    {
+     "name": "Nuke All",
+     "price": 49
+    },
+    {
+     "name": "Fling All",
+     "price": 60
+    },
+    {
+     "name": "10 Escapes",
+     "price": 30
+    },
+    {
+     "name": "Headlock",
+     "price": 50
+    },
+    {
+     "name": "Horse Ride",
+     "price": 75
+    },
+    {
+     "name": "Piggyback",
+     "price": 50
+    },
+    {
+     "name": "IGNITE REVENGE🔥",
+     "price": 5
+    },
+    {
+     "name": "+1 Spin",
+     "price": 10
+    },
+    {
+     "name": "+10 Spin",
+     "price": 80
+    },
+    {
+     "name": "+5 Spin",
+     "price": 45
+    },
+    {
+     "name": "Blind All",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Void Slap]",
+     "price": 9
+    },
+    {
+     "name": "Skip To End!",
+     "price": 3
+    },
+    {
+     "name": "Freeze All",
+     "price": 39
+    },
+    {
+     "name": "Ignite All",
+     "price": 50
+    },
+    {
+     "name": "10 Wins",
+     "price": 50
+    },
+    {
+     "name": "Skip Timer [Princess Carry]",
+     "price": 19
+    },
+    {
+     "name": "Skip Timer [Piggyback]",
+     "price": 29
+    },
+    {
+     "name": "Skip Timer [Horse Ride]",
+     "price": 79
+    },
+    {
+     "name": "Skip Timer [Skateboard]",
+     "price": 99
+    },
+    {
+     "name": "Skip Timer [Electro Slap]",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Fire Slap]",
+     "price": 49
+    },
+    {
+     "name": "Skip Timer [Lasso]",
+     "price": 99
+    },
+    {
+     "name": "Skip Timer [Upside Down]",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Pet Claw]",
+     "price": 5
+    },
+    {
+     "name": "+1 Pet Claw Play",
+     "price": 3
+    },
+    {
+     "name": "Fire Crate",
+     "price": 9
+    },
+    {
+     "name": "Escape",
+     "price": 5
+    },
+    {
+     "name": "Kill All 💀",
+     "price": 40
+    },
+    {
+     "name": "Skip To End",
+     "price": 19
+    },
+    {
+     "name": "Kill Player 💀💀💀",
+     "price": 16
+    },
+    {
+     "name": "Jail Player 😂",
+     "price": 20
+    },
+    {
+     "name": "Slap Player 😂",
+     "price": 12
+    },
+    {
+     "name": "Show Path",
+     "price": 9
+    },
+    {
+     "name": "Go Back",
+     "price": 9
+    },
+    {
+     "name": "$5,000",
+     "price": 8
+    },
+    {
+     "name": "$10,000",
+     "price": 16
+    },
+    {
+     "name": "$50,000",
+     "price": 49
+    },
+    {
+     "name": "$100,000",
+     "price": 99
+    },
+    {
+     "name": "$200,000",
+     "price": 149
+    },
+    {
+     "name": "Skip Timer 5:00",
+     "price": 9
+    },
+    {
+     "name": "Skip Timer 10:00",
+     "price": 16
+    },
+    {
+     "name": "Skip Timer 15:00",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer 20:00",
+     "price": 59
+    },
+    {
+     "name": "Skip Timer 30:00",
+     "price": 120
+    },
+    {
+     "name": "Speedy Shoes!",
+     "price": 19
+    },
+    {
+     "name": "Correct Tile Timer",
+     "price": 56
+    },
+    {
+     "name": "Incorrect Tile Timer",
+     "price": 40
+    },
+    {
+     "name": "Escape Jail",
+     "price": 3
+    },
+    {
+     "name": "Jail All 🚔",
+     "price": 60
+    },
+    {
+     "name": "Nuke All",
+     "price": 49
+    },
+    {
+     "name": "Fling All",
+     "price": 60
+    },
+    {
+     "name": "10 Escapes",
+     "price": 30
+    },
+    {
+     "name": "Headlock",
+     "price": 50
+    },
+    {
+     "name": "Horse Ride",
+     "price": 75
+    },
+    {
+     "name": "Piggyback",
+     "price": 50
+    },
+    {
+     "name": "IGNITE REVENGE🔥",
+     "price": 5
+    },
+    {
+     "name": "+1 Spin",
+     "price": 10
+    },
+    {
+     "name": "+10 Spin",
+     "price": 80
+    },
+    {
+     "name": "+5 Spin",
+     "price": 45
+    },
+    {
+     "name": "Blind All",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Void Slap]",
+     "price": 9
+    },
+    {
+     "name": "Skip To End!",
+     "price": 3
+    },
+    {
+     "name": "Freeze All",
+     "price": 39
+    },
+    {
+     "name": "Ignite All",
+     "price": 50
+    },
+    {
+     "name": "10 Wins",
+     "price": 50
+    },
+    {
+     "name": "Skip Timer [Princess Carry]",
+     "price": 19
+    },
+    {
+     "name": "Skip Timer [Piggyback]",
+     "price": 29
+    },
+    {
+     "name": "Skip Timer [Horse Ride]",
+     "price": 79
+    },
+    {
+     "name": "Skip Timer [Skateboard]",
+     "price": 99
+    },
+    {
+     "name": "Skip Timer [Electro Slap]",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Fire Slap]",
+     "price": 49
+    },
+    {
+     "name": "Skip Timer [Lasso]",
+     "price": 99
+    },
+    {
+     "name": "Skip Timer [Upside Down]",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Pet Claw]",
+     "price": 5
+    },
+    {
+     "name": "+1 Pet Claw Play",
+     "price": 3
+    },
+    {
+     "name": "Fire Crate",
+     "price": 9
+    },
+    {
+     "name": "Escape",
+     "price": 5
+    },
+    {
+     "name": "Kill All 💀",
+     "price": 40
+    },
+    {
+     "name": "Skip To End",
+     "price": 19
+    },
+    {
+     "name": "Kill Player 💀💀💀",
+     "price": 16
+    },
+    {
+     "name": "Jail Player 😂",
+     "price": 20
+    },
+    {
+     "name": "Slap Player 😂",
+     "price": 12
+    },
+    {
+     "name": "Show Path",
+     "price": 9
+    },
+    {
+     "name": "Go Back",
+     "price": 9
+    },
+    {
+     "name": "$5,000",
+     "price": 8
+    },
+    {
+     "name": "$10,000",
+     "price": 16
+    },
+    {
+     "name": "$50,000",
+     "price": 49
+    },
+    {
+     "name": "$100,000",
+     "price": 99
+    },
+    {
+     "name": "$200,000",
+     "price": 149
+    },
+    {
+     "name": "Skip Timer 5:00",
+     "price": 9
+    },
+    {
+     "name": "Skip Timer 10:00",
+     "price": 16
+    },
+    {
+     "name": "Skip Timer 15:00",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer 20:00",
+     "price": 59
+    },
+    {
+     "name": "Skip Timer 30:00",
+     "price": 120
+    },
+    {
+     "name": "Speedy Shoes!",
+     "price": 19
+    },
+    {
+     "name": "Correct Tile Timer",
+     "price": 56
+    },
+    {
+     "name": "Incorrect Tile Timer",
+     "price": 40
+    },
+    {
+     "name": "Escape Jail",
+     "price": 3
+    },
+    {
+     "name": "Jail All 🚔",
+     "price": 60
+    },
+    {
+     "name": "Nuke All",
+     "price": 49
+    },
+    {
+     "name": "Fling All",
+     "price": 60
+    },
+    {
+     "name": "10 Escapes",
+     "price": 30
+    },
+    {
+     "name": "Headlock",
+     "price": 50
+    },
+    {
+     "name": "Horse Ride",
+     "price": 75
+    },
+    {
+     "name": "Piggyback",
+     "price": 50
+    },
+    {
+     "name": "IGNITE REVENGE🔥",
+     "price": 5
+    },
+    {
+     "name": "+1 Spin",
+     "price": 10
+    },
+    {
+     "name": "+10 Spin",
+     "price": 80
+    },
+    {
+     "name": "+5 Spin",
+     "price": 45
+    },
+    {
+     "name": "Blind All",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Void Slap]",
+     "price": 9
+    },
+    {
+     "name": "Skip To End!",
+     "price": 3
+    },
+    {
+     "name": "Freeze All",
+     "price": 39
+    },
+    {
+     "name": "Ignite All",
+     "price": 50
+    },
+    {
+     "name": "10 Wins",
+     "price": 50
+    },
+    {
+     "name": "Skip Timer [Princess Carry]",
+     "price": 19
+    },
+    {
+     "name": "Skip Timer [Piggyback]",
+     "price": 29
+    },
+    {
+     "name": "Skip Timer [Horse Ride]",
+     "price": 79
+    },
+    {
+     "name": "Skip Timer [Skateboard]",
+     "price": 99
+    },
+    {
+     "name": "Skip Timer [Electro Slap]",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Fire Slap]",
+     "price": 49
+    },
+    {
+     "name": "Skip Timer [Lasso]",
+     "price": 99
+    },
+    {
+     "name": "Skip Timer [Upside Down]",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Pet Claw]",
+     "price": 5
+    },
+    {
+     "name": "+1 Pet Claw Play",
+     "price": 3
+    },
+    {
+     "name": "Fire Crate",
+     "price": 9
+    },
+    {
+     "name": "Escape",
+     "price": 5
+    },
+    {
+     "name": "Kill All 💀",
+     "price": 40
+    },
+    {
+     "name": "Skip To End",
+     "price": 19
+    },
+    {
+     "name": "Kill Player 💀💀💀",
+     "price": 16
+    },
+    {
+     "name": "Jail Player 😂",
+     "price": 20
+    },
+    {
+     "name": "Slap Player 😂",
+     "price": 12
+    },
+    {
+     "name": "Show Path",
+     "price": 9
+    },
+    {
+     "name": "Go Back",
+     "price": 9
+    },
+    {
+     "name": "$5,000",
+     "price": 8
+    },
+    {
+     "name": "$10,000",
+     "price": 16
+    },
+    {
+     "name": "$50,000",
+     "price": 49
+    },
+    {
+     "name": "$100,000",
+     "price": 99
+    },
+    {
+     "name": "$200,000",
+     "price": 149
+    },
+    {
+     "name": "Skip Timer 5:00",
+     "price": 9
+    },
+    {
+     "name": "Skip Timer 10:00",
+     "price": 16
+    },
+    {
+     "name": "Skip Timer 15:00",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer 20:00",
+     "price": 59
+    },
+    {
+     "name": "Skip Timer 30:00",
+     "price": 120
+    },
+    {
+     "name": "Speedy Shoes!",
+     "price": 19
+    },
+    {
+     "name": "Correct Tile Timer",
+     "price": 56
+    },
+    {
+     "name": "Incorrect Tile Timer",
+     "price": 40
+    },
+    {
+     "name": "Escape Jail",
+     "price": 3
+    },
+    {
+     "name": "Jail All 🚔",
+     "price": 60
+    },
+    {
+     "name": "Nuke All",
+     "price": 49
+    },
+    {
+     "name": "Fling All",
+     "price": 60
+    },
+    {
+     "name": "10 Escapes",
+     "price": 30
+    },
+    {
+     "name": "Headlock",
+     "price": 50
+    },
+    {
+     "name": "Horse Ride",
+     "price": 75
+    },
+    {
+     "name": "Piggyback",
+     "price": 50
+    },
+    {
+     "name": "IGNITE REVENGE🔥",
+     "price": 5
+    },
+    {
+     "name": "+1 Spin",
+     "price": 10
+    },
+    {
+     "name": "+10 Spin",
+     "price": 80
+    },
+    {
+     "name": "+5 Spin",
+     "price": 45
+    },
+    {
+     "name": "Blind All",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Void Slap]",
+     "price": 9
+    },
+    {
+     "name": "Skip To End!",
+     "price": 3
+    },
+    {
+     "name": "Freeze All",
+     "price": 39
+    },
+    {
+     "name": "Ignite All",
+     "price": 50
+    },
+    {
+     "name": "10 Wins",
+     "price": 50
+    },
+    {
+     "name": "Skip Timer [Princess Carry]",
+     "price": 19
+    },
+    {
+     "name": "Skip Timer [Piggyback]",
+     "price": 29
+    },
+    {
+     "name": "Skip Timer [Horse Ride]",
+     "price": 79
+    },
+    {
+     "name": "Skip Timer [Skateboard]",
+     "price": 99
+    },
+    {
+     "name": "Skip Timer [Electro Slap]",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Fire Slap]",
+     "price": 49
+    },
+    {
+     "name": "Skip Timer [Lasso]",
+     "price": 99
+    },
+    {
+     "name": "Skip Timer [Upside Down]",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Pet Claw]",
+     "price": 5
+    },
+    {
+     "name": "+1 Pet Claw Play",
+     "price": 3
+    },
+    {
+     "name": "Fire Crate",
+     "price": 9
+    },
+    {
+     "name": "Escape",
+     "price": 5
+    },
+    {
+     "name": "Kill All 💀",
+     "price": 40
+    },
+    {
+     "name": "Skip To End",
+     "price": 19
+    },
+    {
+     "name": "Kill Player 💀💀💀",
+     "price": 16
+    },
+    {
+     "name": "Jail Player 😂",
+     "price": 20
+    },
+    {
+     "name": "Slap Player 😂",
+     "price": 12
+    },
+    {
+     "name": "Show Path",
+     "price": 9
+    },
+    {
+     "name": "Go Back",
+     "price": 9
+    },
+    {
+     "name": "$5,000",
+     "price": 8
+    },
+    {
+     "name": "$10,000",
+     "price": 16
+    },
+    {
+     "name": "$50,000",
+     "price": 49
+    },
+    {
+     "name": "$100,000",
+     "price": 99
+    },
+    {
+     "name": "$200,000",
+     "price": 149
+    },
+    {
+     "name": "Skip Timer 5:00",
+     "price": 9
+    },
+    {
+     "name": "Skip Timer 10:00",
+     "price": 16
+    },
+    {
+     "name": "Skip Timer 15:00",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer 20:00",
+     "price": 59
+    },
+    {
+     "name": "Skip Timer 30:00",
+     "price": 120
+    },
+    {
+     "name": "Speedy Shoes!",
+     "price": 19
+    },
+    {
+     "name": "Correct Tile Timer",
+     "price": 56
+    },
+    {
+     "name": "Incorrect Tile Timer",
+     "price": 40
+    },
+    {
+     "name": "Escape Jail",
+     "price": 3
+    },
+    {
+     "name": "Jail All 🚔",
+     "price": 60
+    },
+    {
+     "name": "Nuke All",
+     "price": 49
+    },
+    {
+     "name": "Fling All",
+     "price": 60
+    },
+    {
+     "name": "10 Escapes",
+     "price": 30
+    },
+    {
+     "name": "Headlock",
+     "price": 50
+    },
+    {
+     "name": "Horse Ride",
+     "price": 75
+    },
+    {
+     "name": "Piggyback",
+     "price": 50
+    },
+    {
+     "name": "IGNITE REVENGE🔥",
+     "price": 5
+    },
+    {
+     "name": "+1 Spin",
+     "price": 10
+    },
+    {
+     "name": "+10 Spin",
+     "price": 80
+    },
+    {
+     "name": "+5 Spin",
+     "price": 45
+    },
+    {
+     "name": "Blind All",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Void Slap]",
+     "price": 9
+    },
+    {
+     "name": "Skip To End!",
+     "price": 3
+    },
+    {
+     "name": "Freeze All",
+     "price": 39
+    },
+    {
+     "name": "Ignite All",
+     "price": 50
+    },
+    {
+     "name": "10 Wins",
+     "price": 50
+    },
+    {
+     "name": "Skip Timer [Princess Carry]",
+     "price": 19
+    },
+    {
+     "name": "Skip Timer [Piggyback]",
+     "price": 29
+    },
+    {
+     "name": "Skip Timer [Horse Ride]",
+     "price": 79
+    },
+    {
+     "name": "Skip Timer [Skateboard]",
+     "price": 99
+    },
+    {
+     "name": "Skip Timer [Electro Slap]",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Fire Slap]",
+     "price": 49
+    },
+    {
+     "name": "Skip Timer [Lasso]",
+     "price": 99
+    },
+    {
+     "name": "Skip Timer [Upside Down]",
+     "price": 39
+    },
+    {
+     "name": "Skip Timer [Pet Claw]",
+     "price": 5
+    },
+    {
+     "name": "+1 Pet Claw Play",
+     "price": 3
+    },
+    {
+     "name": "Fire Crate",
+     "price": 9
+    }
+   ],
+   "badges": []
+  }
+ ]
+}
