@@ -1,0 +1,83 @@
+{
+  "name": "Blox Tower",
+  "genre": "obby",
+  "pitch": "Climb a spiral tower of 24 stages over a lava sea: jumps, kill stripes, spinners, movers, vanishing glass, trusses and bounce pads. Coins along the way buy a trail, faster shoes and higher jumps, or skip a stage.",
+  "place": {
+    "placeId": 91008117937038,
+    "universeId": 10782941759
+  },
+  "build": "ServerScriptService.Game.Map",
+  "shot": {
+    "camera": [
+      150,
+      120,
+      150
+    ],
+    "lookAt": [
+      40,
+      60,
+      0
+    ]
+  },
+  "loop": [
+    "Spawn in the lobby and walk to pad 1",
+    "Clear a stage (a riser and an obstacle) to reach the next pad, which saves progress",
+    "Collect coins on the way; spend them in the shop or on a skip",
+    "Touch the gold at the top: a win, confetti, back to the lobby"
+  ],
+  "systems": [
+    {
+      "id": "map",
+      "files": [
+        "src/server/Map.luau"
+      ],
+      "kit": [
+        "KitServer.Obby",
+        "KitServer.Build"
+      ],
+      "brief": "The tower layout: lobby island, stages from Config, finish. Built in Edit by npm run build."
+    },
+    {
+      "id": "progress",
+      "files": [
+        "src/server/Main.server.luau"
+      ],
+      "kit": [
+        "KitServer.Data",
+        "KitServer.Behaviors",
+        "KitServer.Leaderstats"
+      ],
+      "brief": "Checkpoints, coins, finish, skip, respawn, shop purchases; data mirrored to Player attributes."
+    },
+    {
+      "id": "hud",
+      "files": [
+        "src/client/Hud.luau",
+        "src/client/Shop.luau",
+        "src/client/Ambience.luau"
+      ],
+      "kit": [
+        "KitClient.Ui",
+        "KitClient.Fx"
+      ],
+      "brief": "Stage card, counters, buttons, shop panel, toasts and banners, zone lighting."
+    }
+  ],
+  "models": [
+    "trophy",
+    "coin",
+    "flag",
+    "tree",
+    "rock",
+    "mushroom",
+    "flowers",
+    "spire",
+    "furnace",
+    "cloud",
+    "balloon",
+    "crystals",
+    "stall",
+    "chest",
+    "guide"
+  ]
+}
