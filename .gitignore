@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+captures/
+*.rbxl.lock
+*.rbxlx.lock
+.env
+.tools/
+
+# Research downloads: other people's media and code, for reference only
+research/**/media/
+research/**/videos/**/*.mp4
+research/repos/

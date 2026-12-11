@@ -1,0 +1,25 @@
+{
+  "name": "__TITLE__",
+  "genre": "",
+  "pitch": "",
+  "place": {
+    "placeId": 0,
+    "universeId": 0
+  },
+  "build": "ServerScriptService.Game.Map",
+  "shot": {
+    "camera": [
+      60,
+      50,
+      60
+    ],
+    "lookAt": [
+      0,
+      0,
+      0
+    ]
+  },
+  "loop": [],
+  "systems": [],
+  "models": []
+}

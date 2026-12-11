@@ -1,0 +1,12 @@
+{
+  "name": "sync-fixture",
+  "tree": {
+    "$className": "DataModel",
+    "ServerStorage": {
+      "Nested": {
+        "$className": "Folder",
+        "SyncFixture": { "$path": "src" }
+      }
+    }
+  }
+}

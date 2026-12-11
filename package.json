@@ -1,0 +1,25 @@
+{
+  "name": "bloxkit",
+  "private": true,
+  "type": "module",
+  "description": "Roblox games made with Claude: code and maps as files, pushed into Studio and playtested over its MCP server.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup": "sh tools/setup.sh",
+    "check": "node tools/check.mjs",
+    "format": ".tools/stylua lib games tools/checks tools/templates",
+    "test": "node tools/test.mjs",
+    "test:tools": "node --test tools/*.test.mjs",
+    "studio": "node tools/studio.mjs",
+    "sync": "node tools/sync.mjs",
+    "build": "node tools/build.mjs",
+    "models": "node tools/models.mjs",
+    "playtest": "node tools/playtest.mjs",
+    "device": "node tools/device.mjs",
+    "verify": "node tools/verify.mjs",
+    "new": "node tools/new.mjs",
+    "research": "NODE_USE_ENV_PROXY=1 node tools/research.mjs"
+  }
+}

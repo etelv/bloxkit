@@ -1,0 +1,20 @@
+{
+  "name": "__NAME__",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Kit": { "$path": "../../lib/shared" },
+      "KitClient": { "$path": "../../lib/client" },
+      "Game": { "$path": "src/shared" }
+    },
+    "ServerScriptService": {
+      "KitServer": { "$path": "../../lib/server" },
+      "Game": { "$path": "src/server" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Game": { "$path": "src/client" }
+      }
+    }
+  }
+}
