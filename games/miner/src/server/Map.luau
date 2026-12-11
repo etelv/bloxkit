@@ -1,4 +1,5 @@
--- Builds Blox Miner into Workspace.Map from Config: the lobby (spawn, sell pad, upgrade stand), then the zones
+-- Builds Blox Miner into Workspace.Map from Config: the lobby (spawn, sell pad, upgrade stand; generated models
+-- from models/library.json where they're made, parts where not), then the zones
 -- in a row along +Z, each a walled pit of ore joined to the next by a short corridor. Zones after the first are
 -- closed by a Gate (a force-field wall with an UnlockZone prompt and a sign with the zone's name and price);
 -- their walls carry an invisible barrier above the low visible wall, so the gate is the only way in.
@@ -219,57 +220,72 @@ local function buildLobby(map: Model)
 	Build.label(pad, "SELL 💰", { color = Color3.fromRGB(90, 60, 10) })
 	Build.billboard(pad, "SELL", "Step on to sell your ore", Vector2.new(14, 5)).StudsOffset = Vector3.new(0, 7, 0)
 
-	-- Upgrade stand: a counter facing the spawn, with a pickaxe on it and an awning.
+	-- Upgrade stand: the market stall model (models/library.json) facing the spawn, with an invisible tagged
+	-- counter in front for the prompt, the sign and the guide. Without the model, a counter, awning and pickaxe
+	-- built from parts.
 	local standAt = Config.upgradeStand
 	local facing = CFrame.lookAt(standAt, Vector3.new(spawnAt.X, standAt.Y, spawnAt.Z))
 	local stand = Build.model("UpgradeStand", lobby)
-	local counter = Build.part({
-		Name = "Counter",
-		Size = Vector3.new(8, 3.5, 3),
-		CFrame = facing * CFrame.new(0, 1.75, 0),
-		Color = Color3.fromRGB(150, 100, 60),
-		Material = Enum.Material.WoodPlanks,
-		Tags = { TAG.UpgradeStand },
-		Parent = stand,
-	})
-	Build.prompt(counter, "OpenUpgrades", "Upgrades", "Pickaxe & Backpack")
-	Build.billboard(counter, "UPGRADES", "Press E", Vector2.new(14, 5)).StudsOffset = Vector3.new(0, 9, 0)
-	for _, side in { -1, 1 } do
+	local stall = Models.place("stall", facing, { height = 10, parent = stand, collide = true })
+	local counter
+	if stall then
+		counter = invisible({
+			Name = "Counter",
+			Size = Vector3.new(8, 3.5, 3),
+			CFrame = facing * CFrame.new(0, 1.75, -4.5),
+			CanCollide = false,
+			Tags = { TAG.UpgradeStand },
+			Parent = stand,
+		})
+	else
+		counter = Build.part({
+			Name = "Counter",
+			Size = Vector3.new(8, 3.5, 3),
+			CFrame = facing * CFrame.new(0, 1.75, 0),
+			Color = Color3.fromRGB(150, 100, 60),
+			Material = Enum.Material.WoodPlanks,
+			Tags = { TAG.UpgradeStand },
+			Parent = stand,
+		})
+		for _, side in { -1, 1 } do
+			Build.part({
+				Name = "Post",
+				Size = Vector3.new(0.75, 8, 0.75),
+				CFrame = facing * CFrame.new(side * 3.6, 4, 2),
+				Color = Color3.fromRGB(110, 74, 44),
+				Material = Enum.Material.Wood,
+				Parent = stand,
+			})
+		end
 		Build.part({
-			Name = "Post",
-			Size = Vector3.new(0.75, 8, 0.75),
-			CFrame = facing * CFrame.new(side * 3.6, 4, 2),
-			Color = Color3.fromRGB(110, 74, 44),
+			Name = "Awning",
+			Size = Vector3.new(9.5, 0.5, 5),
+			CFrame = facing * CFrame.new(0, 8.2, 0.75) * CFrame.Angles(math.rad(-12), 0, 0),
+			Color = Color3.fromRGB(220, 70, 60),
+			Material = Enum.Material.Fabric,
+			Parent = stand,
+		})
+		Build.part({
+			Name = "PickHandle",
+			Size = Vector3.new(0.4, 0.4, 3.2),
+			CFrame = facing * CFrame.new(-1.5, 3.7, 0) * CFrame.Angles(0, math.rad(30), 0),
+			Color = Color3.fromRGB(120, 80, 45),
 			Material = Enum.Material.Wood,
+			CanCollide = false,
+			Parent = stand,
+		})
+		Build.part({
+			Name = "PickHead",
+			Size = Vector3.new(2.6, 0.5, 0.5),
+			CFrame = facing * CFrame.new(-1.5, 3.7, 0) * CFrame.Angles(0, math.rad(30), 0) * CFrame.new(0, 0, -1.4),
+			Color = Color3.fromRGB(170, 175, 185),
+			Material = Enum.Material.Metal,
+			CanCollide = false,
 			Parent = stand,
 		})
 	end
-	Build.part({
-		Name = "Awning",
-		Size = Vector3.new(9.5, 0.5, 5),
-		CFrame = facing * CFrame.new(0, 8.2, 0.75) * CFrame.Angles(math.rad(-12), 0, 0),
-		Color = Color3.fromRGB(220, 70, 60),
-		Material = Enum.Material.Fabric,
-		Parent = stand,
-	})
-	Build.part({
-		Name = "PickHandle",
-		Size = Vector3.new(0.4, 0.4, 3.2),
-		CFrame = facing * CFrame.new(-1.5, 3.7, 0) * CFrame.Angles(0, math.rad(30), 0),
-		Color = Color3.fromRGB(120, 80, 45),
-		Material = Enum.Material.Wood,
-		CanCollide = false,
-		Parent = stand,
-	})
-	Build.part({
-		Name = "PickHead",
-		Size = Vector3.new(2.6, 0.5, 0.5),
-		CFrame = facing * CFrame.new(-1.5, 3.7, 0) * CFrame.Angles(0, math.rad(30), 0) * CFrame.new(0, 0, -1.4),
-		Color = Color3.fromRGB(170, 175, 185),
-		Material = Enum.Material.Metal,
-		CanCollide = false,
-		Parent = stand,
-	})
+	Build.prompt(counter, "OpenUpgrades", "Upgrades", "Pickaxe & Backpack")
+	Build.billboard(counter, "UPGRADES", "Press E", Vector2.new(14, 5)).StudsOffset = Vector3.new(0, 9, 0)
 
 	local title = invisible({
 		Name = "Title",
@@ -295,7 +311,60 @@ local function buildLobby(map: Model)
 			Vector3.new(48, 0, 176),
 		}
 	do
-		Build.tree(p, rng:NextNumber(10, 14), Color3.fromHSV(rng:NextNumber(0.25, 0.36), 0.6, 0.72), lobby)
+		local turn = CFrame.Angles(0, rng:NextNumber(0, math.pi * 2), 0)
+		if
+			not Models.place(
+				"tree",
+				CFrame.new(p) * turn,
+				{ height = rng:NextNumber(11, 15), parent = lobby, collide = true }
+			)
+		then
+			Build.tree(p, rng:NextNumber(10, 14), Color3.fromHSV(rng:NextNumber(0.25, 0.36), 0.6, 0.72), lobby)
+		end
+	end
+
+	-- Around the sell pad: a treasure chest beside it and a furnace behind it, where the ore "goes".
+	local sellFacing = spawnAt - Config.sellPad
+	Models.place(
+		"chest",
+		CFrame.lookAt(
+			Config.sellPad + Vector3.new(7.5, 0, -5),
+			Config.sellPad + Vector3.new(7.5, 0, -5) + sellFacing * Vector3.new(1, 0, 1)
+		),
+		{ height = 3.6, parent = lobby, collide = true }
+	)
+	Models.place(
+		"furnace",
+		CFrame.lookAt(
+			Config.sellPad + Vector3.new(11, 0, 4),
+			Config.sellPad + Vector3.new(11, 0, 4) + sellFacing * Vector3.new(1, 0, 1)
+		),
+		{ height = 9, parent = lobby, collide = true }
+	)
+
+	-- Boulders, bushes and toadstools along the lobby's edge and the zones' outer walls (decoration only).
+	for _, d in
+		{
+			{ "rock", Vector3.new(-26, 0, -26), 3.5 },
+			{ "flowers", Vector3.new(-20, 0, -28), 2.4 },
+			{ "rock", Vector3.new(28, 0, -24), 3 },
+			{ "flowers", Vector3.new(22, 0, -27), 2.2 },
+			{ "mushroom", Vector3.new(-40, 0, -6), 6 },
+			{ "flowers", Vector3.new(40, 0, -4), 2.6 },
+			{ "rock", Vector3.new(-38, 0, 34), 3.2 },
+			{ "rock", Vector3.new(38, 0, 44), 3.6 },
+			{ "mushroom", Vector3.new(40, 0, 96), 5 },
+			{ "rock", Vector3.new(-38, 0, 104), 3 },
+			{ "crystals", Vector3.new(-37, 0, 166), 5 },
+			{ "crystals", Vector3.new(37, 0, 182), 6 },
+			{ "crystals", Vector3.new(-37, 0, 198), 4.5 },
+		}
+	do
+		Models.place(d[1], CFrame.new(d[2]) * CFrame.Angles(0, rng:NextNumber(0, math.pi * 2), 0), {
+			height = d[3],
+			parent = lobby,
+			collide = true,
+		})
 	end
 end
 

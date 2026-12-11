@@ -23,6 +23,8 @@ local Parts = require(ReplicatedStorage.Kit.Parts)
 local Data = require(ServerScriptService.KitServer.Data)
 local Behaviors = require(ServerScriptService.KitServer.Behaviors)
 local Economy = require(ServerScriptService.KitServer.Economy)
+local Funnel = require(ServerScriptService.KitServer.Funnel)
+local Passes = require(ServerScriptService.KitServer.Passes)
 local Config = require(ReplicatedStorage.Game.Config)
 
 local Mine = {}
@@ -147,6 +149,7 @@ function Mine.hit(player: Player, ore: any): (boolean, string, number?)
 	local damage = math.max(Economy.value("power", Economy.level(player, "power")), 1)
 	local hp = math.max((health[part] or maxHp) - damage, 0)
 	hitEvent:FireClient(player, part, hp, maxHp)
+	Funnel.step(player, "First hit")
 	if hp > 0 then
 		health[part] = hp
 		return true, "hit", hp
@@ -166,16 +169,21 @@ function Mine.hit(player: Player, ore: any): (boolean, string, number?)
 	end)
 	-- The ore part rides along after the documented (ore id, value), so the client can pop the number on it.
 	minedEvent:FireClient(player, info.id, info.value, part)
+	Funnel.step(player, "First ore")
 	return true, "mined", 0
 end
 
--- Sells the whole backpack. Returns how many ore and coins (0, 0 if it was empty).
+-- Sells the whole backpack (VIP gets Config.vipSellBonus more, rounded down). Returns how many ore and coins (0, 0
+-- if it was empty).
 function Mine.sell(player: Player): (number, number)
 	local data = Data.get(player)
 	if not data then
 		return 0, 0
 	end
 	local count, value = data.backpack.count, data.backpack.value
+	if Passes.has(player, "vip") then
+		value = math.floor(value * Config.vipSellBonus)
+	end
 	if count <= 0 then
 		local now = os.clock()
 		if not lastEmpty[player] or now - lastEmpty[player] >= EMPTY_EVERY then
@@ -195,6 +203,7 @@ function Mine.sell(player: Player): (number, number)
 		d.backpack = { count = 0, value = 0 }
 	end)
 	soldEvent:FireClient(player, count, value)
+	Funnel.step(player, "First sale")
 	return count, value
 end
 

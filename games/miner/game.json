@@ -83,5 +83,14 @@
       "brief": "Mining.luau: clicking or tapping an Ore part (a raycast from the pointer, or the touch position) within Config.reach fires Mine with that part; holding the button keeps mining at the cooldown. On Hit: shake the ore a little, a small burst in its colour, a floating damage number. On Mined: a pop and '+value' rising from the ore. Gates: for every Gate part whose Zone is in the player's Zones attribute, turn off CanCollide and make it faint on this client (characters move on their own client, so this lets them through); watch the attribute. Hud.luau: top left a coins counter (Numbers.format); a backpack bar (count / Capacity, turning red when full) with a 'Full! Go sell' hint; toasts for Full, Sold ('Sold 12 ore for 340 coins'), Notify. Upgrades.luau: a Ui.modal panel opened by the UpgradeStand's OpenUpgrades prompt and a HUD button: one card per upgrade in Config.upgrades (icon, name, current value, cost via the same formula as Economy, which lives on the server, so compute it from Config), Buy calls the Buy remote and toasts the answer. Unlock prompts (UnlockZone, attribute Zone on the gate) call Unlock and toast. Lay UI out for 1100x620 (Ui.screen scales it) and keep text at 20px or more so it stays readable on phones; on touch screens keep buttons out of the bottom-left and bottom-right thirds. The check (tests/hud.client.luau): the HUD exists, the backpack bar reads the attributes, the upgrades panel opens and lists every upgrade."
     }
   ],
-  "models": []
+  "models": [
+    "stall",
+    "chest",
+    "furnace",
+    "tree",
+    "rock",
+    "flowers",
+    "mushroom",
+    "crystals"
+  ]
 }

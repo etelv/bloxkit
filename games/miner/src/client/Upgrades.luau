@@ -15,6 +15,7 @@ local Numbers = require(ReplicatedStorage.Kit.Numbers)
 local Theme = require(ReplicatedStorage.Kit.Theme)
 local Ui = require(ReplicatedStorage.KitClient.Ui)
 local Fx = require(ReplicatedStorage.KitClient.Fx)
+local Juice = require(ReplicatedStorage.KitClient.Juice)
 local Config = require(ReplicatedStorage.Game.Config)
 
 local Upgrades = {}
@@ -241,8 +242,7 @@ local function unlock(prompt: ProximityPrompt)
 		return
 	end
 	if ok then
-		Ui.banner(zone.name:upper(), tostring(message or "Unlocked!"), Theme.good)
-		Fx.confetti(90)
+		Juice.reward(zone.name:upper(), "is open! ⛏️", Theme.good, 2.8)
 		Fx.sound(Fx.sounds.ping, 0.5, 1.1)
 	else
 		Ui.toast(tostring(message or "Can't open that yet"), Theme.bad)

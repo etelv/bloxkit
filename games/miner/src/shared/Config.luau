@@ -3,7 +3,28 @@
 return {
 	dataStore = "BloxMiner_v1",
 	-- What Data saves per player (a new field reaches existing players at its default). Only Data.update changes it.
-	data = { coins = 0, backpack = { count = 0, value = 0 }, levels = { power = 1, capacity = 1 }, zones = { 1 } },
+	data = {
+		coins = 0,
+		backpack = { count = 0, value = 0 },
+		levels = { power = 1, capacity = 1 },
+		zones = { 1 },
+		daily = { day = 0, streak = 0 }, -- KitServer.Daily
+		funnel = 0, -- onboarding steps logged (KitServer.Funnel)
+	},
+
+	-- Game passes by name: their ids from the Creator Dashboard (Michele makes them; agents never do). 0 hides the
+	-- offer. VIP: recommended R$249, the VIP median of simulators in research/benchmarks/2026-12-11-simulation.md
+	-- (R$375 across all genres in 2026-12-11.md); we'd keep about R$174.
+	passes = { vip = 0 },
+	vipSellBonus = 1.25, -- VIP sells ore for this much more (a guess to test)
+
+	-- Daily reward, coins by streak day (day 7 and on: the last). Day 1 is about one early backpack, day 7 opens
+	-- Copper Caves. A guess to test against how long players take to reach the caves.
+	dailyRewards = { 25, 40, 60, 80, 100, 150, 250 },
+
+	-- The first session, as funnel steps (KitServer.Funnel, logged in this order) and what the guide points at.
+	onboarding = { "Joined", "First hit", "First ore", "First sale", "First upgrade", "Copper Caves" },
+	hintAfter = 11, -- seconds without a hit before the "tap a rock" hint (Roblox's onboarding example)
 
 	-- Where things are. Zones run along +Z from the spawn, each a walled pit; a gate wall stands at the near
 	-- edge of every zone after the first.

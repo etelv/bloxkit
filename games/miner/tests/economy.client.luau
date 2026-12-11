@@ -4,6 +4,7 @@
 local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local Config = require(ReplicatedStorage.Game.Config)
+local Check = require(ReplicatedStorage.Kit.Check)
 local Curves = require(ReplicatedStorage.Kit.Curves)
 
 local player = Players.LocalPlayer
@@ -54,20 +55,37 @@ if player:GetAttribute(statName) ~= stat + Config.upgrades[pick].step then
 end
 table.insert(log, ("bought %s level %d for %d"):format(pick, level + 1, cost(pick, level)))
 
--- Without enough coins it's refused, and nothing changes.
-local poorCoins = player:GetAttribute("Coins")
+-- Without enough coins it's refused, and nothing changes. Earlier checks (the daily reward) may have left plenty,
+-- so keep buying the cheapest upgrade until one costs more than what's left.
+local function levelOf(id: string): number
+	return player:GetAttribute(if id == "power" then "PowerLevel" else "CapacityLevel")
+end
 local dear
-for id in Config.upgrades do
-	local l = player:GetAttribute(if id == "power" then "PowerLevel" else "CapacityLevel")
-	if cost(id, l) > poorCoins then
-		dear = id
+for _ = 1, 30 do
+	local poor, cheapest = player:GetAttribute("Coins"), nil
+	for id in Config.upgrades do
+		if cost(id, levelOf(id)) > poor then
+			dear = id
+		elseif not cheapest or cost(id, levelOf(id)) < cost(cheapest, levelOf(cheapest)) then
+			cheapest = id
+		end
 	end
-end
-if dear then
-	local refused = buy:InvokeServer(dear)
-	if refused or player:GetAttribute("Coins") ~= poorCoins then
-		return "FAIL bought " .. dear .. " without enough coins"
+	if dear or not cheapest then
+		break
 	end
-	table.insert(log, "refused when short")
+	local before = levelOf(cheapest)
+	buy:InvokeServer(cheapest)
+	Check.waitFor(function()
+		return levelOf(cheapest) > before
+	end, 2)
 end
+if not dear then
+	return "FAIL never ran short of coins to test a refused purchase"
+end
+local poorCoins = player:GetAttribute("Coins")
+local refused = buy:InvokeServer(dear)
+if refused or player:GetAttribute("Coins") ~= poorCoins then
+	return "FAIL bought " .. dear .. " without enough coins"
+end
+table.insert(log, "refused when short")
 return "PASS " .. table.concat(log, ", ")

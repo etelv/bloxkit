@@ -1,8 +1,10 @@
 -- The HUD: coins and the backpack bar top left (from the Player attributes Main mirrors), the Upgrades button top
--- right, and toasts for Full, Sold and Notify. Builds the upgrades panel too.
+-- right with the daily reward (when it's ready) and VIP (while the pass is for sale and not owned) under it, and
+-- toasts for Full, Sold and Notify. Builds the upgrades panel too.
 --   Hud.start()   once, from Main.client
 -- Names a check can find in PlayerGui.Hud: Coins (pill, its label "Label"), Backpack (card: Count, Bar.Fill),
--- Hint (the "Full! Go sell" pill), UpgradesButton.
+-- Hint (the "Full! Go sell" pill), UpgradesButton, DailyButton, VipButton.
+local MarketplaceService = game:GetService("MarketplaceService")
 local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
@@ -11,6 +13,8 @@ local Numbers = require(ReplicatedStorage.Kit.Numbers)
 local Theme = require(ReplicatedStorage.Kit.Theme)
 local Ui = require(ReplicatedStorage.KitClient.Ui)
 local Fx = require(ReplicatedStorage.KitClient.Fx)
+local Juice = require(ReplicatedStorage.KitClient.Juice)
+local Config = require(ReplicatedStorage.Game.Config)
 local Upgrades = require(script.Parent.Upgrades)
 
 local Hud = {}
@@ -69,7 +73,7 @@ function Hud.start()
 	})
 
 	-- Upgrades, top right (clear of the thumbstick and jump button on phones, and of the toasts top centre).
-	Ui.button({
+	local upgradesButton = Ui.button({
 		Name = "UpgradesButton",
 		Text = "🛒 Upgrades",
 		Color = Theme.info,
@@ -82,7 +86,76 @@ function Hud.start()
 		end,
 		Parent = gui,
 	})
+	Juice.depth(upgradesButton)
+	Juice.shine(upgradesButton)
 	Upgrades.build(gui)
+
+	-- The daily reward, under Upgrades while it's ready (KitServer.Daily: a new UTC day since the last claim).
+	local claiming = false
+	local daily: TextButton
+	daily = Ui.button({
+		Name = "DailyButton",
+		Text = "💰 Daily reward",
+		Color = Theme.good,
+		AnchorPoint = Vector2.new(1, 0),
+		Position = UDim2.new(1, -16, 0, 80),
+		Size = UDim2.fromOffset(190, 52),
+		TextSize = 22,
+		Visible = false,
+		OnClick = function()
+			if claiming then
+				return
+			end
+			claiming = true
+			local ok, reward, streak = Net.func("ClaimDaily"):InvokeServer()
+			claiming = false
+			if ok then
+				Juice.reward("DAILY REWARD", ("Day %d · +%s 💰"):format(streak, Numbers.format(reward)), Theme.good)
+				Juice.fly("💰", 10, daily.AbsolutePosition + daily.AbsoluteSize / 2, coinPill)
+				Fx.sound(Fx.sounds.ping, 0.5, 1.3)
+			else
+				Ui.toast(tostring(reward))
+			end
+		end,
+		Parent = gui,
+	})
+	Juice.depth(daily)
+	Juice.shine(daily, 2)
+	Juice.attention(daily) -- only moves while it's showing
+	task.spawn(function()
+		while gui.Parent do
+			local today = math.floor(workspace:GetServerTimeNow() / 86400)
+			local ready = player:GetAttribute("DailyDay") ~= nil and today > attr("DailyDay", 0)
+			if ready and not daily.Visible then
+				Ui.pop(daily)
+			end
+			daily.Visible = ready
+			task.wait(1)
+		end
+	end)
+
+	-- VIP, while the pass has an id and the player doesn't have it. Roblox shows the price and handles the rest.
+	local vip = Ui.button({
+		Name = "VipButton",
+		Text = "🏆 VIP",
+		Color = Theme.gold,
+		AnchorPoint = Vector2.new(1, 0),
+		Position = UDim2.new(1, -16, 0, 144),
+		Size = UDim2.fromOffset(190, 52),
+		TextSize = 22,
+		Visible = false,
+		OnClick = function()
+			MarketplaceService:PromptGamePassPurchase(player, Config.passes.vip)
+		end,
+		Parent = gui,
+	})
+	Juice.rainbow(vip)
+	Juice.shine(vip)
+	local function refreshVip()
+		vip.Visible = Config.passes.vip ~= 0 and player:GetAttribute("Pass_vip") ~= true
+	end
+	player:GetAttributeChangedSignal("Pass_vip"):Connect(refreshVip)
+	refreshVip()
 
 	-- Coins count up to the new balance rather than jumping.
 	local counter = Ui.new("NumberValue", { Value = attr("Coins", 0) })
@@ -131,6 +204,7 @@ function Hud.start()
 		if os.clock() - lastFull > 4 then
 			lastFull = os.clock()
 			Ui.toast("Backpack full! Sell it at the pad", Theme.bad)
+			Fx.sound(Fx.sounds.ping, 0.4, 0.6)
 		end
 	end)
 
@@ -146,6 +220,19 @@ function Hud.start()
 		local root = player.Character and player.Character:FindFirstChild("HumanoidRootPart") :: BasePart?
 		if root then
 			Fx.burst(root.Position, Theme.gold, 40)
+			Juice.fly("💰", math.clamp(tonumber(count) or 1, 3, 12), root.Position, coinPill)
+		end
+		-- The moment VIP means something: what it would have added to this sale (roblox-game-design: offers at
+		-- natural moments, not on join). Only while the pass is for sale and they don't have it.
+		if vip.Visible then
+			local extra = math.floor((tonumber(coins) or 0) * Config.vipSellBonus) - (tonumber(coins) or 0)
+			if extra > 0 then
+				task.delay(1.2, function()
+					Ui.toast(("🏆 VIP would have paid +%s more"):format(Numbers.format(extra)), Theme.gold, 3.5)
+					local stop = Juice.attention(vip)
+					task.delay(6, stop)
+				end)
+			end
 		end
 	end)
 

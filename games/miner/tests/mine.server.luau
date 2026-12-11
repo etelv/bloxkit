@@ -262,4 +262,35 @@ if attr("Coins") ~= coins + worth then
 	return ("FAIL selling %d ore worth %d gave %d coins"):format(ore, worth, attr("Coins") - coins)
 end
 table.insert(log, ("sold %d ore for %d"):format(ore, worth))
+
+-- VIP (KitServer.Passes, set through its Studio hook as if Roblox said so) sells for Config.vipSellBonus more,
+-- and the perk goes when the pass does.
+local setPass = ServerStorage:FindFirstChild("KitHooks") and ServerStorage.KitHooks:FindFirstChild("SetPass")
+if not setPass then
+	return "FAIL no ServerStorage.KitHooks.SetPass (did Main call Passes.start?)"
+end
+if setPass:Invoke(player, "vip", true) ~= true or player:GetAttribute("Pass_vip") ~= true then
+	return "FAIL VIP didn't turn on"
+end
+-- Enough ore that the bonus shows after rounding down (worth 8 sells for 10).
+while attr("BackpackValue") < 8 do
+	local vipOre = nextOre()
+	if not vipOre or not mineOne(vipOre) then
+		return "FAIL couldn't mine ore to sell as VIP"
+	end
+end
+coins, worth = attr("Coins"), attr("BackpackValue")
+if not sell() then
+	return "FAIL the sell pad didn't empty the backpack as VIP"
+end
+local expected = math.floor(worth * Config.vipSellBonus)
+if attr("Coins") ~= coins + expected then
+	return ("FAIL VIP sold ore worth %d for %d, expected %d"):format(worth, attr("Coins") - coins, expected)
+end
+setPass:Invoke(player, "vip", false)
+if player:GetAttribute("Pass_vip") ~= false then
+	return "FAIL VIP stayed on after the pass went"
+end
+setPass:Invoke(player, "vip", nil)
+table.insert(log, ("VIP sold %d worth for %d"):format(worth, expected))
 return "PASS " .. table.concat(log, ", ")
