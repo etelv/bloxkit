@@ -2,7 +2,12 @@
 
 Make Roblox games with AI coding agents (Claude Code, Codex, Cursor, Copilot, Gemini CLI…): each game's code and map live here as Luau files, and small tools push them into Roblox Studio, build the map, and playtest it through Studio's built-in MCP server. No plugins to install.
 
-Two games so far. **Blox Miner** (`games/miner`) is a mining simulator: ores, a backpack, a sell pad, upgrades and gated zones. The first game is **Blox Tower** (`games/tower`): a 24-stage obby spiralling up over a lava sea, with three zones, moving platforms, spinners, vanishing glass, trusses and bounce pads, coins, a shop and saved progress. Its props, coins, trophy and Gus the lobby guide (with his wave) were made by Studio's AI generators through `npm run models`, and each zone has its own music.
+No real games yet. `games/` holds two **test games** that exercise the kit and the tools end to end; they're for proving things work, not for release:
+
+- **Blox Tower** (`games/tower`), an obby test: moving platforms, spinners, vanishing glass, bounce pads, coins, a shop, a Robux skip, saved progress, generated models and zone music.
+- **Blox Miner** (`games/miner`), a simulator test: ores, a backpack, a sell pad, upgrades, gated zones, a VIP pass, a daily reward, a first-minute guide and the flashy UI.
+
+When a real game starts, it gets its own folder in `games/` and its own place.
 
 ## Setup
 
