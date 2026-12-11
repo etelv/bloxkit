@@ -1,0 +1,87 @@
+{
+  "name": "Blox Miner",
+  "genre": "simulator",
+  "pitch": "Mine glowing ores in three walled zones, fill your backpack, sell at the pad, and spend the coins on a stronger pickaxe, a bigger backpack and the gates to deeper zones.",
+  "place": {
+    "placeId": 0,
+    "universeId": 0
+  },
+  "build": "ServerScriptService.Game.Map",
+  "shot": {
+    "camera": [
+      70,
+      60,
+      -30
+    ],
+    "lookAt": [
+      0,
+      0,
+      80
+    ]
+  },
+  "loop": [
+    "Click (or tap) an ore within reach to hit it; it breaks after enough hits and goes in your backpack",
+    "When the backpack is full, walk onto the sell pad: ore becomes coins",
+    "Spend coins on the pickaxe (more damage per hit) and the backpack (holds more)",
+    "Unlock the next zone's gate for richer ores"
+  ],
+  "contract": {
+    "data": "The data template is Config.data (coins, backpack { count, value }, levels { power, capacity }, zones). Only Data.update changes it.",
+    "attributes": "Main mirrors data onto the Player: Coins, BackpackCount, BackpackValue, Capacity, Power, PowerLevel, CapacityLevel, Zones (\"1,2\").",
+    "remotes": "Made by Main at startup (Net): Mine (event, client to server: the ore part), Hit (event, server to client: ore, hp, maxHp), Mined (event, server to client: ore id, value), Full (event, server to client), Sold (event, server to client: count, coins), Notify (event, server to client: text), Buy (function: upgrade id -> ok, message), Unlock (function: zone id -> ok, message).",
+    "tags": "Ore (a part; attributes Ore = ore id, Zone, MaxHealth), Gate (a part blocking a zone; attribute Zone; a ProximityPrompt named UnlockZone), SellPad (a part), UpgradeStand (a part with a ProximityPrompt named OpenUpgrades)."
+  },
+  "systems": [
+    {
+      "id": "economy",
+      "files": [
+        "lib/shared/Numbers.luau",
+        "lib/server/Economy.luau",
+        "lib/tests/Numbers.spec.luau",
+        "lib/tests/Economy.spec.luau"
+      ],
+      "kit": [
+        "KitServer.Data",
+        "lib/tests/Test.luau",
+        "lib/tests/MockStore.luau"
+      ],
+      "brief": "Two kit modules, generic (no Miner names): Kit.Numbers.format(n) for big numbers (999, 1.2K, 3.4M, 5.6B, 7.8T; negatives; whole numbers under 1000 without decimals) and KitServer.Economy for upgrade curves and spending on top of Data. Economy API: Economy.configure({ upgrades = { [id] = { base, step, cost, growth, max } }, data = <Data module, defaults to KitServer.Data> }); Economy.value(id, level) = base + step * (level - 1); Economy.cost(id, level) = math.floor(cost * growth ^ (level - 1)) (price from level to level + 1); Economy.level(player, id) reads data.levels[id] (default 1); Economy.buyUpgrade(player, id) -> (ok: boolean, message: string): checks the id exists, the max, and data.coins, then in one Data.update takes the coins and raises data.levels[id]; Economy.earn(player, amount) adds coins; Economy.spend(player, amount) -> boolean takes them only if there are enough. All server-side, validating every argument (a client can send anything). Specs with MockStore, run by npm test."
+    },
+    {
+      "id": "mine",
+      "files": [
+        "games/miner/src/server/Map.luau",
+        "games/miner/src/server/Mine.luau",
+        "games/miner/tests/mine.server.luau"
+      ],
+      "kit": [
+        "KitServer.Build",
+        "KitServer.Behaviors",
+        "KitServer.Data",
+        "KitServer.Economy",
+        "Kit.Net",
+        "Kit.Tags"
+      ],
+      "brief": "Map.build(): the world from Config (spawn, sell pad, upgrade stand, the three zone pits with low walls, a Gate wall part across the opening into zones 2 and 3 with a ProximityPrompt UnlockZone and a sign with the zone name and price, ore parts scattered in each pit by weight). Ores are chunky rocks (a Part or two, the ore's colour and material, a slight random size and rotation), tagged Ore with attributes Ore, Zone, MaxHealth = health. Keep it under ~400 parts. Mine.start(): server rules. Mine remote: the ore must be a tagged Ore in Workspace.Map, not broken, in a zone the player has unlocked, within Config.reach of their character, and their hitCooldown passed; damage = Economy.value('power', level); fire Hit to that player; at 0 hp, if the backpack (data.backpack.count) is below Capacity, add 1 ore and its value to the backpack and fire Mined, else fire Full; a broken ore hides (Transparency 1, CanCollide false, CanQuery false) and grows back after Config.respawnTime with full health. Ore health is shared by everyone (a server table by part). SellPad: Behaviors.onTouch sells the whole backpack (coins += value, backpack reset) and fires Sold. Unlock remote handler is Main's job, not yours. The check (tests/mine.server.luau) drives the rules on the server: hit an ore enough times as the player (call your own exported Mine.hit(player, ore) rather than the remote), check the backpack, fill it to capacity and check Full, step on the sell pad and check coins."
+    },
+    {
+      "id": "hud",
+      "files": [
+        "games/miner/src/client/Main.client.luau",
+        "games/miner/src/client/Hud.luau",
+        "games/miner/src/client/Upgrades.luau",
+        "games/miner/src/client/Mining.luau",
+        "games/miner/tests/hud.client.luau"
+      ],
+      "kit": [
+        "KitClient.Ui",
+        "KitClient.Fx",
+        "KitClient.Motion",
+        "Kit.Numbers",
+        "Kit.Net"
+      ],
+      "brief": "Mining.luau: clicking or tapping an Ore part (a raycast from the pointer, or the touch position) within Config.reach fires Mine with that part; holding the button keeps mining at the cooldown. On Hit: shake the ore a little, a small burst in its colour, a floating damage number. On Mined: a pop and '+value' rising from the ore. Gates: for every Gate part whose Zone is in the player's Zones attribute, turn off CanCollide and make it faint on this client (characters move on their own client, so this lets them through); watch the attribute. Hud.luau: top left a coins counter (Numbers.format); a backpack bar (count / Capacity, turning red when full) with a 'Full! Go sell' hint; toasts for Full, Sold ('Sold 12 ore for 340 coins'), Notify. Upgrades.luau: a Ui.modal panel opened by the UpgradeStand's OpenUpgrades prompt and a HUD button: one card per upgrade in Config.upgrades (icon, name, current value, cost via the same formula as Economy, which lives on the server, so compute it from Config), Buy calls the Buy remote and toasts the answer. Unlock prompts (UnlockZone, attribute Zone on the gate) call Unlock and toast. Lay UI out for 1100x620 (Ui.screen scales it) and keep text at 20px or more so it stays readable on phones; on touch screens keep buttons out of the bottom-left and bottom-right thirds. The check (tests/hud.client.luau): the HUD exists, the backpack bar reads the attributes, the upgrades panel opens and lists every upgrade."
+    }
+  ],
+  "models": []
+}
