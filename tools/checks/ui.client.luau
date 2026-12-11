@@ -48,10 +48,12 @@ for _, gui in playerGui:GetChildren() do
 		if not o:IsA("GuiObject") or not o.Visible then
 			continue
 		end
-		local hidden = false
+		-- Hidden under a hidden parent, or decoration (KitClient.Juice's shine, 3D edge, rays: the "Decoration"
+		-- attribute) that belongs to the element it decorates.
+		local hidden = o:GetAttribute("Decoration") == true
 		local a = o.Parent
-		while a and a ~= gui do
-			if a:IsA("GuiObject") and not a.Visible then
+		while not hidden and a and a ~= gui do
+			if a:IsA("GuiObject") and (not a.Visible or a:GetAttribute("Decoration") == true) then
 				hidden = true
 				break
 			end

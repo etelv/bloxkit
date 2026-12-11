@@ -1,5 +1,6 @@
 -- Client check: Roblox's scene health (SceneAnalysisService, as the rbx-scene-analysis skill runs it) with
--- triangles and draw calls from four player views. Shadows are left out, as Roblox advises.
+-- triangles and draw calls from four views any game's map gives (spawn, middle, far end, overview). Shadows are
+-- left out, as Roblox advises.
 --   npm run playtest -- --client tools/checks/scene.client.luau
 local sas = game:GetService("SceneAnalysisService")
 local cam = workspace.CurrentCamera
@@ -30,17 +31,20 @@ local function tris(label)
 	)
 end
 cam.CameraType = Enum.CameraType.Scriptable
+-- Four views any game has, from the map's bounds: where the player stands at the start, from beside the middle,
+-- from near the far end looking back, and the whole map from high up.
+local box, size = map:GetBoundingBox()
+local centre = box.Position
+local long = if size.X > size.Z then Vector3.xAxis else Vector3.zAxis
+local half = (if size.X > size.Z then size.X else size.Z) / 2
+local root = game.Players.LocalPlayer.Character
+	and game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+local start = if root then root.Position else centre - long * half * 0.8
 local views = {
-	{ "lobby", CFrame.lookAt(Vector3.new(-30, 10, 0), Vector3.new(40, 10, 0)) },
-	{
-		"stage 12",
-		CFrame.lookAt(map.Checkpoints.Stage12.Position + Vector3.new(-12, 8, 12), map.Checkpoints.Stage14.Position),
-	},
-	{
-		"stage 20",
-		CFrame.lookAt(map.Checkpoints.Stage20.Position + Vector3.new(-12, 8, 12), map.Checkpoints.Stage23.Position),
-	},
-	{ "overview", CFrame.lookAt(Vector3.new(150, 140, 150), Vector3.new(20, 80, 0)) },
+	{ "spawn", CFrame.lookAt(start + Vector3.new(0, 8, 0) - long * 12, start + long * 40) },
+	{ "middle", CFrame.lookAt(centre + Vector3.new(0, 20, 0) + long:Cross(Vector3.yAxis) * 40, centre) },
+	{ "far end", CFrame.lookAt(centre + long * half * 0.8 + Vector3.new(0, 15, 0), centre) },
+	{ "overview", CFrame.lookAt(centre + Vector3.new(1, 0.9, 1).Unit * (half * 1.6 + 60), centre) },
 }
 for _, v in views do
 	cam.CFrame = v[2]

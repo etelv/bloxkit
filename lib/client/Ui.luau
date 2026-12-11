@@ -250,9 +250,10 @@ function Ui.modal(over: ScreenGui, name: string, size: Vector2): (Frame, (boolea
 	return panel, set
 end
 
--- Makes a GUI object pop: a quick grow and settle.
+-- Makes a GUI object pop: a quick grow and settle. It uses the object's UIScale if it has one (a button does, for
+-- hover): an object with two UIScales only applies one of them.
 function Ui.pop(object: GuiObject, amount: number?)
-	local scale = object:FindFirstChild("PopScale") or Ui.new("UIScale", { Name = "PopScale", Parent = object })
+	local scale = object:FindFirstChildOfClass("UIScale") or Ui.new("UIScale", { Name = "PopScale", Parent = object })
 	scale.Scale = amount or 1.25
 	Ui.tween(scale, 0.35, { Scale = 1 }, Enum.EasingStyle.Back)
 end
